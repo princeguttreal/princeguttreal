@@ -1038,3 +1038,20 @@ p,.muted,.services-head>p,.equipment-head>p,.portfolio-head>p,.dev-portfolio-hea
   .site-header .nav{position:fixed;inset:0;display:flex;justify-content:center;align-items:center}
   .site-header>.brand{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:120}
 }
+
+
+/* Refinos do menu responsivo */
+@media(max-width:1050px){
+  body.menu-open{overflow:hidden}
+  .site-header .nav .nav-group a{
+    opacity:0;transform:translateY(14px);
+    transition:opacity .38s ease,transform .48s cubic-bezier(.2,.7,.2,1);
+  }
+  .site-header .nav.open .nav-group a{opacity:1;transform:translateY(0)}
+  .site-header .nav.open .nav-left a:nth-child(1){transition-delay:.08s}
+  .site-header .nav.open .nav-left a:nth-child(2){transition-delay:.15s}
+  .site-header .nav.open .nav-left a:nth-child(3){transition-delay:.22s}
+  .site-header .nav.open .nav-right a:nth-child(1){transition-delay:.29s}
+  .site-header .nav.open .nav-right a:nth-child(2){transition-delay:.36s}
+  .site-header .nav.open .nav-right a:nth-child(3){transition-delay:.43s}
+}
