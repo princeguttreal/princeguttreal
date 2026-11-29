@@ -888,3 +888,37 @@ body{letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:op
   .audience-card,.case-card,.dev-project-card,.music-track-card,.music-price-card,.equipment-grid>div{will-change:auto}
   .button-primary:after,.nav-cta:after,.lead-submit:after{display:none}
 }
+
+
+/* SERVIÇOS EM PROFUNDIDADE — interação por ponteiro, sem comprometer leitura */
+.service-list article{
+  position:relative;isolation:isolate;overflow:hidden;
+  transform-style:preserve-3d;backface-visibility:hidden;
+  transition:transform .38s cubic-bezier(.2,.75,.25,1),border-color .3s ease,background .3s ease,box-shadow .3s ease;
+  will-change:transform;
+}
+.service-list article:before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;
+  background:radial-gradient(360px circle at var(--tilt-x,50%) var(--tilt-y,50%),rgba(224,179,79,.13),transparent 48%);
+  transition:opacity .3s ease;
+}
+.service-list article:after{
+  content:"";position:absolute;left:0;top:12%;bottom:12%;width:2px;z-index:2;
+  background:linear-gradient(180deg,transparent,var(--brand-metal-light),transparent);
+  transform:scaleY(.15);transform-origin:center;opacity:0;transition:transform .35s ease,opacity .35s ease;
+}
+.service-list article>*{position:relative;z-index:1;transform:translateZ(12px)}
+.service-list article .service-no{transform:translateZ(22px);transition:color .3s ease}
+.service-list article .service-arrow{transform:translateZ(28px);transition:transform .35s ease,color .3s ease}
+.service-list article.tilt-ready:before{opacity:1}
+.service-list article.tilt-ready:after{opacity:1;transform:scaleY(1)}
+.service-list article.tilt-ready .service-arrow{transform:translate3d(5px,-3px,32px) rotate(45deg);color:var(--brand-metal-light)}
+.service-list article.tilt-ready .service-no{color:var(--brand-metal-light)}
+@media(hover:none),(max-width:800px){
+  .service-list article{will-change:auto}
+  .service-list article:before,.service-list article:after{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .service-list article,.service-list article>*{transition:none!important;transform:none!important;will-change:auto}
+  .service-list article:before,.service-list article:after{display:none}
+}
