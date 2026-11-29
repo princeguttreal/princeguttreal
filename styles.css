@@ -1029,3 +1029,12 @@ p,.muted,.services-head>p,.equipment-head>p,.portfolio-head>p,.dev-portfolio-hea
 }
 @media(max-width:600px){.site-header{height:70px}.hero{min-height:92svh;padding:120px 22px 75px}.hero h1{font-size:clamp(54px,15vw,84px);letter-spacing:-.08em}.hero-foot{font-size:8px;letter-spacing:.1em;bottom:20px}.hero-foot span:first-child{max-width:50%}.hero-foot span:last-child{text-align:right}.section{padding-left:22px;padding-right:22px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Ajuste de marca central independente do painel mobile */
+.site-header{display:flex;align-items:center;justify-content:center}
+.site-header .nav{position:static;display:flex;justify-content:space-between;align-items:center}
+.site-header>.brand{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:120}
+@media(max-width:1050px){
+  .site-header .nav{position:fixed;inset:0;display:flex;justify-content:center;align-items:center}
+  .site-header>.brand{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:120}
+}
