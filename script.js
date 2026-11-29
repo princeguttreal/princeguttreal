@@ -189,6 +189,24 @@ if(!reduceMotion&&'IntersectionObserver' in window){
   if(!reduced)raf=requestAnimationFrame(draw);else draw(0);
   window.addEventListener('resize',resize,{passive:true});
   if(!coarse&&!reduced){
+    const organic=host.querySelectorAll('.organic-form');
+    host.addEventListener('pointermove',event=>{
+      const rect=host.getBoundingClientRect();
+      const nx=(event.clientX-rect.left)/rect.width-.5;
+      const ny=(event.clientY-rect.top)/rect.height-.5;
+      host.style.setProperty('--organic-x',(nx*22).toFixed(1)+'px');
+      host.style.setProperty('--organic-y',(ny*18).toFixed(1)+'px');
+      organic.forEach((shape,index)=>{
+        shape.style.opacity=String(.46+Math.min(1,Math.hypot(nx,ny))*((index===0)?.18:.1));
+      });
+    },{passive:true});
+    host.addEventListener('pointerleave',()=>{
+      host.style.setProperty('--organic-x','0px');
+      host.style.setProperty('--organic-y','0px');
+      organic.forEach((shape,index)=>shape.style.opacity=['.62','.48','.36'][index]);
+    },{passive:true});
+  }
+  if(!coarse&&!reduced){
     host.addEventListener('pointermove',event=>{
       const rect=host.getBoundingClientRect();
       pointer={x:(event.clientX-rect.left)/rect.width,y:(event.clientY-rect.top)/rect.height};
