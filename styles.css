@@ -556,3 +556,39 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
   .brand-logo,.site-header .brand:after,.footer>a:last-child{transition:none}
   .brand:hover .brand-logo,.brand:focus-visible .brand-logo,.footer>a:last-child:hover{transform:none}
 }
+
+
+/* LOGO ALIGNMENT + 360 HOVER — header, hero and footer */
+.brand-logo,
+.footer-logo,
+.hero-logo{
+  object-position:center center;
+  transform-origin:center center;
+  backface-visibility:hidden;
+}
+.site-header > .brand{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.brand:hover .brand-logo,
+.brand:focus-visible .brand-logo{
+  transform:rotate(360deg) scale(1.035);
+  transition:transform .85s cubic-bezier(.22,1,.36,1),filter .45s ease;
+}
+.art-core{
+  display:grid;
+  place-items:center;
+}
+.art-core:hover .hero-logo{
+  animation:logo-hover-spin .85s cubic-bezier(.22,1,.36,1) both;
+}
+@keyframes logo-hover-spin{
+  from{transform:rotate(0deg) scale(1)}
+  to{transform:rotate(360deg) scale(1.045)}
+}
+@media(prefers-reduced-motion:reduce){
+  .brand:hover .brand-logo,
+  .brand:focus-visible .brand-logo{transform:none}
+  .art-core:hover .hero-logo{animation:none}
+}
