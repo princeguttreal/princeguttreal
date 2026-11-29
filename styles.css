@@ -701,3 +701,127 @@ h1 em,h2 em{color:var(--brand-metal-light)}
 .section-kicker:before{filter:sepia(.5) saturate(1.25) drop-shadow(0 0 6px rgba(224,179,79,.3))}
 ::selection{background:rgba(224,179,79,.34);color:#fff}
 @media(max-width:1050px){.nav{background:rgba(15,12,10,.98);border-color:rgba(224,179,79,.2)}}
+
+
+/* REFINO DE EXPERIÊNCIA — hierarquia, leitura e navegação */
+:root{
+  --content-width:1440px;
+  --surface-soft:rgba(255,255,255,.035);
+  --surface-line:rgba(243,216,135,.16);
+}
+html{scroll-padding-top:104px}
+body{letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.site-header{
+  position:fixed;top:0;left:0;right:0;height:78px;
+  padding:0 6.5%;justify-content:center;
+  background:rgba(9,9,9,.62);backdrop-filter:blur(18px) saturate(130%);
+  -webkit-backdrop-filter:blur(18px) saturate(130%);
+  border-bottom:1px solid transparent;
+  transition:background .35s ease,border-color .35s ease,box-shadow .35s ease;
+}
+.site-header.is-scrolled{
+  background:rgba(9,9,9,.92);
+  border-bottom-color:rgba(224,179,79,.16);
+  box-shadow:0 12px 35px rgba(0,0,0,.22);
+}
+.brand{position:absolute;left:6.5%;top:50%;transform:translateY(-50%)}
+.brand-logo{width:52px;height:52px;object-fit:contain}
+.nav{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  gap:clamp(14px,2.1vw,30px);padding:8px 10px;
+  border:1px solid rgba(224,179,79,.12);border-radius:999px;
+  background:rgba(224,179,79,.025);
+  white-space:nowrap;
+}
+.nav>a{transition:color .25s ease,background .25s ease,border-color .25s ease}
+.nav>a:not(.nav-cta){padding:9px 3px}
+.nav .nav-cta{border-radius:999px;padding:10px 15px}
+.section{width:100%;max-width:1600px;margin-inline:auto}
+.hero{max-width:none;min-height:min(850px,100svh);padding-top:170px}
+.hero-copy{max-width:660px}
+.hero h1{font-size:clamp(64px,8vw,116px);letter-spacing:-.082em;line-height:.88}
+.hero-lead{max-width:510px;font-size:clamp(15px,1.15vw,17px);line-height:1.8;color:#d0c7bb}
+.button{min-height:52px;border-radius:999px;padding:16px 22px;transition:transform .3s ease,box-shadow .3s ease,background .3s ease}
+.button-primary:hover{transform:translateY(-3px);box-shadow:0 16px 42px rgba(201,107,61,.25)}
+.text-link{padding:12px 0}
+.section-kicker{display:flex;align-items:center;gap:12px;font-size:10px;letter-spacing:.19em}
+.section-kicker:before{content:"";display:block;width:24px;height:1px;background:var(--brand-metal)}
+.intro,.audience,.services,.development-portfolio,.music-production,.music-portfolio,.equipment,.portfolio,.contact{
+  padding-top:clamp(82px,8vw,124px);padding-bottom:clamp(88px,9vw,138px)
+}
+.intro-grid,.audience-head,.services-head,.dev-portfolio-head,.music-portfolio-head,.equipment-head,.portfolio-head{
+  max-width:1180px;margin-left:auto;margin-right:auto
+}
+.intro-grid{gap:clamp(42px,8vw,120px);align-items:start}
+.intro-grid>div{max-width:560px}
+.large-copy{font-size:clamp(19px,1.7vw,24px);line-height:1.52;letter-spacing:-.035em}
+.muted,.services-head>p,.equipment-head>p,.portfolio-head>p,.dev-portfolio-head>p,.music-portfolio-head>p{
+  font-size:14px;line-height:1.85;color:#c0b6a8
+}
+.audience-grid,.service-list,.equipment-grid,.case-grid,.dev-project-grid,.music-track-grid,.music-price-grid{
+  max-width:1180px;margin-left:auto;margin-right:auto
+}
+.audience-grid{gap:14px}
+.audience-card{border-radius:20px;padding:28px;min-height:290px}
+.audience-card>span,.case-meta,.dev-project-meta,.music-track-copy>span{font-size:9px;letter-spacing:.14em}
+.audience-card h3{font-size:clamp(23px,2.25vw,31px);line-height:1.08}
+.audience-card p{font-size:13px;line-height:1.75;color:#c4b9aa}
+.services-head,.equipment-head,.portfolio-head,.dev-portfolio-head,.music-portfolio-head{
+  gap:48px;align-items:end;margin-top:36px;margin-bottom:48px
+}
+.services-head>p,.equipment-head>p,.portfolio-head>p,.dev-portfolio-head>p,.music-portfolio-head>p{
+  max-width:390px;margin-bottom:5px
+}
+.service-list article{
+  grid-template-columns:54px minmax(0,1fr) 24px;gap:22px;
+  padding:30px 22px;border-radius:12px;transition:background .3s ease,border-color .3s ease
+}
+.service-list article:hover{background:rgba(224,179,79,.045)}
+.service-list h3{font-size:clamp(19px,1.8vw,24px);line-height:1.2}
+.service-list p{max-width:760px;font-size:13px;line-height:1.8;color:#c0b6a8}
+.equipment-grid{gap:16px}
+.equipment-grid>div,.case-card,.dev-project-card,.music-track-card,.music-price-card{
+  border-radius:20px;box-shadow:0 10px 35px rgba(0,0,0,.12)
+}
+.case-grid,.dev-project-grid{gap:18px}
+.case-info{padding:26px}
+.case-info h3,.dev-project-info h3{font-size:clamp(21px,2vw,27px)}
+.case-info p,.dev-project-info p{font-size:13px;line-height:1.8;color:#c0b6a8}
+.case-visual{min-height:230px}
+.contact-layout{max-width:1180px;margin-left:auto;margin-right:auto;align-items:start}
+.contact-panel a{padding:22px 16px;border-radius:10px;transition:background .25s ease,padding .25s ease}
+.contact-panel b{font-size:14px}
+.footer{max-width:1600px;margin-inline:auto;padding-top:30px;padding-bottom:30px}
+:focus-visible{outline:2px solid var(--brand-metal-light);outline-offset:4px;border-radius:5px}
+@media(max-width:1050px){
+  .site-header{height:72px}
+  .brand{left:5%}
+  .nav{gap:12px}
+  .nav>a:not(.nav-cta){font-size:11px}
+  .hero-art{opacity:.72}
+}
+@media(max-width:800px){
+  .site-header{height:70px;justify-content:space-between;padding-inline:6%}
+  .brand{left:6%}
+  .nav{left:0;top:69px;transform:none;border-radius:0 0 18px 18px;padding:25px 7%;gap:20px}
+  .nav .nav-cta{width:100%;text-align:center}
+  .hero{min-height:760px;padding-top:145px}
+  .hero-copy{max-width:600px}
+  .services-head,.equipment-head,.portfolio-head,.dev-portfolio-head,.music-portfolio-head{margin-bottom:34px}
+}
+@media(max-width:520px){
+  .brand-logo{width:46px;height:46px}
+  .hero{min-height:720px;padding-top:130px}
+  .hero h1{font-size:clamp(55px,14vw,78px)}
+  .hero-lead{font-size:14px;line-height:1.75}
+  .hero-actions{gap:12px}
+  .button{min-height:49px;padding:14px 17px}
+  .section-kicker{font-size:9px}
+  .service-list article{grid-template-columns:28px minmax(0,1fr) 16px;padding:23px 5px;gap:9px}
+  .service-list h3{font-size:19px}
+  .service-list p{font-size:12px}
+  .case-info{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-header,.button,.nav>a,.service-list article,.contact-panel a{transition:none!important}
+}
