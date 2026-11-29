@@ -196,3 +196,39 @@ if(!reduceMotion&&'IntersectionObserver' in window){
     host.addEventListener('pointerleave',()=>pointer={x:.5,y:.5},{passive:true});
   }
 })();
+
+
+// 3D pointer interaction: cards gain real tilt, depth and a moving metallic highlight.
+(()=>{
+  const finePointer=window.matchMedia('(pointer:fine)').matches;
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!finePointer||reduced)return;
+  const cards=document.querySelectorAll('.audience-card,.case-card,.dev-project-card,.music-track-card,.music-price-card,.equipment-grid>div');
+  cards.forEach(card=>{
+    let frame=0;
+    const reset=()=>{
+      cancelAnimationFrame(frame);
+      card.classList.remove('tilt-ready');
+      card.style.transform='';
+      card.style.removeProperty('--tilt-x');
+      card.style.removeProperty('--tilt-y');
+    };
+    card.addEventListener('pointermove',event=>{
+      if(frame)return;
+      frame=requestAnimationFrame(()=>{
+        const rect=card.getBoundingClientRect();
+        const px=(event.clientX-rect.left)/rect.width;
+        const py=(event.clientY-rect.top)/rect.height;
+        const ry=(px-.5)*9;
+        const rx=(.5-py)*8;
+        card.style.transform='perspective(1000px) translateY(-5px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateZ(5px)';
+        card.style.setProperty('--tilt-x',(px*100)+'%');
+        card.style.setProperty('--tilt-y',(py*100)+'%');
+        card.classList.add('tilt-ready');
+        frame=0;
+      });
+    },{passive:true});
+    card.addEventListener('pointerleave',reset,{passive:true});
+    card.addEventListener('pointercancel',reset,{passive:true});
+  });
+})();
