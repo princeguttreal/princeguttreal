@@ -88,3 +88,12 @@ MONOCHROME EDITORIAL REDESIGN (2026-11-29):
 
 - Follow-up palette audit replaced remaining hard-coded orange/red/copper/amber interface accents in the stylesheet with neutral grayscale values; photographs and artwork remain the only intended color sources.
 - Palette cleanup CSS commit: b478b61b40bb987d4f1c1b2373525c6cdb2aee18.
+
+
+POST-DEPLOY CLEANUP / MOBILE NAV POLISH (2026-11-29):
+- Verified GitHub Pages workflow 46305204207 completed successfully on HEAD 6f5693ee184a8159d3e1d7bf9e419d83e7b1f1b3.
+- Code audit found the old 3D particle renderer and hidden hero-art markup still present even though the new monochrome layout hides that composition. Removed the inactive hero-art markup and its canvas renderer to avoid unused animation work and keep the new art direction clean.
+- Added mobile menu body scroll lock and staggered link entrance transitions.
+- Commits: HTML ebfeed56496cbedffcca7c9e6b1b540b8ad6fad8; CSS 2bdd95f4b0b791d6154d37115c9fbd524d5b81e3; JS cd9dc90830e6da199263348cdf7f0d84ddd9a8d6.
+- Structural audit before cleanup: all in-page href anchors resolved; CSS braces balanced; no bubble CSS block or organic shape markup remained in HTML.
+- New commits require a fresh Pages workflow check. No visual browser QA available; public site URL could not be opened by the available web viewer, so do not claim browser visual verification.
