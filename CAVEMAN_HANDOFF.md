@@ -66,3 +66,10 @@ GLASS BUBBLE PASS (2026-11-29):
 - CSS commit: fb7efb3b0b92767a139daad3e0e467f4669b6aea.
 - Deployment of this change must be confirmed by the newest Actions run.
 - Visual browser QA has not been performed.
+
+
+REVERT GLASS BUBBLES (2026-11-29):
+- User explicitly rejected bubbles and requested their removal from the site.
+- Removed the complete appended "BOLHAS DE VIDRO" CSS override block from styles.css. The previous organic copper/amber liquid forms remain as before the bubble experiment.
+- Revert CSS commit: 529b3290ee6210284ff9260fe27442f6aae83202.
+- Confirm the newest GitHub Pages Actions run before claiming deployment.
