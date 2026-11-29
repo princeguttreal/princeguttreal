@@ -470,6 +470,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
 }
 .hero-logo{
   position:relative;
+  left:8%; /* compensação do espaço transparente assimétrico no arquivo da logo */
   z-index:2;
   display:block;
   width:72%;
