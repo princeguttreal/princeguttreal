@@ -46,3 +46,13 @@ NEXT:
 
 VERIFY-FIRST:
 Antes de nova alteração, consultar HEAD, branches, PRs/issues e workflows. Estado remoto > handoff > memória > conversa.
+
+
+ORGANIC VISUAL PASS (2026-11-29):
+- Added three asymmetrical, morphing sculptural forms to the hero composition in copper/amber/gold.
+- Forms use CSS gradients, organic border-radius morphing, subtle depth and pointer parallax; no third-party library.
+- Motion respects prefers-reduced-motion; mobile opacity is reduced.
+- Files changed: index.html, styles.css, script.js.
+- Commits: 1ab31cfd129897fef1d930fb1b491c6a11ca6a1e (HTML), f36ecf4bcfc2f5b3f99fbd1daef91efc262de287 (JS), 2533999ccff19d0c29888b23f5065024f9bd55b0 (CSS).
+- Deployment must be verified from the latest Actions run after these commits.
+- Visual browser QA not performed; do not claim appearance is verified.
