@@ -2,68 +2,47 @@
 
 APP: PRINCE' GUTT
 WORKSTREAM: Site institucional / portfólio profissional
-STATE: Redesign premium e ajuste editorial publicados; handoff atualizado nesta fronteira
-MODE: WATCH (aguardar publicação deste handoff e manter validação visual pendente)
+STATE: Camada 3D ampliada; publicação pendente de confirmação do workflow mais recente
+MODE: WATCH
 CANONICAL SOURCE: GitHub — princeguttreal/princeguttreal
 
-CURRENT VERSION / HEAD:
-HEAD verificado antes desta gravação: 2482d0a2faf935b650b36eedf16d035992ddf941
-Commit: fix: alinha título e portfólio ao posicionamento da marca
-
-BASE: main
-BRANCH / ENV: main / GitHub Pages workflow
-PR / MR / TASK: Nenhum PR ou issue aberta na última reconciliação
-SPEC / ADR: SIGA HANDOFF v1
+CURRENT VERSION / HEAD BEFORE THIS HANDOFF COMMIT:
+1a5d036a17f5dfc324a7aafc2a67619346264b35
+CSS commit: 24ec7c5ecc4060f71f89bd30598fe431df30d223
+JS commit: 1a5d036a17f5dfc324a7aafc2a67619346264b35
+Base: main
+PRs abertos: nenhum na última reconciliação
+Branches: somente main na última reconciliação
 
 DONE:
-- Redesign premium aplicado: base escura, metais quentes/champagne, componentes arredondados e hierarquia mais limpa.
-- Hero reposicionado para oferta multidisciplinar: áudio, produção, estratégia e experiência.
-- Seção de públicos: artistas e bandas; produtores e selos; empresas e marcas; casas de show e eventos.
-- Interações: reveal com IntersectionObserver, stagger, progress de scroll, botão voltar ao topo, pointer lighting e resposta sutil do hero.
-- Respeito a prefers-reduced-motion e ajustes para dispositivos touch.
-- Logo oficial presente no cabeçalho e no hero; animação de rotação no hover.
-- Automação antiga de feed do Instagram removida; manter somente links para o perfil.
-- Título da página atualizado para “PRINCE' GUTT — Som, Produção e Soluções Digitais”.
-- Referência textual ao álbum ZERO retirada do cartão de audição musical, preservando o registro sem expor o projeto do álbum.
-- README descreve a estrutura real e o processo de publicação.
-- Árvore verificada: CAVEMAN_HANDOFF.md, README.md, index.html, logo-site.webp.webp, script.js, styles.css.
+- Identidade premium escura com cobre/dourado preservada.
+- Hero mantém composição de esfera/logomarca e campo de partículas em canvas; sem dependência externa.
+- Briefing de contato prepara mensagem de WhatsApp a partir do serviço e contexto escolhidos; nada é enviado automaticamente.
+- Cards de portfólio e áreas correlatas têm inclinação 3D, profundidade e iluminação responsiva ao ponteiro.
+- Serviços agora também respondem ao ponteiro com inclinação 3D mais sutil, iluminação localizada e acento lateral; efeitos desativados em touch e reduced-motion.
+- Navegação centralizada e conteúdo comercial/portfólio preservados.
+- Não há referência ao álbum ZERO / WELCOME TO RJ no conteúdo do site.
 
 VERIFY:
-- Commit do redesign dcad154e633fabad77c83d315e8222c94eea5387: GitHub Actions run 46288962206 concluído com success; build, deploy e report-build-status concluídos.
-- Ajuste editorial 2482d0a2faf935b650b36eedf16d035992ddf941: GitHub Actions run 46289460167 concluído com success; build, deploy e report-build-status concluídos.
-- Uma única branch: main.
-- Nenhum PR ou issue aberta.
-- No HTML atual, não há ocorrência textual de “ÁLBUM ZERO” ou “WELCOME TO RJ”.
-- Cartões do portfólio de eventos usam visuais CSS; fotografias reais não estão versionadas.
-- A URL candidata https://princeguttreal.github.io/princeguttreal/ não pôde ser aberta pelo navegador disponível; URL pública e renderização visual não confirmadas.
-- Metadado homepage do repositório ainda aponta para https://princeguttreal.vercel.app; isso é metadado antigo, não destino de publicação a utilizar.
-
-GATES:
-- Aguardar sucesso do workflow disparado pela gravação deste handoff.
-- Confirmar o endereço público atual em Settings → Pages e testar a página publicada quando houver acesso verificável.
-- Não declarar inspeção visual ou funcionamento público sem evidência.
-
-BLOCKERS:
-- URL pública configurada não confirmada pela API disponível.
-- Metadado homepage do repositório ainda aponta para endereço Vercel antigo; não alterar sem ação administrativa segura.
-- Fotos reais de eventos ainda não foram integradas.
-- Validação visual em navegador continua pendente.
+- Workflow 46302875341 para HEAD 4cecd2f9c19d1bb74409558b2ca582e83c38e075 concluído com success em build, report-build-status e deploy.
+- Camada 3D dos serviços adicionada depois desse deploy: CSS 24ec7c5ecc4060f71f89bd30598fe431df30d223 e JS 1a5d036a17f5dfc324a7aafc2a67619346264b35.
+- Deploy da camada 3D dos serviços ainda precisa ser confirmado após o commit deste handoff.
+- Validação visual real em navegador continua pendente; não declarar inspeção visual.
+- URL Pages candidata: https://princeguttreal.github.io/princeguttreal/; disponibilidade pública não foi confirmada nesta reconciliação.
+- Repo metadata homepage ainda pode conter URL antiga; não usar Vercel como destino.
 
 INVARIANTS:
-- Trabalhar diretamente no GitHub.
-- Preservar a marca PRINCE' GUTT e a navegação centralizada.
+- Trabalhar diretamente no GitHub, branch main.
+- Preservar PRINCE' GUTT, paleta, navegação centralizada e conteúdo comercial.
 - Não reintroduzir feed automático do Instagram.
-- Não inserir nem promover o projeto do álbum ZERO / WELCOME TO RJ no site.
-- Não inventar fotos, títulos, datas, créditos ou resultados de deploy.
-- Não declarar sucesso sem evidência.
-- Não usar Vercel como destino de publicação do site.
+- Não inserir nem promover ÁLBUM ZERO / WELCOME TO RJ.
+- Não inventar fotos, créditos, datas, resultados ou validação visual.
+- Não usar Vercel como destino de publicação.
 
 NEXT:
-1. Verificar o workflow disparado por esta gravação do handoff.
-2. Confirmar o endereço público atual em Settings → Pages e validar a página publicada em navegador.
-3. Integrar fotografias reais somente após identificar e validar cada arquivo.
-4. Reavaliar alinhamento horizontal da logo no cabeçalho durante a inspeção visual; a regra atual centraliza o conteúdo da marca, mas o layout do header ainda usa distribuição flexível entre marca e navegação.
-5. Reconciliar novamente antes de abrir nova unidade de trabalho.
+1. Verificar o workflow mais recente e confirmar build + deploy.
+2. Fazer inspeção visual em navegador quando houver meio verificável.
+3. Refinar o hero 3D e avaliar performance/responsividade com evidência, sem adicionar bibliotecas pesadas sem necessidade.
 
 VERIFY-FIRST:
-Consultar HEAD, árvore, branches, PRs/issues e os últimos workflows no GitHub. O conteúdo deste handoff é hipótese até ser reconciliado com o estado remoto.
+Antes de nova alteração, consultar HEAD, branches, PRs/issues e workflows. Estado remoto > handoff > memória > conversa.
