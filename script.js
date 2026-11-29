@@ -19,7 +19,7 @@ document.querySelectorAll('.case-visual img').forEach((img)=>{img.addEventListen
 
 
 // Fluid scroll reveals: one observer, staggered entrances and reduced-motion support.
-const motionTargets=document.querySelectorAll('.section-kicker,.intro-grid>*,.services-head>*,.service-list article,.equipment-head>*,.equipment-grid>div,.portfolio-head>*,.case-card,.contact-layout>*');
+const motionTargets=document.querySelectorAll('.section-kicker,.intro-grid>*,.audience-head>*,.audience-card,.services-head>*,.service-list article,.equipment-head>*,.equipment-grid>div,.portfolio-head>*,.case-card,.contact-layout>*');
 const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!reduceMotion&&'IntersectionObserver' in window){
   const revealObserver=new IntersectionObserver((entries,observer)=>{
@@ -71,7 +71,7 @@ if(!reduceMotion&&'IntersectionObserver' in window){
   updateScroll();
 
   if(!reduced){
-    const glowCards=document.querySelectorAll('.case-card,.equipment-grid>div,.music-price-card,.music-track-card,.dev-project-card,.instagram-card');
+    const glowCards=document.querySelectorAll('.case-card,.equipment-grid>div,.audience-card,.music-price-card,.music-track-card,.dev-project-card');
     glowCards.forEach(card=>{
       card.addEventListener('pointermove',event=>{
         const rect=card.getBoundingClientRect();
