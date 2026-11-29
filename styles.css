@@ -475,3 +475,58 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
 .brand{gap:0}
 .brand-logo{display:block;height:58px;width:auto;max-width:150px;object-fit:contain;object-position:left center}
 @media(max-width:800px){.brand-logo{height:50px;max-width:130px}}
+
+
+/* BRAND SIGNATURE — warm metallic accents, integrated with the audio identity */
+:root{--brand-gold:#d7b36a;--brand-gold-soft:#f0d69b}
+.brand-logo{
+  filter:drop-shadow(0 0 7px rgba(215,179,106,.18));
+  transition:filter .45s var(--motion-ease),transform .45s var(--motion-ease);
+}
+.brand:hover .brand-logo{
+  filter:drop-shadow(0 0 11px rgba(215,179,106,.42));
+  transform:translateY(-1px);
+}
+.art-core{
+  position:relative;
+  overflow:visible;
+  isolation:isolate;
+  background:radial-gradient(circle at 50% 45%,#272019 0%,#100e0d 58%,#080808 78%);
+  border:1px solid rgba(215,179,106,.5);
+  box-shadow:0 0 55px rgba(240,68,50,.16),0 0 95px rgba(215,179,106,.12),inset 0 0 35px rgba(215,179,106,.08);
+}
+.art-core:before{
+  content:"";
+  position:absolute;
+  inset:-9%;
+  border:1px solid rgba(215,179,106,.34);
+  border-radius:50%;
+  box-shadow:0 0 24px rgba(215,179,106,.12);
+  animation:brand-ring 8s ease-in-out infinite;
+}
+.art-core:after{
+  content:"";
+  position:absolute;
+  inset:-19%;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(215,179,106,.13),rgba(240,68,50,.07) 42%,transparent 70%);
+  z-index:-1;
+  animation:brand-halo 6s ease-in-out infinite;
+}
+.hero-logo{
+  position:relative;
+  z-index:2;
+  display:block;
+  width:72%;
+  height:72%;
+  object-fit:contain;
+  filter:drop-shadow(0 0 8px rgba(215,179,106,.24)) drop-shadow(0 0 22px rgba(240,68,50,.16));
+  animation:logo-presence 7s ease-in-out infinite;
+}
+.orbit-two{border-color:rgba(215,179,106,.43)}
+.tag-top,.tag-bottom{color:#d8c39d}
+.sound-wave{filter:drop-shadow(0 0 10px rgba(240,68,50,.22)) drop-shadow(0 0 4px rgba(215,179,106,.12))}
+@keyframes logo-presence{0%,100%{transform:scale(1);filter:drop-shadow(0 0 7px rgba(215,179,106,.2)) drop-shadow(0 0 18px rgba(240,68,50,.12))}50%{transform:scale(1.035);filter:drop-shadow(0 0 13px rgba(215,179,106,.36)) drop-shadow(0 0 26px rgba(240,68,50,.2))}}
+@keyframes brand-ring{0%,100%{transform:scale(.98);opacity:.55}50%{transform:scale(1.035);opacity:1}}
+@keyframes brand-halo{0%,100%{opacity:.45;transform:scale(.96)}50%{opacity:.9;transform:scale(1.06)}}
+@media(prefers-reduced-motion:reduce){.hero-logo,.art-core:before,.art-core:after{animation:none}}
