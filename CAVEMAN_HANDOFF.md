@@ -56,3 +56,13 @@ ORGANIC VISUAL PASS (2026-11-29):
 - Commits: 1ab31cfd129897fef1d930fb1b491c6a11ca6a1e (HTML), f36ecf4bcfc2f5b3f99fbd1daef91efc262de287 (JS), 2533999ccff19d0c29888b23f5065024f9bd55b0 (CSS).
 - Deployment must be verified from the latest Actions run after these commits.
 - Visual browser QA not performed; do not claim appearance is verified.
+
+
+GLASS BUBBLE PASS (2026-11-29):
+- User clarified desired organic style: transparent bubbles with glossy reflections.
+- Existing three organic hero forms restyled as glass spheres using translucent layered radial gradients, thin luminous rims, inset reflections, specular highlights, subtle backdrop blur and slow floating motion.
+- Kept copper/amber/gold accents and pointer parallax. No new libraries.
+- Mobile opacity/blur reduced; respects prefers-reduced-motion.
+- CSS commit: fb7efb3b0b92767a139daad3e0e467f4669b6aea.
+- Deployment of this change must be confirmed by the newest Actions run.
+- Visual browser QA has not been performed.
