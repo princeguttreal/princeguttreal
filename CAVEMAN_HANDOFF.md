@@ -85,3 +85,6 @@ MONOCHROME EDITORIAL REDESIGN (2026-11-29):
 - Removed the extra pointer-driven 3D tilt script; retained scroll reveal, lead WhatsApp helper and reduced-motion handling.
 - Commits: HTML ecbc9df2ebcc986e85930fe7efa34cade8c817d2 + header fix 1937129c66dacaafae040aa2ad325bf558ecb9cd; CSS 52c1881c0a880d4b886fa96e04c248cbe68f1313 + responsive fix 3303957cd255d9609576aa3be4d6c9049ef7cf24; JS 94fbe71e2f1b4d17c24772b323eb2d1ad15954de.
 - Need verify latest GitHub Pages workflow. Visual browser QA has not been performed.
+
+- Follow-up palette audit replaced remaining hard-coded orange/red/copper/amber interface accents in the stylesheet with neutral grayscale values; photographs and artwork remain the only intended color sources.
+- Palette cleanup CSS commit: b478b61b40bb987d4f1c1b2373525c6cdb2aee18.
