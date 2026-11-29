@@ -854,3 +854,37 @@ body{letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:op
 @media(max-width:800px){.hero-art{transform:none!important}.hero-3d-canvas{opacity:.6}.art-core{animation-duration:9s}}
 @media(hover:none){.audience-card:hover,.case-card:hover,.dev-project-card:hover,.music-track-card:hover,.music-price-card:hover,.equipment-grid>div:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.art-orbit,.art-core{animation:none!important}.hero-3d-canvas{display:none}.audience-card,.case-card,.dev-project-card,.music-track-card,.music-price-card,.equipment-grid>div{transition:none!important}}
+
+
+/* CAMADA 3D AVANÇADA — profundidade, luz dinâmica e resposta ao ponteiro */
+:root{--depth-shadow:0 30px 80px rgba(0,0,0,.42)}
+.audience-card,.case-card,.dev-project-card,.music-track-card,.music-price-card,.equipment-grid>div{
+  position:relative;isolation:isolate;overflow:hidden;
+  transform-style:preserve-3d;backface-visibility:hidden;
+  will-change:transform;
+}
+.audience-card:after,.case-card:after,.dev-project-card:after,.music-track-card:after,.music-price-card:after,.equipment-grid>div:after{
+  content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:inherit;
+  background:radial-gradient(420px circle at var(--tilt-x,50%) var(--tilt-y,50%),rgba(243,216,135,.16),transparent 42%);
+  opacity:0;transition:opacity .35s ease;
+}
+.tilt-ready:after{opacity:1}
+.tilt-ready{box-shadow:var(--depth-shadow),0 0 0 1px rgba(243,216,135,.12)}
+.audience-card>* ,.case-card>* ,.dev-project-card>* ,.music-track-card>* ,.music-price-card>* ,.equipment-grid>div>*{transform:translateZ(18px)}
+.case-visual,.dev-project-visual,.music-track-thumb{transform:translateZ(26px);transform-style:preserve-3d}
+.case-visual img,.dev-project-visual img,.music-track-thumb img{transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .8s ease}
+.tilt-ready .case-visual img,.tilt-ready .dev-project-visual img,.tilt-ready .music-track-thumb img{transform:scale(1.045) translateZ(12px);filter:saturate(1.12)}
+.button-primary,.nav-cta,.lead-submit{position:relative;overflow:hidden;isolation:isolate}
+.button-primary:after,.nav-cta:after,.lead-submit:after{
+  content:"";position:absolute;inset:-120% auto -120% -35%;width:28%;z-index:-1;
+  transform:rotate(24deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);
+  transition:left .75s cubic-bezier(.2,.7,.2,1)
+}
+.button-primary:hover:after,.nav-cta:hover:after,.lead-submit:hover:after{left:125%}
+@media(max-width:800px){
+  .audience-card,.case-card,.dev-project-card,.music-track-card,.music-price-card,.equipment-grid>div{will-change:auto}
+}
+@media(prefers-reduced-motion:reduce){
+  .audience-card,.case-card,.dev-project-card,.music-track-card,.music-price-card,.equipment-grid>div{will-change:auto}
+  .button-primary:after,.nav-cta:after,.lead-submit:after{display:none}
+}
