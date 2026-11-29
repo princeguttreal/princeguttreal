@@ -1,33 +1,33 @@
-# PRINCE' GUTT — Áudio ao Vivo
+# PRINCE' GUTT — Portfólio profissional
 
-Site-portfólio profissional de Prince' Gutt, com foco em operação de áudio ao vivo, suporte técnico, PA/FOH, monitores, montagem de palco e trabalhos em eventos.
+Site estático de apresentação profissional de PRINCE' GUTT, reunindo atuação técnica em áudio, produção musical, música autoral, desenvolvimento digital, marketing e serviços de gestão de direitos.
 
-## Estrutura
+## Estrutura atual
 
-- `index.html` — página principal, serviços, equipamentos, portfólio e contatos.
-- `styles.css` — identidade visual e layout responsivo.
-- `script.js` — navegação mobile e ano automático do rodapé.
-- `assets/portfolio/` — fotografias dos eventos do portfólio.
+- `index.html` — conteúdo, navegação, serviços, portfólios e contatos.
+- `styles.css` — identidade visual, layout responsivo e animações.
+- `script.js` — interações de navegação e recursos da interface.
+- `logo-site.webp.webp` — arquivo oficial da marca usado no cabeçalho e no destaque principal.
 
-## Portfólio fotográfico
+## Publicação
 
-A galeria foi organizada com estes registros, na ordem informada:
+A publicação é gerenciada pelo GitHub Actions / GitHub Pages a partir da branch `main`. Consulte a aba **Actions** para verificar o resultado do workflow mais recente e **Settings → Pages** para confirmar o endereço público configurado.
 
-1. Casa Black Rio — Madureira.
-2. Jockey Club Brasileiro.
-3. CasaBloco.
-4. Arena Samol.
-5. Chapa Máxima — Vidadura.
+Não use este README como prova de que um deploy específico está ativo: o estado do workflow e a configuração atual do repositório são as fontes canônicas.
 
-Caminhos de imagem previstos na página:
+## Portfólio de eventos
 
-- `assets/portfolio/casa-black-rio.webp`
-- `assets/portfolio/jockey-club-brasileiro.webp`
-- `assets/portfolio/casabloco.webp`
-- `assets/portfolio/arena-samol.webp`
-- `assets/portfolio/chapa-maxima-vidadura.webp`
+A seção de eventos apresenta experiências profissionais em operação de áudio, PA/monitor e suporte de palco. No estado atual, os cartões usam composições visuais em CSS; fotografias reais ainda não estão versionadas no repositório.
 
-**Importante:** os arquivos de imagem precisam estar presentes nesses caminhos no repositório para que a galeria seja exibida. Não substituir fotografias reais por imagens genéricas ou atribuir uma imagem ao evento errado.
+Quando as fotos forem integradas:
+- confirmar a qual evento cada arquivo pertence;
+- manter nomes de arquivo descritivos e formatos otimizados para web;
+- não substituir registros reais por imagens genéricas;
+- validar os caminhos no HTML e a renderização após o deploy.
+
+## Música
+
+Os vídeos e thumbnails da música autoral e da produção musical apontam para conteúdos do YouTube. Não inventar títulos, datas ou créditos quando esses dados não estiverem confirmados.
 
 ## Contato
 
@@ -36,10 +36,6 @@ Caminhos de imagem previstos na página:
 - Instagram: [@princeguttreal](https://www.instagram.com/princeguttreal/)
 - LinkedIn: [Vitor Santos](https://www.linkedin.com/in/vitor-santos-989a93432/)
 
-## Visualização pelo GitHub
-
-O código-fonte pode ser consultado diretamente neste repositório. Para servir a página como um site estático usando apenas o GitHub, habilite **Settings → Pages → Deploy from a branch → main → /(root)**. Depois da ativação, o GitHub informará o endereço público do site em Settings → Pages.
-
 ## Manutenção
 
-Edite os textos em `index.html` e os estilos em `styles.css`. Mantenha as imagens otimizadas para web e os nomes de arquivo consistentes com os caminhos definidos na galeria.
+Faça alterações diretamente na branch definida pelo fluxo de trabalho do projeto, confira o diff e valide o workflow de publicação antes de considerar qualquer mudança concluída. O feed automático do Instagram foi descontinuado; o site mantém somente os links para o perfil.
