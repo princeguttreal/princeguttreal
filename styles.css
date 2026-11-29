@@ -637,3 +637,67 @@ h1 em,h2 em{color:var(--brand-metal-light)}.eyebrow,.section-kicker,.service-no,
 @media(max-width:520px){.audience-grid{grid-template-columns:1fr}.audience-card{min-height:220px;padding:23px}.audience-card h3{margin-top:26px}.back-to-top{right:16px;bottom:16px}}
 @media(hover:none){.audience-card:hover,.equipment-grid>div:hover,.case-card:hover,.dev-project-card:hover,.music-track-card:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+
+/* PALETA OFICIAL — derivada da logo PRINCE' GUTT: carvão, branco, cobre e ouro */
+:root{
+  --bg:#090909;
+  --panel:#12100e;
+  --text:#f5f1eb;
+  --muted:#b2a79a;
+  --line:rgba(218,176,83,.19);
+  --red:#c96b3d;
+  --orange:#e0b34f;
+  --brand-metal:#d9aa42;
+  --brand-metal-light:#f3d887;
+  --brand-ink:#080808;
+}
+body{
+  background:
+    radial-gradient(ellipse at 78% 9%,rgba(201,107,61,.10),transparent 34rem),
+    radial-gradient(ellipse at 12% 48%,rgba(224,179,79,.055),transparent 38rem),
+    var(--bg);
+  color:var(--text);
+}
+.site-header{background:rgba(9,9,9,.86);border-bottom-color:rgba(224,179,79,.18)}
+.nav{background:rgba(224,179,79,.035);border-color:rgba(224,179,79,.16);color:#e0d7c9}
+.nav>a:not(.nav-cta):hover{background:rgba(224,179,79,.09);color:#fff}
+.nav .nav-cta{border-color:rgba(224,179,79,.48);background:linear-gradient(110deg,rgba(201,107,61,.22),rgba(224,179,79,.13))}
+.nav .nav-cta:hover{background:linear-gradient(110deg,#b95e36,#d7a640)}
+h1 em,h2 em{color:var(--brand-metal-light)}
+.eyebrow,.section-kicker,.service-no,.case-meta,.equipment-grid span,.audience-card>span{color:var(--brand-metal)}
+.pulse{background:var(--brand-metal);box-shadow:0 0 15px rgba(224,179,79,.7)}
+.button-primary{background:linear-gradient(120deg,#f2d985,#d9aa42 56%,#bf673b);color:#17110a;box-shadow:0 10px 34px rgba(201,107,61,.2)}
+.button-primary:hover{background:linear-gradient(120deg,#fae7a8,#e5b84d 58%,#ce7545);color:#17110a}
+.text-link span,.under-link,.service-arrow,.contact-panel i,.audience-card b{color:var(--brand-metal-light)}
+.under-link{border-color:var(--brand-metal)}
+.art-core{background:radial-gradient(circle at 50% 42%,#67452b 0%,#2a1c13 46%,#0b0908 79%);border-color:rgba(224,179,79,.68);box-shadow:0 0 65px rgba(201,107,61,.2),0 0 120px rgba(224,179,79,.16),inset 0 0 38px rgba(224,179,79,.12)}
+.art-orbit,.orbit-two{border-color:rgba(224,179,79,.45)}
+.art-line,.case-visual:after{background:linear-gradient(90deg,transparent,var(--brand-metal),transparent)}
+.tag-top,.tag-bottom{color:#e5d2a8}
+.sound-wave{filter:drop-shadow(0 0 11px rgba(201,107,61,.32)) drop-shadow(0 0 5px rgba(224,179,79,.2))}
+.sound-wave i{background:linear-gradient(180deg,rgba(244,198,91,.98),rgba(201,107,61,.32))}
+.services,.portfolio{background:linear-gradient(180deg,rgba(224,179,79,.025),rgba(201,107,61,.012))}
+.equipment-grid>div,.case-card,.dev-project-card,.music-track-card,.music-price-card{
+  background:linear-gradient(145deg,rgba(39,29,21,.92),rgba(15,13,11,.98));
+  border-color:rgba(224,179,79,.19);
+}
+.case-card:hover,.dev-project-card:hover,.music-track-card:hover,.music-price-card:hover,.equipment-grid>div:hover{
+  border-color:rgba(224,179,79,.52);
+  box-shadow:0 24px 65px rgba(0,0,0,.32),0 0 30px rgba(201,107,61,.08);
+}
+.case-visual,.visual-casabloco,.visual-bosque,.visual-vidadura,.visual-arena,.visual-blackrio,.visual-mamute{
+  background:radial-gradient(circle at 72% 30%,rgba(201,107,61,.34),transparent 31%),linear-gradient(135deg,#38271b,#100e0c 76%);
+}
+.case-visual span,.case-tags span{color:#ead9bd}
+.case-tags span{border-color:rgba(224,179,79,.23)}
+.audience-card{border-color:rgba(224,179,79,.22);background:linear-gradient(150deg,rgba(47,34,23,.78),rgba(17,14,11,.92))}
+.audience-card:before{background:radial-gradient(360px circle at var(--pointer-x,50%) var(--pointer-y,50%),rgba(224,179,79,.16),transparent 58%)}
+.audience-card:hover{border-color:rgba(224,179,79,.58)}
+.contact-panel a:hover,.service-list article:hover{background:linear-gradient(90deg,rgba(224,179,79,.07),transparent 72%)}
+.scroll-progress{background:rgba(224,179,79,.12)}
+.scroll-progress span{background:linear-gradient(90deg,#b95e36,#e0b34f,#f3d887)}
+.back-to-top{border-color:rgba(224,179,79,.4);color:var(--brand-metal-light)}
+.section-kicker:before{filter:sepia(.5) saturate(1.25) drop-shadow(0 0 6px rgba(224,179,79,.3))}
+::selection{background:rgba(224,179,79,.34);color:#fff}
+@media(max-width:1050px){.nav{background:rgba(15,12,10,.98);border-color:rgba(224,179,79,.2)}}
