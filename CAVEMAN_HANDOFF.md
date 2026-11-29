@@ -73,3 +73,15 @@ REVERT GLASS BUBBLES (2026-11-29):
 - Removed the complete appended "BOLHAS DE VIDRO" CSS override block from styles.css. The previous organic copper/amber liquid forms remain as before the bubble experiment.
 - Revert CSS commit: 529b3290ee6210284ff9260fe27442f6aae83202.
 - Confirm the newest GitHub Pages Actions run before claiming deployment.
+
+
+MONOCHROME EDITORIAL REDESIGN (2026-11-29):
+- User chose to retain the full multidisciplinary professional-services website while adopting the supplied minimalist dark artist-site visual direction.
+- Reworked header into split navigation with centered PRINCE' GUTT pill; on mobile, navigation slides in as a full-screen right-to-left panel.
+- Replaced the warm accent palette and external display fonts with a pure-black, white/grey system-font treatment.
+- Hero now prioritizes centered typography and clear service positioning; decorative 3D/orbit/organic hero art is hidden and the organic shape spans were removed from HTML. No bubbles.
+- Cards, service rows, buttons and lead form now use restrained monochrome frosted surfaces, subtle borders and small radii. Images remain the source of color; hover motion is limited to gentle lift/darken.
+- Preserved existing professional service, audio, music, development, equipment, portfolio, pricing and contact content; no new artist-store/tour pages were invented.
+- Removed the extra pointer-driven 3D tilt script; retained scroll reveal, lead WhatsApp helper and reduced-motion handling.
+- Commits: HTML ecbc9df2ebcc986e85930fe7efa34cade8c817d2 + header fix 1937129c66dacaafae040aa2ad325bf558ecb9cd; CSS 52c1881c0a880d4b886fa96e04c248cbe68f1313 + responsive fix 3303957cd255d9609576aa3be4d6c9049ef7cf24; JS 94fbe71e2f1b4d17c24772b323eb2d1ad15954de.
+- Need verify latest GitHub Pages workflow. Visual browser QA has not been performed.
