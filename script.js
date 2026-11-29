@@ -203,7 +203,7 @@ if(!reduceMotion&&'IntersectionObserver' in window){
   const finePointer=window.matchMedia('(pointer:fine)').matches;
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(!finePointer||reduced)return;
-  const cards=document.querySelectorAll('.audience-card,.case-card,.dev-project-card,.music-track-card,.music-price-card,.equipment-grid>div');
+  const cards=document.querySelectorAll('.audience-card,.case-card,.dev-project-card,.music-track-card,.music-price-card,.equipment-grid>div,.service-list article');
   cards.forEach(card=>{
     let frame=0;
     const reset=()=>{
@@ -219,9 +219,10 @@ if(!reduceMotion&&'IntersectionObserver' in window){
         const rect=card.getBoundingClientRect();
         const px=(event.clientX-rect.left)/rect.width;
         const py=(event.clientY-rect.top)/rect.height;
-        const ry=(px-.5)*9;
-        const rx=(.5-py)*8;
-        card.style.transform='perspective(1000px) translateY(-5px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateZ(5px)';
+        const strength=card.matches('.service-list article')?5:9;
+        const ry=(px-.5)*strength;
+        const rx=(.5-py)*(strength*.88);
+        card.style.transform='perspective(1000px) translateY(-3px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translateZ(5px)';
         card.style.setProperty('--tilt-x',(px*100)+'%');
         card.style.setProperty('--tilt-y',(py*100)+'%');
         card.classList.add('tilt-ready');
