@@ -176,8 +176,12 @@ if(!reduceMotion&&'IntersectionObserver' in window){
     if(!frame.dataset.loaded){
       frame.dataset.loaded='true';
       frame.addEventListener('load',()=>{
-        command(frame,'mute');
-        command(frame,'playVideo');
+        // The iframe may finish loading after the visitor has already scrolled away.
+        // Only start it if it is still the currently selected visible player.
+        if(active===frame){
+          command(frame,'mute');
+          command(frame,'playVideo');
+        }
       },{once:true});
       frame.src=frame.dataset.src;
     }else{

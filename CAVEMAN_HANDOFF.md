@@ -120,3 +120,10 @@ MOBILE EXPERIENCE UPDATE:
 - Navegadores sem IntersectionObserver mantêm fallback de reprodução manual.
 - Autoplay com áudio não é garantido: navegadores bloqueiam esse comportamento por política de reprodução automática.
 - Preservados IDs, títulos, offsets start, ordem, cards e links externos das 13 faixas.
+
+
+## AUTOPLAY RACE-CONDITION GUARD — 2026-12-01
+- Follow-up static review found a loading race: a player could finish loading after it had left the viewport and receive a late play command.
+- The iframe load handler now checks that the frame is still the active/visible selection before sending mute/play commands.
+- This preserves one-active-player behavior when scrolling quickly between cards and prevents delayed off-screen playback.
+- GitHub Pages build/deploy must be re-verified for this follow-up commit. Browser/device visual QA is still not claimed.
