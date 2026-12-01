@@ -54,3 +54,5 @@ MOBILE EXPERIENCE UPDATE:
 - Safe areas e preferência de movimento reduzido consideradas.
 - Sem mudanças de conteúdo, preços ou versão desktop.
 - Aguardando workflow GitHub Pages do commit mobile; sem alegação de inspeção visual em navegador.
+
+- Correção de seletores do menu mobile: os links são filhos dos grupos .nav-left/.nav-right; a animação e o layout agora miram explicitamente essa estrutura real do HTML.
