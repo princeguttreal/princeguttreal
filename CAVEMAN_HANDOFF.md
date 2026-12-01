@@ -71,3 +71,7 @@ MOBILE EXPERIENCE UPDATE:
 - Auditoria estática anterior às correções: 16 IDs únicos, zero destinos internos ausentes, zero imagens sem alt, CSS com chaves balanceadas; detectados hero sem composição, menu mobile sem flex-direction column e touch-action:none no body.
 - Não foram alterados serviços, preços, portfolio, contactos nem conteúdo de ÁLBUM ZERO / WELCOME TO RJ.
 - Sem inspeção visual real em navegador; validar workflow de Pages e, se possível, pedir screenshot mobile/desktop para QA visual final.
+
+
+- Pós-deploy, conferência de cascata CSS encontrou mais dois pontos herdados da estrutura de navegação com wrappers: grupos .nav-group não tinham layout horizontal explícito no desktop e a logo do cabeçalho estava limitada a uma caixa de 52x52. Corrigido: grupos horizontais com espaçamento fluido em desktop/tablet e empilhamento vertical em mobile; logo de cabeçalho agora usa proporção natural com limites responsivos, sem corte/compressão.
+- Workflow da revisão principal 46547984139 concluiu build e deploy com success para o commit 30277f188d87385a2dd83f36d1312acf79a0412a.

@@ -1061,3 +1061,39 @@ body{letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:op
   .menu-toggle i{transition:none!important}
   .hero-art,.hero-logo{animation:none!important}
 }
+
+
+/* NAV + LOGO FINAL ALIGNMENT — desktop and mobile */
+.nav .nav-group{
+  display:flex;
+  align-items:center;
+  gap:clamp(13px,1.65vw,24px);
+}
+.nav .nav-group a:not(.nav-cta){padding:9px 3px}
+.site-header>.brand{
+  width:auto;
+  max-width:min(42vw,180px);
+  padding:0;
+}
+.site-header>.brand .brand-logo{
+  display:block;
+  width:auto;
+  height:52px;
+  max-width:100%;
+  object-fit:contain;
+  object-position:left center;
+}
+@media (max-width:1050px) and (min-width:801px){
+  .nav .nav-group{gap:clamp(8px,1.15vw,13px)}
+  .nav{gap:10px;padding-inline:7px}
+}
+@media (max-width:800px){
+  .nav .nav-group{align-items:stretch;gap:0}
+  .site-header>.brand{max-width:calc(100vw - 120px)}
+  .site-header>.brand .brand-logo{
+    height:44px;
+    max-width:calc(100vw - 132px);
+    width:auto;
+    object-position:left center;
+  }
+}
