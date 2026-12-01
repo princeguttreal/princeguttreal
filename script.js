@@ -160,3 +160,48 @@ if(!reduceMotion&&'IntersectionObserver' in window){
   document.addEventListener('click',event=>{if(event.target.closest('.menu-toggle,.nav a'))requestAnimationFrame(update);});
   update();
 })();
+
+
+// Autoplay muted original music previews only while their cards are on screen.
+(()=>{
+  const frames=[...document.querySelectorAll('#autoral .original-video-frame iframe[data-src]')];
+  if(!frames.length)return;
+  const command=(frame,func)=>{
+    try{frame.contentWindow?.postMessage(JSON.stringify({event:'command',func,args:[]}), '*');}catch(_error){}
+  };
+  let active=null;
+  const start=frame=>{
+    if(active&&active!==frame)command(active,'pauseVideo');
+    active=frame;
+    if(!frame.dataset.loaded){
+      frame.dataset.loaded='true';
+      frame.addEventListener('load',()=>{
+        command(frame,'mute');
+        command(frame,'playVideo');
+      },{once:true});
+      frame.src=frame.dataset.src;
+    }else{
+      command(frame,'mute');
+      command(frame,'playVideo');
+    }
+  };
+  const stop=frame=>{
+    command(frame,'pauseVideo');
+    if(active===frame)active=null;
+  };
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting&&entry.intersectionRatio>=.45)start(entry.target);
+        else stop(entry.target);
+      });
+    },{threshold:[0,.45,.7],rootMargin:'0px 0px -4% 0px'});
+    frames.forEach(frame=>observer.observe(frame));
+  }else{
+    // Older browsers keep the normal YouTube click-to-play experience.
+    frames.forEach(frame=>{frame.src=frame.dataset.src.replace('&autoplay=1','');});
+  }
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden&&active)stop(active);
+  });
+})();

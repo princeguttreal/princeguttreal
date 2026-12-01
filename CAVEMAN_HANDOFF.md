@@ -110,3 +110,13 @@ MOBILE EXPERIENCE UPDATE:
 - Updated each embedded YouTube iframe title for accessibility/context to match its track name.
 - Preserved video IDs, si parameters, start offsets, card order, links, and all other portfolio content.
 - HTML checks must confirm all 13 exact titles and matching iframe labels before declaring complete.
+
+
+## AUTOPLAY — MÚSICA AUTORAL — 2026-12-01
+- Os 13 embeds da seção #autoral agora carregam somente quando entram na área visível (IntersectionObserver), reduzindo carregamento inicial.
+- Ao entrar em tela, o vídeo inicia automaticamente sem áudio (mute=1), com controles nativos do YouTube para o visitante ativar o som.
+- Apenas um player fica ativo por vez; ao sair da área visível ou ao trocar de faixa, o player anterior recebe pauseVideo.
+- Ao ocultar a aba, o player ativo é pausado.
+- Navegadores sem IntersectionObserver mantêm fallback de reprodução manual.
+- Autoplay com áudio não é garantido: navegadores bloqueiam esse comportamento por política de reprodução automática.
+- Preservados IDs, títulos, offsets start, ordem, cards e links externos das 13 faixas.
