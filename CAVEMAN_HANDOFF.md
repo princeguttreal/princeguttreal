@@ -94,3 +94,12 @@ MOBILE EXPERIENCE UPDATE:
 - Hero logo is centered in the core with no left-offset compensation, larger 82% fit, contain sizing, and centered object positioning.
 - Mobile hero artwork is explicitly kept in its own flow below the copy to prevent collision with the lead paragraph.
 - Both positions use the same official logo asset. Verify GitHub Actions deployment before claiming publication. Visual device QA remains separate.
+
+
+## MÚSICA AUTORAL — YOUTUBE EMBEDS — 2026-11-30
+- Replaced the 13 click-through thumbnail links in #autoral with inline responsive YouTube iframe previews.
+- Preserved the exact 13 video IDs, si query values, and requested start offsets from the user.
+- Each iframe uses loading="lazy", a descriptive title, strict-origin-when-cross-origin referrer policy, allowfullscreen, and a 16:9 responsive container.
+- Preserved the AUTORAL 01–13 visual index and existing track-card copy/links below the player.
+- Scoped the replacement strictly to #autoral; similarly styled cards in other portfolio sections were not changed.
+- Verify HTML count, exact embed IDs/start offsets, CSS balance and GitHub Actions build/deploy before claiming live.
