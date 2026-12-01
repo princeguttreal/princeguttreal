@@ -1004,3 +1004,60 @@ body{letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:op
   .nav.open .nav-right .nav-cta{opacity:1;transform:translateY(0);transition-delay:.24s}
   .nav .nav-cta{width:100%;display:flex;justify-content:center;align-items:center}
 }
+
+
+/* FINAL REVIEW — logo hero, menu mobile e legibilidade */
+@media (min-width:801px){
+  .hero-copy{width:min(54%,620px);max-width:620px}
+  .hero h1{max-width:620px}
+  .hero-art{right:4%;width:min(38vw,520px);opacity:.9}
+}
+@media (min-width:801px) and (max-width:1050px){
+  .hero-copy{width:54%;max-width:540px}
+  .hero-art{right:1%;width:35vw;opacity:.62}
+}
+@media (max-width:800px){
+  .nav{
+    flex-direction:column;
+    align-items:stretch;
+    justify-content:flex-start;
+    gap:0;
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+  }
+  .nav .nav-group{display:flex;flex-direction:column;align-items:stretch;width:100%}
+  .menu-toggle i{transition:transform .28s ease}
+  .menu-toggle.is-open i:first-child{transform:translateY(3px) rotate(45deg)}
+  .menu-toggle.is-open i:last-child{transform:translateY(-3px) rotate(-45deg)}
+  body.menu-open{overflow:hidden;touch-action:auto}
+  .hero{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    min-height:calc(100svh - 72px);
+    padding:clamp(112px,15vh,140px) 7% 92px;
+  }
+  .hero-copy{width:100%;max-width:620px}
+  .hero-art{
+    position:relative;
+    top:auto;right:auto;bottom:auto;
+    align-self:center;
+    width:min(70vw,310px);
+    margin:34px auto 8px;
+    opacity:.86;
+    transform:none!important;
+    flex:0 0 auto;
+  }
+  .hero-logo{left:8%;width:76%;height:76%}
+  .hero-foot{left:7%;right:7%;bottom:18px}
+}
+@media (max-width:380px){
+  .hero{padding-left:6%;padding-right:6%;padding-bottom:92px}
+  .hero-art{width:min(68vw,270px);margin-top:28px}
+  .hero h1{font-size:clamp(44px,12.5vw,56px)}
+}
+@media (prefers-reduced-motion:reduce){
+  .menu-toggle i{transition:none!important}
+  .hero-art,.hero-logo{animation:none!important}
+}

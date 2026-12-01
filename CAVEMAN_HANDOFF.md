@@ -56,3 +56,18 @@ MOBILE EXPERIENCE UPDATE:
 - Aguardando workflow GitHub Pages do commit mobile; sem alegação de inspeção visual em navegador.
 
 - Correção de seletores do menu mobile: os links são filhos dos grupos .nav-left/.nav-right; a animação e o layout agora miram explicitamente essa estrutura real do HTML.
+
+
+## FINAL REVIEW — LOGO + MOBILE + STATIC AUDIT
+- HEAD de partida: c64f15d64661a1190cdb789aafc1101c39c7bd62; branch main; nenhuma PR aberta.
+- Último workflow anterior 46547080599 concluiu build e deploy com sucesso.
+- Encontrado e corrigido: o HTML da home não continha a composição .hero-art/.art-core/.hero-logo, apesar de o CSS 3D estar preservado. A logo oficial logo-site.webp.webp agora está integrada ao núcleo da esfera no hero.
+- Corrigido o logotipo do cabeçalho: removido span textual que herdava dimensões de selo quadrado; substituído pela imagem oficial com dimensões responsivas. Mantido o logotipo do rodapé.
+- Corrigido menu mobile: grupos de links agora empilhados verticalmente, menu com rolagem interna, sem bloquear gestos de toque; ícone alterna para fechar, foco vai ao primeiro link e retorna ao botão, Escape fecha e resize acima de 800px limpa o estado.
+- Reorganizado hero mobile em fluxo vertical para separar texto, CTA e esfera/logo; reduz risco de sobreposição e preserva a marca visível.
+- Fontes DM Sans e Space Grotesk agora são carregadas explicitamente, conforme tokens tipográficos existentes no CSS.
+- Links externos target=_blank normalizados para rel=noopener noreferrer.
+- Corrigida numeração sequencial dos títulos de seção (01–09).
+- Auditoria estática anterior às correções: 16 IDs únicos, zero destinos internos ausentes, zero imagens sem alt, CSS com chaves balanceadas; detectados hero sem composição, menu mobile sem flex-direction column e touch-action:none no body.
+- Não foram alterados serviços, preços, portfolio, contactos nem conteúdo de ÁLBUM ZERO / WELCOME TO RJ.
+- Sem inspeção visual real em navegador; validar workflow de Pages e, se possível, pedir screenshot mobile/desktop para QA visual final.
