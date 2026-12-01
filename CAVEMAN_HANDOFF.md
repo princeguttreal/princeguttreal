@@ -103,3 +103,10 @@ MOBILE EXPERIENCE UPDATE:
 - Preserved the AUTORAL 01–13 visual index and existing track-card copy/links below the player.
 - Scoped the replacement strictly to #autoral; similarly styled cards in other portfolio sections were not changed.
 - Verify HTML count, exact embed IDs/start offsets, CSS balance and GitHub Actions build/deploy before claiming live.
+
+
+## MÚSICA AUTORAL — TÍTULOS OFICIAIS — 2026-12-01
+- Updated the 13 visible track titles in the #autoral cards using the exact names and featured-artist credits supplied by the user.
+- Updated each embedded YouTube iframe title for accessibility/context to match its track name.
+- Preserved video IDs, si parameters, start offsets, card order, links, and all other portfolio content.
+- HTML checks must confirm all 13 exact titles and matching iframe labels before declaring complete.
