@@ -1309,3 +1309,50 @@ h2{color:#f4efe7;text-wrap:balance}
 @media(max-width:520px){
   .original-video-frame .music-track-index{font-size:7px;left:7px;bottom:6px}
 }
+
+
+/* HERO LOGO ISOLATION — keep the brand sphere in its own desktop column */
+@media (min-width:801px){
+  #inicio.hero{
+    display:grid;
+    grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);
+    grid-template-rows:auto;
+    align-items:center;
+  }
+  #inicio.hero > .hero-copy{
+    grid-column:1;
+    grid-row:1;
+    min-width:0;
+    position:relative;
+    z-index:2;
+  }
+  #inicio.hero > .hero-art{
+    grid-column:2;
+    grid-row:1;
+    justify-self:end;
+    align-self:center;
+    position:relative;
+    inset:auto;
+    width:min(100%,560px);
+    max-width:100%;
+    margin:0;
+    z-index:1;
+    pointer-events:none;
+  }
+  #inicio.hero > .hero-foot{
+    grid-column:1 / -1;
+  }
+}
+@media (max-width:800px){
+  #inicio.hero > .hero-copy,
+  #inicio.hero > .hero-art,
+  #inicio.hero > .hero-foot{
+    grid-column:auto;
+    grid-row:auto;
+  }
+  #inicio.hero > .hero-art{
+    position:relative;
+    inset:auto;
+    margin:30px auto 0;
+  }
+}

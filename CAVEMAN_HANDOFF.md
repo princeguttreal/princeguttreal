@@ -127,3 +127,11 @@ MOBILE EXPERIENCE UPDATE:
 - The iframe load handler now checks that the frame is still the active/visible selection before sending mute/play commands.
 - This preserves one-active-player behavior when scrolling quickly between cards and prevents delayed off-screen playback.
 - GitHub Pages build/deploy must be re-verified for this follow-up commit. Browser/device visual QA is still not claimed.
+
+
+## HERO LOGO ISOLATION — 2026-12-01
+- User reported a stray/overlapping logo above the hero headline word “ENTREGAS”.
+- Added an explicit desktop grid placement for the hero copy (column 1) and decorative brand sphere (column 2), preventing the sphere/logo from entering the headline's text area.
+- Kept the mobile hero in its existing stacked flow and explicitly reset grid placement there.
+- No HTML, logo asset, services, pricing, or portfolio content changed.
+- Verify GitHub Pages build/deploy before claiming publication. Browser/device visual QA remains unclaimed.
