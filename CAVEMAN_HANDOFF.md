@@ -85,3 +85,12 @@ MOBILE EXPERIENCE UPDATE:
 - Preserved all service sections, prices, portfolio items, contact details and music links; no ÁLBUM ZERO / WELCOME TO RJ content.
 - Static and deployment verification still required after commit. No claim of visual browser QA.
 - Next: audit all sections and links, verify GitHub Pages Actions, then request screenshots only if a genuine device-rendered visual check remains unavailable.
+
+
+## LOGO POSITIONING FIX — 2026-11-30
+- User specifically requested correction of the logo in the homepage hero and navigation/header.
+- Header logo sizing now uses natural image proportions, explicit width:auto, 58px desktop / 52px mobile (48px on very narrow screens), with responsive max-width and consistent left alignment.
+- Removed the previous 360-degree hover rotation from the header logo; replaced it with a restrained lift and subtle shadow.
+- Hero logo is centered in the core with no left-offset compensation, larger 82% fit, contain sizing, and centered object positioning.
+- Mobile hero artwork is explicitly kept in its own flow below the copy to prevent collision with the lead paragraph.
+- Both positions use the same official logo asset. Verify GitHub Actions deployment before claiming publication. Visual device QA remains separate.
