@@ -539,9 +539,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
   display:flex;align-items:center;gap:11px;
 }
 .section-kicker:before{
-  content:"";display:inline-block;flex:0 0 17px;width:17px;height:17px;
-  background:url("logo-site.webp.webp") center/contain no-repeat;
-  opacity:.72;filter:drop-shadow(0 0 5px rgba(215,179,106,.25));
+  content:"";display:inline-block;flex:0 0 17px;width:17px;height:1px;
+  background:linear-gradient(90deg,rgba(215,179,106,.35),var(--brand-metal));
+  opacity:1;filter:none;
 }
 @media(max-width:800px){
   .brand-logo{height:47px;max-width:142px}

@@ -2,7 +2,7 @@
 
 APP: PRINCE' GUTT
 WORKSTREAM: Site institucional / portfólio profissional
-STATE: Visual premium anterior restaurado no GitHub; publicação pendente de confirmação
+STATE: Visual premium anterior restaurado; removido pseudo-elemento de logo sobreposto; publicação pendente de confirmação
 MODE: WATCH
 CANONICAL SOURCE: GitHub — princeguttreal/princeguttreal
 BRANCH: main
@@ -30,6 +30,11 @@ INVARIANTS:
 - Não inserir nem promover ÁLBUM ZERO / WELCOME TO RJ sem autorização.
 - Não inventar fotos, créditos, datas, resultados ou validação visual.
 - Não usar Vercel como destino de publicação.
+
+FIX EXTRA LOGO:
+- Removido o uso de logo-site.webp.webp como imagem de fundo do pseudo-elemento .section-kicker:before, que era um elemento decorativo adicional; o marcador das seções permanece como traço metálico fino.
+- Mantidas as logos intencionais do cabeçalho e do núcleo 3D do hero.
+- CSS commit a ser verificado após publicação.
 
 NEXT:
 1. Verificar o novo workflow GitHub Pages e confirmar build + deploy.
