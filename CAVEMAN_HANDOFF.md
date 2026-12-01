@@ -43,3 +43,14 @@ NEXT:
 
 VERIFY-FIRST:
 Antes de nova alteração, consultar HEAD, branches, PRs/issues e workflows. Estado remoto > handoff > memória > conversa.
+
+
+MOBILE EXPERIENCE UPDATE:
+- Refinamento mobile aplicado em CSS/JS, preservando a identidade escura premium e os detalhes cobre/dourado.
+- Menu mobile em tela cheia, com transição lateral, links grandes e entrada escalonada; scroll do fundo bloqueado enquanto aberto.
+- Hero reorganizado para leitura vertical, tipografia fluida, CTA de largura total e arte 3D reposicionada para não competir com o texto.
+- Espaçamentos, tamanhos, cards, listas de serviços, portfólio e contatos ajustados para toque e telas estreitas.
+- CTA fixo de orçamento via WhatsApp aparece após a saída do hero e se oculta quando a seção de contato entra em cena.
+- Safe areas e preferência de movimento reduzido consideradas.
+- Sem mudanças de conteúdo, preços ou versão desktop.
+- Aguardando workflow GitHub Pages do commit mobile; sem alegação de inspeção visual em navegador.

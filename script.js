@@ -125,3 +125,30 @@ if(!reduceMotion&&'IntersectionObserver' in window){
   context.addEventListener('input',update);
   update();
 })();
+
+
+// Mobile conversion dock: WhatsApp action after the visitor passes the hero.
+(()=>{
+  if(!window.matchMedia('(max-width:800px)').matches)return;
+  const dock=document.createElement('a');
+  dock.className='mobile-quick-cta';
+  dock.href='https://wa.me/5521975542783?text='+encodeURIComponent("Olá, Prince' Gutt! Vim pelo site e gostaria de conversar sobre um projeto.");
+  dock.target='_blank';dock.rel='noopener noreferrer';
+  dock.setAttribute('aria-label','Solicitar orçamento pelo WhatsApp');
+  dock.innerHTML='<span>Solicitar orçamento</span><span aria-hidden="true">↗</span>';
+  document.body.append(dock);
+  const contact=document.querySelector('#contato');
+  let contactVisible=false;
+  if(contact&&'IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{contactVisible=entries.some(entry=>entry.isIntersecting);update();},{threshold:.08});
+    observer.observe(contact);
+  }
+  const update=()=>{
+    const show=window.scrollY>420&&!contactVisible&&!document.body.classList.contains('menu-open');
+    dock.classList.toggle('is-visible',show);
+    dock.setAttribute('aria-hidden',String(!show));dock.tabIndex=show?0:-1;
+  };
+  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update,{passive:true});
+  document.addEventListener('click',event=>{if(event.target.closest('.menu-toggle,.nav a'))requestAnimationFrame(update);});
+  update();
+})();
