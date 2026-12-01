@@ -75,3 +75,13 @@ MOBILE EXPERIENCE UPDATE:
 
 - Pós-deploy, conferência de cascata CSS encontrou mais dois pontos herdados da estrutura de navegação com wrappers: grupos .nav-group não tinham layout horizontal explícito no desktop e a logo do cabeçalho estava limitada a uma caixa de 52x52. Corrigido: grupos horizontais com espaçamento fluido em desktop/tablet e empilhamento vertical em mobile; logo de cabeçalho agora usa proporção natural com limites responsivos, sem corte/compressão.
 - Workflow da revisão principal 46547984139 concluiu build e deploy com success para o commit 30277f188d87385a2dd83f36d1312acf79a0412a.
+
+
+## COMMERCIAL QUALITY PASS — IN PROGRESS
+- User explicitly rejected the previous visual quality and requested a complete professional/commercial revision.
+- Reworked hero messaging around business outcomes, with a single project-focused WhatsApp CTA.
+- Rebuilt hero layout as a real desktop grid and mobile vertical flow; decorative 3D brand sphere now occupies its own layout space and cannot overlap copy.
+- Applied a consistent dark graphite / warm brass visual system, refined typography, stronger contrast, restrained borders and clearer CTA hierarchy.
+- Preserved all service sections, prices, portfolio items, contact details and music links; no ÁLBUM ZERO / WELCOME TO RJ content.
+- Static and deployment verification still required after commit. No claim of visual browser QA.
+- Next: audit all sections and links, verify GitHub Pages Actions, then request screenshots only if a genuine device-rendered visual check remains unavailable.
