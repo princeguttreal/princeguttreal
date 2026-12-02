@@ -1450,3 +1450,112 @@ h2{color:#f4efe7;text-wrap:balance}
 @media(prefers-reduced-motion:reduce){
   #inicio .hero-art,#inicio .hero-art *{animation:none!important;transition:none!important}
 }
+
+
+/* SIGA — structural header + isolated hero marks, 2026-12-02 */
+.site-header{
+  display:grid!important;
+  grid-template-columns:minmax(150px,1fr) auto minmax(150px,1fr)!important;
+  align-items:center!important;
+  justify-content:initial!important;
+  column-gap:clamp(12px,2vw,28px)!important;
+}
+.site-header>.brand{
+  grid-column:1!important;
+  grid-row:1!important;
+  justify-self:start!important;
+  align-self:center!important;
+  position:relative!important;
+  inset:auto!important;
+  transform:none!important;
+  left:auto!important;
+  top:auto!important;
+  right:auto!important;
+  bottom:auto!important;
+  margin:0!important;
+  padding:0!important;
+  width:auto!important;
+  min-height:0!important;
+  max-width:min(100%,190px)!important;
+  z-index:13!important;
+}
+.site-header>.brand .brand-logo{
+  display:block!important;
+  width:auto!important;
+  height:52px!important;
+  max-width:100%!important;
+  max-height:52px!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+}
+.site-header>.nav{
+  grid-column:2!important;
+  grid-row:1!important;
+  justify-self:center!important;
+  align-self:center!important;
+  position:relative!important;
+  inset:auto!important;
+  left:auto!important;
+  top:auto!important;
+  transform:none!important;
+  margin:0!important;
+  width:max-content!important;
+  max-width:100%!important;
+}
+.site-header>.menu-toggle{
+  grid-column:3!important;
+  grid-row:1!important;
+  justify-self:end!important;
+  align-self:center!important;
+}
+#inicio .hero-copy,
+#inicio .hero-copy *{
+  background-image:none!important;
+}
+#inicio .hero-copy::before,
+#inicio .hero-copy::after,
+#inicio .hero-copy *::before,
+#inicio .hero-copy *::after{
+  content:none!important;
+  display:none!important;
+  background-image:none!important;
+}
+#inicio .hero-copy img,
+#inicio .hero-copy picture,
+#inicio .hero-copy [class*="brand"],
+#inicio .hero-copy [class*="logo"]{
+  display:none!important;
+}
+#inicio .hero-art .hero-logo{
+  display:block!important;
+}
+@media(min-width:1051px){
+  .site-header>.nav{display:flex!important}
+  .site-header>.menu-toggle{display:none!important}
+}
+@media(max-width:1050px){
+  .site-header{
+    grid-template-columns:minmax(0,1fr) auto!important;
+  }
+  .site-header>.brand{grid-column:1!important}
+  .site-header>.nav{
+    grid-column:1 / -1!important;
+    grid-row:2!important;
+    display:none!important;
+    position:absolute!important;
+    top:100%!important;
+    left:0!important;
+    right:0!important;
+    width:100%!important;
+    max-width:none!important;
+    transform:none!important;
+  }
+  .site-header>.nav.open{display:flex!important}
+  .site-header>.menu-toggle{grid-column:2!important;grid-row:1!important;display:flex!important}
+}
+@media(max-width:800px){
+  .site-header>.brand .brand-logo{height:46px!important;max-height:46px!important;max-width:min(154px,calc(100vw - 110px))!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-header>.brand .brand-logo{animation:none!important;transition:none!important}
+}

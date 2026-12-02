@@ -147,3 +147,13 @@ MOBILE EXPERIENCE UPDATE:
 - Added a stylesheet cache-busting version in index.html so browsers request the corrected CSS.
 - Static review notes: the stylesheet contains several generations of appended overrides; this pass adds a final scoped layer rather than deleting historical styling without visual regression tooling. A full browser/device QA pass remains necessary for pixel-level spacing and animation feel.
 - No service, pricing, portfolio, contact, music title, video ID, or external destination was intentionally changed.
+
+
+## SIGA RESUME — HEADER STRUCTURE + HERO LOGO ISOLATION — 2026-12-02
+- Verified branch main at b8b588289c875002792ef50ed6514444c3fd1bcf; no open PRs; latest GitHub Pages run 46910038399 completed build and deploy successfully.
+- Source HTML contains exactly two intended logo image elements: one inside the header brand anchor and one inside #inicio .hero-art .art-core. No logo image exists in .hero-copy markup.
+- Existing CSS had contradictory late overrides: desktop grid placement for the header brand was later overridden by absolute positioning; nav positioning was also repeatedly redefined. This is a credible source of the header mark appearing outside its intended header alignment.
+- Added a final structural header grid: brand occupies left column, navigation centered, menu toggle right; tablet/mobile collapse to brand + toggle with nav dropdown.
+- Explicitly suppress pseudo-elements and logo/background artifacts within #inicio .hero-copy while retaining the single logo in the right-side sphere.
+- Preserved HTML content, logo assets, services, pricing, portfolio, contact details, and music embeds.
+- CSS remains historically layered; this is a scoped stabilization, not a full stylesheet refactor. Browser visual regression at desktop/tablet/mobile remains required and is not claimed.
