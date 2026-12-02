@@ -189,3 +189,14 @@ MOBILE EXPERIENCE UPDATE:
 - No service, price, portfolio, contact, music embed or other brand asset was changed.
 - CSS cache-buster advanced to `20261202-saturn-logo` so browsers request the new orbital/logo rules.
 - Verify GitHub Pages Actions build/deploy after this commit. Do not claim visual browser QA; user confirmation remains required.
+
+
+## SIGA — SATURN LOGO CENTRAL + ÓRBITAS SIMÉTRICAS — 2026-12-02
+- Confirmado o logo oficial dentro do núcleo circular .art-core, além da marca preservada no cabeçalho; logos do rodapé continuam suprimidas.
+- Reforçado o centro geométrico do logo com posicionamento absoluto em 50%/50%, translate(-50%,-50%), object-fit:contain e dimensões proporcionais ao núcleo.
+- Núcleo circular mantido com proporção 1:1 e sem flutuação/deslocamento, para que a marca permaneça estável enquanto os anéis se movem.
+- Dois anéis orbitais giram suavemente em sentidos opostos, com duração idêntica de 34 segundos e eixos inclinados complementares; movimento linear contínuo sem acelerações ou solavancos.
+- Mantida a regra prefers-reduced-motion e a decisão anterior de ocultar a esfera no mobile estreito para evitar colisão com o título.
+- Nenhum conteúdo de serviços, preços, portfólio, contatos ou vídeos foi alterado.
+- Cache-buster do CSS atualizado para 20261202-saturn-symmetry.
+- Confirmar GitHub Actions build/deploy; validação visual em navegador continua dependendo de conferência no site publicado.
