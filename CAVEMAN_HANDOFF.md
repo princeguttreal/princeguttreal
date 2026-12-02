@@ -157,3 +157,13 @@ MOBILE EXPERIENCE UPDATE:
 - Explicitly suppress pseudo-elements and logo/background artifacts within #inicio .hero-copy while retaining the single logo in the right-side sphere.
 - Preserved HTML content, logo assets, services, pricing, portfolio, contact details, and music embeds.
 - CSS remains historically layered; this is a scoped stabilization, not a full stylesheet refactor. Browser visual regression at desktop/tablet/mobile remains required and is not claimed.
+
+
+## SIGA — MOBILE HERO STRAY LOGO — 2026-12-02
+- User screenshot shows the stray small mark overlapping the hero headline in a narrow/mobile viewport; the main desktop header alignment is now corrected.
+- Current HTML contains exactly two logo images: the header .brand-logo and the large .hero-art .hero-logo. The hero-copy contains no logo image node.
+- CSS inspection shows the hero-art sphere is intentionally repositioned for mobile at several historical breakpoints. Its logo can therefore appear as a small isolated mark over/near the copy when narrow-layout overrides interact.
+- Hide the decorative .hero-art sphere entirely at <=800px. Keep the large sphere/logo on desktop in the right hero column, as requested.
+- Also constrain mobile H1 to the available width with normal wrapping to address the headline clipping visible in the screenshot.
+- No desktop hero composition, header logo, service copy, pricing, portfolio, contact, or music embeds changed.
+- Build/deploy and real-device visual validation still required; do not claim visual confirmation until user checks the deployed page or browser QA becomes available.
