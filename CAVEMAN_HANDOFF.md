@@ -177,3 +177,14 @@ MOBILE EXPERIENCE UPDATE:
 - Kept the decorative hero sphere/orbit artwork itself; only its logo mark is removed. Header logo remains untouched.
 - Preserve all services, prices, portfolio, contact details, and music embeds.
 - Build/deploy required; after deployment, verify the page visually at desktop and mobile.
+
+
+## SIGA — SATURN HERO LOGO RESTORED — 2026-12-02
+- User requested the official logo centered inside the Saturn-like hero sphere, with fluid, symmetrical animation.
+- Restored the official logo asset inside .hero-art .art-core; retained the header logo and kept footer logos suppressed.
+- Centered the logo using absolute inset + auto margins, contain sizing and a stable transform; the mark does not rotate or warp.
+- Replaced asymmetric orbital drift with two continuous, opposing 360-degree orbit loops at different durations for smooth, balanced motion.
+- Added a restrained luminosity pulse to the centered mark; respected prefers-reduced-motion.
+- Preserved the prior mobile decision to hide the desktop hero sphere at <=800px so it cannot collide with the mobile headline. The logo is visible inside the sphere on desktop/tablet layouts above that breakpoint.
+- No service, price, portfolio, contact, music embed or other brand asset was changed.
+- Verify GitHub Pages Actions build/deploy after this commit. Do not claim visual browser QA; user confirmation remains required.
