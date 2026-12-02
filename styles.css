@@ -1598,12 +1598,64 @@ h2{color:#f4efe7;text-wrap:balance}
 }
 
 
-/* SIGA — single-logo brand policy: header only */
-.hero-art .hero-logo,
+/* SIGA — Saturn hero mark restored: centered, static and visually balanced */
+#inicio .hero-art .art-core{
+  position:relative;
+  display:grid!important;
+  place-items:center!important;
+  overflow:visible;
+}
+#inicio .hero-art .art-core .hero-logo{
+  position:absolute!important;
+  inset:0!important;
+  display:block!important;
+  width:76%!important;
+  height:76%!important;
+  max-width:none!important;
+  max-height:none!important;
+  margin:auto!important;
+  object-fit:contain!important;
+  object-position:50% 50%!important;
+  left:auto!important;
+  right:auto!important;
+  top:auto!important;
+  bottom:auto!important;
+  transform:none!important;
+  transform-origin:50% 50%!important;
+  animation:logo-luminance 6.5s ease-in-out infinite!important;
+  filter:drop-shadow(0 5px 15px rgba(0,0,0,.5)) drop-shadow(0 0 14px rgba(226,185,95,.25));
+  z-index:3;
+  pointer-events:none;
+}
+#inicio .hero-art .orbit-one{
+  animation:saturn-orbit-one 30s linear infinite!important;
+  transform-origin:50% 50%;
+}
+#inicio .hero-art .orbit-two{
+  animation:saturn-orbit-two 38s linear infinite!important;
+  transform-origin:50% 50%;
+}
+@keyframes saturn-orbit-one{
+  from{transform:rotate(-28deg) rotate(0deg)}
+  to{transform:rotate(-28deg) rotate(360deg)}
+}
+@keyframes saturn-orbit-two{
+  from{transform:rotate(48deg) rotate(0deg)}
+  to{transform:rotate(48deg) rotate(-360deg)}
+}
+@keyframes logo-luminance{
+  0%,100%{filter:drop-shadow(0 5px 15px rgba(0,0,0,.5)) drop-shadow(0 0 10px rgba(226,185,95,.18))}
+  50%{filter:drop-shadow(0 5px 15px rgba(0,0,0,.5)) drop-shadow(0 0 18px rgba(226,185,95,.38))}
+}
+@media(max-width:800px){
+  #inicio .hero-art{display:none!important;visibility:hidden!important}
+}
+@media(prefers-reduced-motion:reduce){
+  #inicio .hero-art .hero-logo,
+  #inicio .hero-art .orbit-one,
+  #inicio .hero-art .orbit-two{animation:none!important}
+}
 .footer-logo,
 footer .brand-logo,
 footer img[alt*="PRINCE"],
-footer img[src*="logo-site"]{
-  display:none!important;
-  visibility:hidden!important;
-}
+footer img[src*="logo-site"]{display:none!important;visibility:hidden!important;}
