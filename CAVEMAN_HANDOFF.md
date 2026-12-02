@@ -135,3 +135,15 @@ MOBILE EXPERIENCE UPDATE:
 - Kept the mobile hero in its existing stacked flow and explicitly reset grid placement there.
 - No HTML, logo asset, services, pricing, or portfolio content changed.
 - Verify GitHub Pages build/deploy before claiming publication. Browser/device visual QA remains unclaimed.
+
+
+## FULL SITE QA — HERO BRAND ISOLATION — 2026-12-02
+- Screenshot review confirms an unintended small logo appears over the left hero headline; expected composition is header logo at upper-left and the large logo only inside the right-side hero sphere.
+- Current hero markup has no intended logo child inside .hero-copy; the visible stray is treated as a cascade/pseudo/legacy-style collision and explicitly suppressed within #inicio .hero-copy.
+- The only visible hero logo is constrained to #inicio .hero-art .art-core .hero-logo.
+- Reasserted a stable desktop two-column grid, with hero copy in column 1, sphere in column 2, and hero footer spanning both columns.
+- Reasserted a single, explicit header-logo anchor position and responsive sizing.
+- Mobile hero is deliberately stacked; header logo remains anchored left and the sphere follows the copy without overlap.
+- Added a stylesheet cache-busting version in index.html so browsers request the corrected CSS.
+- Static review notes: the stylesheet contains several generations of appended overrides; this pass adds a final scoped layer rather than deleting historical styling without visual regression tooling. A full browser/device QA pass remains necessary for pixel-level spacing and animation feel.
+- No service, pricing, portfolio, contact, music title, video ID, or external destination was intentionally changed.
