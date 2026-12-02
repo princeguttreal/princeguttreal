@@ -187,4 +187,5 @@ MOBILE EXPERIENCE UPDATE:
 - Added a restrained luminosity pulse to the centered mark; respected prefers-reduced-motion.
 - Preserved the prior mobile decision to hide the desktop hero sphere at <=800px so it cannot collide with the mobile headline. The logo is visible inside the sphere on desktop/tablet layouts above that breakpoint.
 - No service, price, portfolio, contact, music embed or other brand asset was changed.
+- CSS cache-buster advanced to `20261202-saturn-logo` so browsers request the new orbital/logo rules.
 - Verify GitHub Pages Actions build/deploy after this commit. Do not claim visual browser QA; user confirmation remains required.
