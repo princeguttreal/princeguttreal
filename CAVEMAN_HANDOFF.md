@@ -167,3 +167,13 @@ MOBILE EXPERIENCE UPDATE:
 - Also constrain mobile H1 to the available width with normal wrapping to address the headline clipping visible in the screenshot.
 - No desktop hero composition, header logo, service copy, pricing, portfolio, contact, or music embeds changed.
 - Build/deploy and real-device visual validation still required; do not claim visual confirmation until user checks the deployed page or browser QA becomes available.
+
+
+## SIGA — SINGLE LOGO POLICY — 2026-12-02
+- User explicitly requested removing every logo except the logo in the top navigation bar.
+- Current HTML had three logo image nodes: header .brand-logo, hero .hero-logo inside the right-side sphere, and footer .brand-logo.footer-logo.
+- Removed the hero sphere logo image and footer logo image from index.html; retained only the header .brand-logo.
+- Added defensive CSS to suppress any remaining hero/footer logo image variants.
+- Kept the decorative hero sphere/orbit artwork itself; only its logo mark is removed. Header logo remains untouched.
+- Preserve all services, prices, portfolio, contact details, and music embeds.
+- Build/deploy required; after deployment, verify the page visually at desktop and mobile.
