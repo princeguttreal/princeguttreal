@@ -200,3 +200,14 @@ MOBILE EXPERIENCE UPDATE:
 - Nenhum conteúdo de serviços, preços, portfólio, contatos ou vídeos foi alterado.
 - Cache-buster do CSS atualizado para 20261202-saturn-symmetry.
 - Confirmar GitHub Actions build/deploy; validação visual em navegador continua dependendo de conferência no site publicado.
+
+
+## HERO — CENTRALIZAÇÃO NA COLUNA DIREITA — 2026-12-02
+- Causa identificada no CSS: a arte do hero estava com `justify-self:end`, alinhando o bloco à borda direita da segunda coluna em vez de centralizá-lo no espaço disponível.
+- Regras posteriores também ocultavam `.hero-art` em telas até 800px, contrariando o requisito de manter a identidade visual visível em tablets e smartphones.
+- Atualizada a grade desktop para manter duas colunas flexíveis e centralizar geometricamente o bloco de arte na coluna 2, sem alterar conteúdo, estilos ou posicionamento da coluna esquerda.
+- Núcleo circular e órbitas agora compartilham o mesmo centro matemático dentro do contêiner quadrado; a logo permanece centralizada no núcleo e as animações orbitais existentes são preservadas.
+- Em telas até 800px, a arte volta a aparecer em fluxo vertical, centralizada no próprio espaço abaixo do texto; largura proporcional em telas estreitas.
+- Atualizado o cache-buster do CSS no index.html.
+- Verificações estáticas: seletores e breakpoints responsivos presentes; estrutura HTML da hero preservada; nenhum conteúdo/CTA da coluna esquerda alterado.
+- Limitação de QA: não foi possível executar navegador/Playwright nem receber uma captura anexada nesta solicitação. Portanto, não declarar inspeção visual real nem testes visuais concluídos; solicitar screenshot desktop e mobile para confirmação visual final.
