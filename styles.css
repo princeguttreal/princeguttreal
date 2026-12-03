@@ -2026,3 +2026,17 @@ footer img[src*="logo-site"]{display:none!important;visibility:hidden!important;
 @media(prefers-reduced-motion:reduce){
   .section::before,.section::after{animation:none!important;transform:none!important}
 }
+
+
+/* SIGA — transição entre seções por fade cromático, sem linhas divisórias */
+.section:not(.hero){
+  border-top:0!important;
+  border-bottom:0!important;
+  box-shadow:
+    inset 0 76px 96px -58px rgba(224,179,79,.22),
+    inset 0 -76px 96px -58px rgba(190,91,62,.19);
+}
+.footer{
+  border-top:0!important;
+  box-shadow:inset 0 68px 88px -58px rgba(224,179,79,.17);
+}
