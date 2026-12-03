@@ -1801,3 +1801,158 @@ footer img[src*="logo-site"]{display:none!important;visibility:hidden!important;
   #inicio .hero-art,
   #inicio .hero-art *{animation:none!important;transition:none!important}
 }
+
+
+/* SIGA — DESTAQUE DO LANÇAMENTO MAIS RECENTE: DISPLAY */
+.music-release-feature{
+  position:relative;
+  isolation:isolate;
+  display:grid;
+  grid-template-columns:minmax(0,1.12fr) minmax(280px,.88fr);
+  gap:clamp(24px,4vw,58px);
+  align-items:center;
+  margin:38px 0 48px;
+  padding:clamp(16px,2.5vw,30px);
+  overflow:hidden;
+  border:1px solid rgba(217,189,138,.58);
+  border-radius:24px;
+  background:
+    radial-gradient(ellipse at 8% 8%,rgba(217,189,138,.16),transparent 42%),
+    radial-gradient(ellipse at 95% 100%,rgba(240,68,50,.12),transparent 40%),
+    linear-gradient(135deg,#211b16 0%,#100f0d 58%,#17110f 100%);
+  box-shadow:0 24px 75px rgba(0,0,0,.32),0 0 42px rgba(217,189,138,.07);
+}
+.music-release-feature:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:360px;
+  height:360px;
+  right:-145px;
+  top:-190px;
+  border:1px solid rgba(217,189,138,.18);
+  border-radius:50%;
+  box-shadow:0 0 0 24px rgba(217,189,138,.025),0 0 0 52px rgba(217,189,138,.018);
+  pointer-events:none;
+}
+.music-release-media{min-width:0}
+.music-release-label{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin:0 0 14px;
+  padding:10px 14px;
+  border:1px solid rgba(217,189,138,.48);
+  border-radius:999px;
+  background:rgba(217,189,138,.12);
+  color:#f0d9aa;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.17em;
+}
+.release-live-dot{
+  width:7px;
+  height:7px;
+  flex:0 0 7px;
+  border-radius:50%;
+  background:#e5bd73;
+  box-shadow:0 0 12px rgba(229,189,115,.9);
+  animation:display-pulse 1.8s ease-in-out infinite;
+}
+.music-release-player{
+  position:relative;
+  width:100%;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:16px;
+  background:#050505;
+  box-shadow:0 16px 42px rgba(0,0,0,.4);
+}
+.music-release-player iframe{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  border:0;
+}
+.music-release-copy{position:relative;z-index:1;padding:8px 4px}
+.music-release-overline{
+  display:block;
+  margin-bottom:17px;
+  color:#d9bd8a;
+  font-size:9px;
+  line-height:1.6;
+  font-weight:800;
+  letter-spacing:.16em;
+}
+.music-release-copy h3{
+  margin:0 0 15px;
+  color:#f5f0e8;
+  font-size:clamp(58px,8vw,106px);
+  line-height:.82;
+  letter-spacing:-.09em;
+}
+.music-release-copy h3 span{
+  color:#d9bd8a;
+}
+.music-release-copy p{
+  max-width:390px;
+  margin:0 0 24px;
+  color:#c4bdb2;
+  font-size:14px;
+  line-height:1.8;
+}
+.music-release-cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:22px;
+  min-height:50px;
+  padding:0 19px;
+  border:1px solid #d9bd8a;
+  border-radius:7px;
+  background:linear-gradient(110deg,#d9bd8a,#b98d50);
+  color:#17120c;
+  font-size:10px;
+  font-weight:900;
+  letter-spacing:.09em;
+  transition:transform .25s ease,filter .25s ease,box-shadow .25s ease;
+}
+.music-release-cta b{font-size:16px}
+.music-release-cta:hover{
+  transform:translateY(-3px);
+  filter:brightness(1.08);
+  box-shadow:0 12px 30px rgba(217,189,138,.2);
+}
+.music-release-credit{
+  display:block;
+  margin-top:18px;
+  color:#8f8578;
+  font-size:10px;
+  letter-spacing:.08em;
+}
+@keyframes display-pulse{
+  0%,100%{opacity:1;box-shadow:0 0 12px rgba(229,189,115,.9)}
+  50%{opacity:.5;box-shadow:0 0 4px rgba(229,189,115,.35)}
+}
+@media(max-width:800px){
+  .music-release-feature{
+    grid-template-columns:1fr;
+    gap:23px;
+    margin:28px 0 36px;
+    padding:16px;
+    border-radius:19px;
+  }
+  .music-release-copy{padding:2px 3px 5px}
+  .music-release-copy h3{font-size:clamp(62px,17vw,92px)}
+  .music-release-copy p{font-size:13px}
+  .music-release-cta{width:100%;justify-content:center}
+}
+@media(max-width:420px){
+  .music-release-label{font-size:8px;letter-spacing:.12em}
+  .music-release-feature{padding:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .release-live-dot,.music-release-cta{animation:none!important;transition:none!important}
+}
