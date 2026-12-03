@@ -211,3 +211,13 @@ MOBILE EXPERIENCE UPDATE:
 - Atualizado o cache-buster do CSS no index.html.
 - Verificações estáticas: seletores e breakpoints responsivos presentes; estrutura HTML da hero preservada; nenhum conteúdo/CTA da coluna esquerda alterado.
 - Limitação de QA: não foi possível executar navegador/Playwright nem receber uma captura anexada nesta solicitação. Portanto, não declarar inspeção visual real nem testes visuais concluídos; solicitar screenshot desktop e mobile para confirmação visual final.
+
+
+## MÚSICA AUTORAL — FAIXA 14 DISPLAY — 2026-12-02
+- Adicionada a faixa AUTORAL 14: “DISPLAY (Part. Xande Maltez)” ao final da grade #autoral, após SHAWTY (AUTORAL 13).
+- Prévia incorporada no player responsivo existente usando o vídeo YouTube 6ZThBlURSOg e início em 00:07, preservando o parâmetro si fornecido.
+- Mantido o comportamento padrão da seção: carregamento lazy, autoplay silencioso quando visível, um player ativo por vez e controles do YouTube para ativar áudio.
+- Link externo “OUVIR MÚSICA” abre o vídeo original.
+- Atualizado o cache-buster do CSS para solicitar a versão atual da página.
+- Não foram alteradas as outras 13 faixas, serviços, preços, portfólio ou contatos.
+- Verificar HTML e GitHub Actions build/deploy para este commit; QA visual em navegador não foi executado.
