@@ -1956,3 +1956,19 @@ footer img[src*="logo-site"]{display:none!important;visibility:hidden!important;
 @media(prefers-reduced-motion:reduce){
   .release-live-dot,.music-release-cta{animation:none!important;transition:none!important}
 }
+
+
+/* SIGA — CTA principal “Conversar sobre meu projeto”: cores invertidas */
+#inicio .hero-actions .button-primary{
+  color:#e8c98f!important;
+  background:linear-gradient(135deg,#17130f 0%,#292018 100%)!important;
+  border:1px solid rgba(217,189,138,.78)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.055),0 10px 30px rgba(0,0,0,.28),0 0 22px rgba(217,189,138,.07)!important;
+}
+#inicio .hero-actions .button-primary span{color:#e8c98f!important}
+#inicio .hero-actions .button-primary:hover{
+  color:#f5dfb6!important;
+  background:linear-gradient(135deg,#302519 0%,#17130f 100%)!important;
+  border-color:#e8c98f!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 14px 36px rgba(0,0,0,.34),0 0 26px rgba(217,189,138,.13)!important;
+}
