@@ -266,3 +266,10 @@ MOBILE EXPERIENCE UPDATE:
 - Sequência visual da seção recalculada para 32 itens (01–32); o antigo Trabalho 41 ocupa agora a posição 32/32, mantendo seu título original.
 - Validação estática: 32 cards restantes; Trabalho 32 ausente; índices sequenciais 01/32 a 32/32.
 - Commit do HTML: 15ca3a4c9d92c584ac7dc809220a207307987437.
+
+
+## MUSIC PRODUCTION — RENAME FINAL CARD
+- O card que antes se chamava “Trabalho 41”, agora na posição 32/32 após a remoção da antiga faixa 32, foi renomeado para “Trabalho 32”.
+- Atualizados também os textos auxiliares acessíveis do card (faixa/vídeo 32); link e thumbnail preservados.
+- Seção permanece com 32 cards.
+- Commit do HTML: 0ebb4da0766705f14b94de08bb5aca07bab59b99.
