@@ -231,3 +231,10 @@ MOBILE EXPERIENCE UPDATE:
 - Estilo alinhado à identidade escura com acabamento dourado/cobre, hierarquia forte e layout adaptado para mobile.
 - Cache-buster de styles.css atualizado para 20261203-display-feature.
 - QA estático a realizar após commits; QA visual real não executado por falta de navegador/Playwright e screenshot.
+
+
+## CTA PRINCIPAL — CORES INVERTIDAS — 2026-12-03
+- Invertidas as cores do botão principal “Conversar sobre meu projeto” na hero: fundo escuro, texto e contorno em dourado, com hover no mesmo contraste.
+- Alteração escopada ao CTA da hero (#inicio .hero-actions), sem mudar outros botões do site.
+- Atualizado cache-buster de styles.css para 20261203-hero-cta-inverted.
+- Verificar commit e GitHub Actions; não declarar inspeção visual em navegador, pois não há browser/Playwright disponível nesta sessão.
