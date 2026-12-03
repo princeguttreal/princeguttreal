@@ -258,3 +258,11 @@ MOBILE EXPERIENCE UPDATE:
 - Cache-buster atualizado em index.html para styles.css?v=20261203-organic-light.
 - Commits CSS/HTML: 889e24004bb89ae65023acf77f691942b81aae6f / 41fd22828c31deb68a42247be398b0b9a9c43748.
 - QA estático realizado; QA visual em navegador não disponível nesta execução.
+
+
+## MUSIC PRODUCTION — REMOVE TRACK 32
+- Removido o card “Trabalho 32” da seção Produção Musical, conforme solicitado.
+- Os demais links, capas e títulos foram preservados.
+- Sequência visual da seção recalculada para 32 itens (01–32); o antigo Trabalho 41 ocupa agora a posição 32/32, mantendo seu título original.
+- Validação estática: 32 cards restantes; Trabalho 32 ausente; índices sequenciais 01/32 a 32/32.
+- Commit do HTML: 15ca3a4c9d92c584ac7dc809220a207307987437.
