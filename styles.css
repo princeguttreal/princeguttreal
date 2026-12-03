@@ -1972,3 +1972,57 @@ footer img[src*="logo-site"]{display:none!important;visibility:hidden!important;
   border-color:#e8c98f!important;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 14px 36px rgba(0,0,0,.34),0 0 26px rgba(217,189,138,.13)!important;
 }
+
+
+/* ORGANIC AMBIENT LIGHT — graphite, copper and warm mineral tones */
+:root{
+  --ambient-sand:rgba(200,180,163,.15);
+  --ambient-pearl:rgba(214,198,184,.12);
+  --ambient-copper:rgba(190,91,62,.16);
+  --ambient-ember:rgba(240,68,50,.10);
+}
+.section{isolation:isolate}
+.section::before,.section::after{
+  content:"";position:absolute;inset:-8% -5%;z-index:-1;pointer-events:none;
+  border-radius:42% 58% 61% 39% / 44% 36% 64% 56%;
+  will-change:transform,background-position;
+}
+.section::before{
+  background:
+    radial-gradient(ellipse at 18% 28%,var(--ambient-sand) 0%,transparent 34%),
+    radial-gradient(ellipse at 78% 64%,var(--ambient-copper) 0%,transparent 31%),
+    radial-gradient(ellipse at 53% 8%,var(--ambient-pearl) 0%,transparent 28%),
+    radial-gradient(ellipse at 92% 16%,var(--ambient-ember) 0%,transparent 26%);
+  background-size:145% 145%;background-position:0% 0%;
+  filter:blur(30px);opacity:.9;
+  animation:organic-light-drift 28s ease-in-out infinite alternate;
+}
+.section::after{
+  inset:4% -12%;border-radius:61% 39% 43% 57% / 52% 62% 38% 48%;
+  background:
+    radial-gradient(ellipse at 32% 72%,rgba(214,198,184,.085) 0%,transparent 28%),
+    radial-gradient(ellipse at 86% 24%,rgba(255,122,54,.09) 0%,transparent 27%),
+    radial-gradient(ellipse at 57% 48%,rgba(240,68,50,.055) 0%,transparent 38%);
+  background-size:135% 135%;background-position:100% 100%;
+  filter:blur(42px);opacity:.72;
+  animation:organic-light-breathe 36s ease-in-out infinite alternate;
+}
+@keyframes organic-light-drift{
+  0%{transform:translate3d(-2.5%,1%,0) rotate(-2deg) scale(.98);background-position:0% 15%}
+  50%{transform:translate3d(1.5%,-1.5%,0) rotate(2deg) scale(1.035);background-position:55% 65%}
+  100%{transform:translate3d(3%,2%,0) rotate(-1deg) scale(1);background-position:100% 35%}
+}
+@keyframes organic-light-breathe{
+  0%{transform:translate3d(2%,-1%,0) rotate(2deg) scale(1.02);background-position:100% 20%}
+  100%{transform:translate3d(-2%,2%,0) rotate(-3deg) scale(.97);background-position:0% 85%}
+}
+.hero::before{opacity:.72}
+.original-music::before{opacity:1}
+.services::before,.portfolio::before,.music-production::before,.music-portfolio::before{opacity:.82}
+@media(max-width:800px){
+  .section::before{filter:blur(24px);animation-duration:34s}
+  .section::after{filter:blur(32px);animation-duration:42s}
+}
+@media(prefers-reduced-motion:reduce){
+  .section::before,.section::after{animation:none!important;transform:none!important}
+}
