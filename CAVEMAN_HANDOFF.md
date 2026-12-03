@@ -273,3 +273,11 @@ MOBILE EXPERIENCE UPDATE:
 - Atualizados também os textos auxiliares acessíveis do card (faixa/vídeo 32); link e thumbnail preservados.
 - Seção permanece com 32 cards.
 - Commit do HTML: 0ebb4da0766705f14b94de08bb5aca07bab59b99.
+
+
+## SECTION TRANSITIONS — COLOR FADE INSTEAD OF DIVIDER LINES
+- Removed top/bottom separator borders from content sections and the footer.
+- Added subtle inset color fades at section edges, using the existing warm gold and copper palette; kept the organic ambient lighting intact.
+- Preserved borders used inside cards, service lists, navigation, and content components; only page/section separators were changed.
+- CSS commit: 1508e81f94ca34f72a241d7515025d48de2da1b9.
+- Stylesheet cache-buster HTML commit: 741646eeb1678367088632e5b80486a75efb5d4c.
