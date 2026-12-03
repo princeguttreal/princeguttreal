@@ -281,3 +281,16 @@ MOBILE EXPERIENCE UPDATE:
 - Preserved borders used inside cards, service lists, navigation, and content components; only page/section separators were changed.
 - CSS commit: 1508e81f94ca34f72a241d7515025d48de2da1b9.
 - Stylesheet cache-buster HTML commit: 741646eeb1678367088632e5b80486a75efb5d4c.
+
+
+## PERFORMANCE PASS — FLUID VIEWING
+- Deferred the site JavaScript bundle so HTML/CSS and above-the-fold content can render before interaction code executes.
+- Added high fetch priority and asynchronous decoding to the two visible brand marks.
+- Added preconnect hints for Google Fonts origins.
+- Enabled off-screen section rendering deferral with `content-visibility:auto` and intrinsic size hints.
+- Reduced GPU-heavy ambient effects: disabled the second blurred pseudo-layer, removed continuous blur/filter animation from the remaining organic light layer, and retained the warm palette and soft color gradients.
+- Kept YouTube embeds lazy/data-src based; players are not eagerly initialized as a group.
+- CSS cache-buster: `styles.css?v=20261203-fluid-performance`.
+- CSS commit: 7da8dd2fe03a8f75824e7892e69ae0ceff5a967f.
+- HTML commits: db5fc1fe22c6c0fe2e833c964488c8e70ab51759 and 36e11bf3b57dd3df9aad998e7518256d63b5dfa7.
+- Validation: source-level checks only; no browser-based visual/performance audit available in this run.
