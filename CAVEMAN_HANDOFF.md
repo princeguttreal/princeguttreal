@@ -238,3 +238,13 @@ MOBILE EXPERIENCE UPDATE:
 - Alteração escopada ao CTA da hero (#inicio .hero-actions), sem mudar outros botões do site.
 - Atualizado cache-buster de styles.css para 20261203-hero-cta-inverted.
 - Verificar commit e GitHub Actions; não declarar inspeção visual em navegador, pois não há browser/Playwright disponível nesta sessão.
+
+
+## ORIGINAL MUSIC RECLASSIFICATION — TRACKS 33–40
+- Movidas as faixas 33 a 40 da seção “Produção Musical” para “Música Autoral”.
+- Preservados os links do YouTube, thumbnails e títulos existentes (Trabalho 33–40).
+- Na seção autoral, receberam a numeração sequencial AUTORAL 15 a AUTORAL 22, após as 14 faixas anteriores.
+- A seção de Produção Musical ficou com 33 cards: faixas 01–32 e a antiga faixa 41, renumerada como 33 / 33 para manter a sequência visual da seção; o título de origem “Trabalho 41” foi preservado.
+- Validação estática: 22 cards autorais, 33 cards na produção; nenhuma das faixas 33–40 permaneceu na seção de produção.
+- Commit do HTML: 29ab6e9c8ef55fa8c89ffe1b37389f8362810e5d.
+- Aguardar e verificar o workflow GitHub Pages deste commit antes de declarar publicação concluída. QA visual em navegador não executado.
