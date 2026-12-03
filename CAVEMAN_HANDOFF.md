@@ -221,3 +221,13 @@ MOBILE EXPERIENCE UPDATE:
 - Atualizado o cache-buster do CSS para solicitar a versão atual da página.
 - Não foram alteradas as outras 13 faixas, serviços, preços, portfólio ou contatos.
 - Verificar HTML e GitHub Actions build/deploy para este commit; QA visual em navegador não foi executado.
+
+
+## DESTAQUE DO LANÇAMENTO DISPLAY — 2026-12-03
+- Criado bloco de destaque no início da seção #autoral, antes da grade completa de músicas.
+- DISPLAY (Part. Xande Maltez) recebe selo visível “LANÇAMENTO MAIS RECENTE”, player responsivo com prévia iniciando em 00:07, título em grande escala e CTA direto para ouvir no YouTube.
+- O player usa a mesma classe de controle de reprodução da seção autoral: carrega ao entrar na área visível, inicia sem áudio e pausa os outros players quando necessário.
+- Mantida a faixa AUTORAL 14 na grade original; o destaque funciona como vitrine adicional, sem remover nem substituir a posição da faixa no catálogo.
+- Estilo alinhado à identidade escura com acabamento dourado/cobre, hierarquia forte e layout adaptado para mobile.
+- Cache-buster de styles.css atualizado para 20261203-display-feature.
+- QA estático a realizar após commits; QA visual real não executado por falta de navegador/Playwright e screenshot.
