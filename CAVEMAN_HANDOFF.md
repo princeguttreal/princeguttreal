@@ -248,3 +248,13 @@ MOBILE EXPERIENCE UPDATE:
 - Validação estática: 22 cards autorais, 33 cards na produção; nenhuma das faixas 33–40 permaneceu na seção de produção.
 - Commit do HTML: 29ab6e9c8ef55fa8c89ffe1b37389f8362810e5d.
 - Aguardar e verificar o workflow GitHub Pages deste commit antes de declarar publicação concluída. QA visual em navegador não executado.
+
+
+## ORGANIC AMBIENT LIGHT — SITE ATMOSPHERE
+- Adicionada camada de iluminação orgânica em todas as seções (.section::before/::after), com formas amplas e difusas em movimento lento.
+- Paleta: areia/bege mineral (#C8B4A3, #D6C6B8), cobre, vermelho queimado e laranja quente, sobre o grafite/preto existente.
+- Movimento em duas velocidades (28s e 36s), blur suave, opacidade controlada e sem interferir em cliques/conteúdo.
+- Ajustes para mobile com blur e animação mais lentos; respeita prefers-reduced-motion.
+- Cache-buster atualizado em index.html para styles.css?v=20261203-organic-light.
+- Commits CSS/HTML: 889e24004bb89ae65023acf77f691942b81aae6f / 41fd22828c31deb68a42247be398b0b9a9c43748.
+- QA estático realizado; QA visual em navegador não disponível nesta execução.
