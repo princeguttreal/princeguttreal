@@ -2068,3 +2068,35 @@ footer img[src*="logo-site"]{display:none!important;visibility:hidden!important;
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
 }
+
+
+/* SIGA — SATURN: MARCA CENTRALIZADA E COM MAIS PRESENÇA — 2026-12-04 */
+#inicio .hero-art .art-core{
+  display:grid!important;
+  place-items:center!important;
+}
+#inicio .hero-art .art-core > .hero-logo{
+  position:absolute!important;
+  inset:0!important;
+  width:88%!important;
+  height:88%!important;
+  max-width:none!important;
+  max-height:none!important;
+  margin:auto!important;
+  left:0!important;
+  top:0!important;
+  right:0!important;
+  bottom:0!important;
+  transform:none!important;
+  object-fit:contain!important;
+  object-position:50% 50%!important;
+}
+@media(max-width:800px){
+  #inicio .hero-art .art-core > .hero-logo{
+    width:86%!important;
+    height:86%!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  #inicio .hero-art .art-core > .hero-logo{animation:none!important}
+}
