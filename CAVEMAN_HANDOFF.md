@@ -294,3 +294,19 @@ MOBILE EXPERIENCE UPDATE:
 - CSS commit: 7da8dd2fe03a8f75824e7892e69ae0ceff5a967f.
 - HTML commits: db5fc1fe22c6c0fe2e833c964488c8e70ab51759 and 36e11bf3b57dd3df9aad998e7518256d63b5dfa7.
 - Validation: source-level checks only; no browser-based visual/performance audit available in this run.
+
+
+## ORIGINAL MUSIC — OFFICIAL TITLES FOR WORKS 33–40
+- Updated the existing AUTORAL 15–22 cards to show the official titles and collaborator credits for works 33–40.
+- Work 33 — IMPERADOR (Prince' Gutt × SKILO22 × Jovem Ben).
+- Work 34 — PRETO MILLIONÁRIO (Prince' Gutt × SKILO22).
+- Work 35 — FAZ O PIX (Prince' Gutt × SKILO22).
+- Work 36 — FUCK! (Prince' Gutt × SKILO22).
+- Work 37 — HOT WHEELS (Prince' Gutt × SKILO22).
+- Work 38 — REALEZA (Prince' Gutt × SKILO22 × ELITO).
+- Work 39 — ELIXIR (Prince' Gutt × SKILO22 × ELITO).
+- Work 40 — DIA DE BAILE (Prince' Gutt × SKILO22 × Jovem Ben × Vitin, The Creator).
+- Preserved the existing YouTube URLs, thumbnails, card order and AUTORAL 15–22 sequence; only display titles and collaborator-credit lines were changed.
+- Static validation confirmed all eight titles in their expected cards.
+- HTML commit: b75535195ea3bbd3f9bd4a401efa516085caf4b9.
+- Await GitHub Pages workflow for this HTML commit before claiming publication is complete. Browser visual QA was not available in this run.
