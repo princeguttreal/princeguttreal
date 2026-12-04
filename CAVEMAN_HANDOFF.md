@@ -319,3 +319,13 @@ MOBILE EXPERIENCE UPDATE:
 - CSS commit: ac15c9387707cb3e2727b6b486f5bfae9404e01a.
 - HTML cache-buster commit: c5aa911f56527e1ef63deda9d05df08325ee624c.
 - Static source change completed; browser visual QA was not available in this run.
+
+
+## SATURN — EXPLICIT GEOMETRIC CENTERING FIX
+- User reported that the Saturn logo still appeared visually asymmetric after the prior centering pass.
+- Identified multiple historical positioning overrides for the hero core/logo; appended a final deterministic rule to supersede them.
+- The core is explicitly anchored to the hero-art center; the logo image box is anchored at left:50% / top:50% with translate(-50%,-50%), with inset reset to auto and zero margins.
+- Logo box set to 78% of the core to preserve breathing room while keeping the mark centered.
+- CSS commit: a987866877679880703600ebeb467db061cdfc8d.
+- HTML cache-buster commit: bdf714112cbc4a93af632b05d181b27456873b81.
+- Source-level positioning corrected. Browser visual QA remains unavailable; use a fresh screenshot to fine-tune optical centering if the image artwork itself contains uneven transparent margins.
