@@ -2142,3 +2142,7 @@ footer img[src*="logo-site"]{display:none!important;visibility:hidden!important;
     height:78%!important;
   }
 }
+
+
+/* Saturn: remove central logo, preserve orbital artwork */
+#inicio .hero-art .art-core .hero-logo{display:none!important;}
