@@ -2100,3 +2100,45 @@ footer img[src*="logo-site"]{display:none!important;visibility:hidden!important;
 @media(prefers-reduced-motion:reduce){
   #inicio .hero-art .art-core > .hero-logo{animation:none!important}
 }
+
+
+/* SIGA — SATURN: CENTRALIZAÇÃO ABSOLUTA DA MARCA — 2026-12-04
+   Regra final única: ancora o centro da imagem no centro geométrico do núcleo. */
+#inicio .hero-art > .art-core{
+  position:absolute!important;
+  inset:0!important;
+  width:43%!important;
+  height:auto!important;
+  aspect-ratio:1 / 1!important;
+  margin:auto!important;
+  display:grid!important;
+  place-items:center!important;
+  transform:none!important;
+  animation:none!important;
+}
+#inicio .hero-art > .art-core > .hero-logo{
+  position:absolute!important;
+  inset:auto!important;
+  left:50%!important;
+  top:50%!important;
+  right:auto!important;
+  bottom:auto!important;
+  display:block!important;
+  width:78%!important;
+  height:78%!important;
+  max-width:none!important;
+  max-height:none!important;
+  margin:0!important;
+  padding:0!important;
+  transform:translate(-50%,-50%)!important;
+  transform-origin:50% 50%!important;
+  object-fit:contain!important;
+  object-position:50% 50%!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:800px){
+  #inicio .hero-art > .art-core > .hero-logo{
+    width:78%!important;
+    height:78%!important;
+  }
+}
