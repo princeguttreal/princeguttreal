@@ -329,3 +329,11 @@ MOBILE EXPERIENCE UPDATE:
 - CSS commit: a987866877679880703600ebeb467db061cdfc8d.
 - HTML cache-buster commit: bdf714112cbc4a93af632b05d181b27456873b81.
 - Source-level positioning corrected. Browser visual QA remains unavailable; use a fresh screenshot to fine-tune optical centering if the image artwork itself contains uneven transparent margins.
+
+
+## SATURN — REMOVE CENTRAL LOGO
+- Removed the logo image element from .art-core in index.html and added a defensive CSS hide rule.
+- Preserved Saturn/orbit artwork, hero layout, and the separate header navigation logo.
+- HTML commit: f317faf5f613c84e3a2e18a79711d9001df3df00
+- CSS commit: e4ce3d641cf40ad678619469d14fb779c24a2df7
+- Browser visual QA not available; verify GitHub Pages Actions before claiming publication.
