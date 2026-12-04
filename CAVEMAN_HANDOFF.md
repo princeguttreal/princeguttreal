@@ -310,3 +310,12 @@ MOBILE EXPERIENCE UPDATE:
 - Static validation confirmed all eight titles in their expected cards.
 - HTML commit: b75535195ea3bbd3f9bd4a401efa516085caf4b9.
 - Await GitHub Pages workflow for this HTML commit before claiming publication is complete. Browser visual QA was not available in this run.
+
+
+## HERO SATURN — CENTERED BRAND MARK
+- Refined only the logo inside the Saturn-like hero core; the header/navigation logo remains unchanged.
+- Centered the hero mark on both axes with explicit 50% positioning behavior and enlarged it for stronger legibility: 88% of the core on desktop, 86% on mobile.
+- Preserved the existing orbit, sphere, warm lighting, and reduced-motion behavior.
+- CSS commit: ac15c9387707cb3e2727b6b486f5bfae9404e01a.
+- HTML cache-buster commit: c5aa911f56527e1ef63deda9d05df08325ee624c.
+- Static source change completed; browser visual QA was not available in this run.
