@@ -200,7 +200,6 @@ function importFile(file){
 function bind(){
  document.querySelectorAll("[data-view]").forEach(el=>el.addEventListener("click",()=>goto(el.dataset.view)));
  ["filterSearch","filterService","filterRegion","filterStage","filterPriority"].forEach(id=>$(id).addEventListener("input",renderLeads));
- $("importNav").onclick=$("importMain").onclick=$("importFileBtn")||(()=>{}); // replaced below
  const importAction=()=>$("importFile").click();
  $("importNav").onclick=importAction;$("importMain").onclick=importAction;$("importFile").onchange=e=>importFile(e.target.files[0]);
  ["exportNav","exportTop"].forEach(id=>$(id).onclick=exportData);
