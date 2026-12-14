@@ -2146,3 +2146,24 @@ footer img[src*="logo-site"]{display:none!important;visibility:hidden!important;
 
 /* Saturn: remove central logo, preserve orbital artwork */
 #inicio .hero-art .art-core .hero-logo{display:none!important;}
+
+
+/* 2027 — restrained 3D interaction layer; desktop fine-pointer only. */
+.case-card,.music-track-card,.music-price-card,.dev-project-card,.instagram-card{
+  transform-style:preserve-3d;
+  backface-visibility:hidden;
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .case-card:hover,.music-track-card:hover,.music-price-card:hover,
+  .dev-project-card:hover,.instagram-card:hover{
+    transform:perspective(1000px)
+      rotateX(var(--tilt-x,0deg))
+      rotateY(var(--tilt-y,0deg))
+      translateY(-5px);
+  }
+}
+@media (hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){
+  .case-card,.music-track-card,.music-price-card,.dev-project-card,.instagram-card{
+    transform:none!important;
+  }
+}

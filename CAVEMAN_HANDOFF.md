@@ -337,3 +337,14 @@ MOBILE EXPERIENCE UPDATE:
 - HTML commit: f317faf5f613c84e3a2e18a79711d9001df3df00
 - CSS commit: e4ce3d641cf40ad678619469d14fb779c24a2df7
 - Browser visual QA not available; verify GitHub Pages Actions before claiming publication.
+
+
+## 2027 EXPERIENCE — RESTRAINED 3D CARD INTERACTION — 2026-12-14
+- Added pointer-driven 3D tilt to case studies, original music cards, music pricing cards, digital project cards and Instagram cards on desktop fine-pointer devices.
+- Interaction is capped to subtle 4–5 degree rotation, resets on pointer leave, and uses requestAnimationFrame to avoid updating on every raw pointer event.
+- Disabled the effect for coarse/touch pointers and prefers-reduced-motion users; no new external library or dependency.
+- Updated stylesheet cache-buster to 20261214-immersive-3d.
+- Preserved the single header logo, existing copy, service prices, portfolio entries, contact information and music embeds.
+- Static validation: exactly one logo image reference in HTML; 1 H1; all 15 existing YouTube iframe elements retained; balanced CSS braces; interaction script contains reduced-motion and coarse-pointer guards.
+- Browser visual QA and Lighthouse/Core Web Vitals remain pending; do not claim visual/performance scores without a real browser run.
+- Commit: pending.

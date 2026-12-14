@@ -209,3 +209,33 @@ if(!reduceMotion&&'IntersectionObserver' in window){
     if(document.hidden&&active)stop(active);
   });
 })();
+
+
+// 2027 INTERACTION — restrained pointer-driven 3D tilt for desktop cards.
+// Disabled for touch-first devices and users who request reduced motion.
+(()=>{
+  const finePointer=window.matchMedia('(hover: hover) and (pointer: fine)');
+  const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  if(!finePointer.matches || reducedMotion.matches) return;
+  const cards=document.querySelectorAll('.case-card, .music-track-card, .music-price-card, .dev-project-card, .instagram-card');
+  cards.forEach(card=>{
+    let frame=0;
+    card.addEventListener('pointermove',event=>{
+      if(frame) cancelAnimationFrame(frame);
+      frame=requestAnimationFrame(()=>{
+        const rect=card.getBoundingClientRect();
+        if(!rect.width || !rect.height) return;
+        const x=(event.clientX-rect.left)/rect.width;
+        const y=(event.clientY-rect.top)/rect.height;
+        card.style.setProperty('--tilt-x',((.5-y)*4).toFixed(2)+'deg');
+        card.style.setProperty('--tilt-y',((x-.5)*5).toFixed(2)+'deg');
+      });
+    },{passive:true});
+    card.addEventListener('pointerleave',()=>{
+      if(frame) cancelAnimationFrame(frame);
+      frame=0;
+      card.style.setProperty('--tilt-x','0deg');
+      card.style.setProperty('--tilt-y','0deg');
+    },{passive:true});
+  });
+})();
