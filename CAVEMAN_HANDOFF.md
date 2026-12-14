@@ -362,3 +362,15 @@ MOBILE EXPERIENCE UPDATE:
 - Pending human/browser QA: desktop/tablet/mobile visual symmetry and overflow; live internal/external asset reachability; console/network errors; keyboard navigation/focus; screen-reader behavior; Lighthouse/Core Web Vitals; 3D hover behavior and mobile CTA visibility. No browser visual QA or Lighthouse score is claimed.
 - This audit did not alter HTML, CSS, JavaScript, prices, portfolio entries, music tracks, embeds or media assets.
 - Audit documentation commit: pending.
+
+
+## EDITORIAL CINEMA REDESIGN — ONE-PAGE EXPERIENCE — 2026-12-14
+- User approved keeping a single-page website with section navigation and requested a visual direction inspired by a premium dark editorial/interior-studio portfolio reference.
+- Added a final, scoped art-direction layer to styles.css: restrained graphite/black palette, warm mineral/copper accent, oversized editorial typography, cinematic hero with a masked photographic headline using the existing DISPLAY YouTube artwork, transparent-to-blurred fixed navigation, quieter section transitions, larger project canvases, refined cards, and responsive layouts.
+- Preserved the existing single-page information architecture and all anchor IDs/navigation destinations.
+- Preserved existing HTML copy, service/pricing details, all project/event entries, music catalog, YouTube iframe URLs and autoplay behavior, external links, contact details, and the single header logo. No project photos or team bios were invented.
+- The hero uses the existing DISPLAY video thumbnail as a cinematic still/text mask; no actual background video source was supplied, so this is not represented as a video-through-text implementation.
+- Updated the stylesheet cache-buster to `20261214-editorial-cinema`.
+- Validation performed at source level only: HTML content was not rewritten beyond the CSS version query; the new stylesheet block includes desktop/tablet/mobile breakpoints and reduced-motion handling. No browser visual QA, screenshot review, Lighthouse or live asset check is claimed.
+- Commit: pending.
+- Next verification: wait for GitHub Pages Actions success, then inspect the published desktop and mobile layouts in a real browser; tune image crop/hero composition from screenshots if needed.
