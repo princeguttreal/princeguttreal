@@ -7,7 +7,7 @@ Site estático de apresentação profissional de PRINCE' GUTT, reunindo atuaçã
 - `index.html` — conteúdo, navegação, serviços, portfólios e contatos.
 - `styles.css` — identidade visual, layout responsivo e animações.
 - `script.js` — interações de navegação e recursos da interface.
-- `logo-site.webp.webp` — arquivo oficial da marca usado no cabeçalho e no destaque principal.
+- `logo-site.webp.webp` — arquivo oficial da marca, exibido exclusivamente na barra superior do site.
 
 ## Publicação
 
