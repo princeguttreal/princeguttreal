@@ -374,3 +374,21 @@ MOBILE EXPERIENCE UPDATE:
 - Validation performed at source level only: HTML content was not rewritten beyond the CSS version query; the new stylesheet block includes desktop/tablet/mobile breakpoints and reduced-motion handling. No browser visual QA, screenshot review, Lighthouse or live asset check is claimed.
 - Commit: pending.
 - Next verification: wait for GitHub Pages Actions success, then inspect the published desktop and mobile layouts in a real browser; tune image crop/hero composition from screenshots if needed.
+
+
+## AUDITORIA DIÁRIA — 2026-12-15
+- Repositório público: `princeguttreal/princeguttreal`, branch `main`.
+- Estado inicial verificado: HEAD `0966061149b46d5b10098b13da8eecb5b3af65e3` — `Redesign site with cinematic editorial art direction`.
+- Último GitHub Pages Actions antes desta auditoria: run 49343811595, conclusão `success`, associado ao mesmo HEAD. Nenhum PR aberto foi encontrado.
+- Arquivos inspecionados: `index.html`, `styles.css`, `script.js`, `README.md` e este handoff.
+- HTML — verificações estáticas: 1 logo em imagem no HTML (marca do cabeçalho); 41 imagens, todas com atributo `alt`; 15 iframes; 1 H1; 17 IDs sem duplicidade; 14 links de fragmento interno e todos os destinos existem; 113 links externos com `target="_blank"`, todos com `rel` contendo `noopener`.
+- Catálogo autoral: o HTML atualmente contém cards numerados AUTORAL 01 a AUTORAL 22. Isso diverge da referência de 14 faixas mencionada na especificação desta auditoria. Não foi removido, renumerado ou alterado nenhum card: a divergência fica registrada para decisão humana, preservando o conteúdo publicado.
+- SEO: title, meta description, viewport e Open Graph estão presentes. Não há canonical nem JSON-LD; não foram adicionados porque a URL canônica e os dados estruturados precisam de confirmação.
+- CSS: 2.469 linhas, 109 blocos `@media`, 21 keyframes; contagem de chaves balanceada e suporte a `prefers-reduced-motion`. Há concentração de media queries e provável sobreposição histórica de regras; sem navegador e teste de regressão visual, nenhuma consolidação foi feita.
+- JavaScript: 242 linhas; 6 referências a IntersectionObserver; nenhum `eval` ou `console.error`; 2 atribuições a `innerHTML` identificadas, sem evidência estática de conteúdo controlado por usuário. O comportamento em runtime não foi executado.
+- Segurança de links externos: todos os 113 anchors externos com nova aba incluem `noopener`; nenhum ajuste necessário.
+- Correções de código: nenhuma. Não foram encontrados problemas isolados de baixo risco que justificassem alterar HTML/CSS/JS sem browser; preços, conteúdo comercial, portfólio, mídias e arquivos de assets permaneceram intactos.
+- Pendências humanas/browser: verificar overflow real em larguras móveis/tablet/desktop; navegação e foco por teclado; leitor de tela; erros de console e rede; carregamento/alcance de imagens e embeds externos; performance/Lighthouse/Core Web Vitals; recorte e comportamento visual do hero e dos cards; confirmar se o catálogo autoral deve permanecer com 22 itens ou se a referência de 14 ainda é a desejada.
+- Limitação: não havia navegador real/Playwright nesta execução. Nenhuma inspeção visual, teste de console, medição de performance ou validação de layout em runtime é declarada.
+- Resultado: auditoria estática concluída; sem alteração de código. Esta atualização documental registra achados e pendências, sem refatoração ou mudança de identidade.
+- SHA do commit desta atualização documental: pendente.
