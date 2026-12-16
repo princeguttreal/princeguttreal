@@ -419,4 +419,6 @@ MOBILE EXPERIENCE UPDATE:
 - Não foram alterados preços, serviços, redes, contatos ou itens de portfólio. 
 - Pendências: retrato; capa/data/link pré-save PARTY; fotos/vídeos de eventos; depoimentos autorizados; dados completos do case Botica; links de streaming por faixa; migrar eventos/preços para configuração após conferência; OG image dedicada.
 - Sem navegador real: não há alegação de inspeção visual, console, Lighthouse ou WebGL em runtime.
-- Commit/SHA: será registrado após validação.
+- Validação estática: JSON válido; sintaxe JavaScript compilada sem execução; chaves CSS balanceadas; 23 IDs únicos; exatamente 1 logo no cabeçalho; 22 faixas no arquivo de dados; avisos antigos removidos.
+- Commit de implementação da etapa 1: 88c65cd3fd8bb5d11afff10b4cdd22a0fc503333 (branch `feature/experiencia-digital-2027`).
+- Commit documental/ajuste de preservação de URLs originais: pendente.
