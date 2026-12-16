@@ -392,3 +392,14 @@ MOBILE EXPERIENCE UPDATE:
 - Limitação: não havia navegador real/Playwright nesta execução. Nenhuma inspeção visual, teste de console, medição de performance ou validação de layout em runtime é declarada.
 - Resultado: auditoria estática concluída; sem alteração de código. Esta atualização documental registra achados e pendências, sem refatoração ou mudança de identidade.
 - SHA do commit desta atualização documental: pendente.
+
+
+## MOBILE REFINEMENT — EDITORIAL CINEMA — 2026-12-15
+- Corrigida a camada mobile após a direção editorial: cabeçalho fixo e compacto, menu suspenso com área rolável e alvos de toque maiores, bloqueio do scroll de fundo quando o menu está aberto.
+- Recomposta a hero para telas pequenas: tipografia fluida, título limitado à largura disponível, CTA principal em largura total, texto auxiliar mais legível e recorte/contraste da imagem ajustados.
+- Reorganizadas as seções e grades para uma coluna em telas estreitas; catálogo musical em duas colunas quando há espaço e uma coluna em aparelhos muito estreitos; cards e créditos com quebra de texto segura.
+- Ajustados contato, rodapé, CTA flutuante de WhatsApp com safe-area e botão voltar ao topo para não competirem entre si.
+- Mantidos conteúdo, preços, portfólio, links, vídeos, IDs das seções e a única logo no cabeçalho.
+- Atualizado cache-buster para styles.css?v=20261215-mobile-refinement.
+- Validação: alterações limitadas a CSS responsivo, cache-buster e documentação. Não foi possível executar browser/Playwright nesta sessão; a publicação será confirmada pelo GitHub Actions, mas inspeção visual real em dispositivos continua pendente.
+- Commit: será registrado após a gravação do commit.
