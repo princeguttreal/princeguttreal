@@ -121,6 +121,8 @@ if(!reduceMotion&&'IntersectionObserver' in window){
   if(!service||!context||!link)return;
   const update=()=>{
     const extra=context.value.trim();
+    const eventFields=document.querySelector('#event-brief-fields');
+    if(eventFields)eventFields.hidden=!service.value.toLowerCase().includes('áudio');
     const message=[
       "Olá, Prince' Gutt! Vim pelo site e gostaria de conversar sobre:",
       service.value+".",
@@ -201,6 +203,7 @@ if(!reduceMotion&&'IntersectionObserver' in window){
   const assignPrice=(selector,key)=>{const element=document.querySelector(selector);if(element&&pricing[key])element.textContent=pricing[key];};
   ['siteCreation','maintenanceMonthly','annualPlan'].forEach((key,index)=>{const element=document.querySelectorAll('.dev-offer strong')[index];if(element&&pricing[key])element.textContent=pricing[key];});
   ['rightsMentoringMonthly','marketingMonthly'].forEach((key,index)=>{const element=document.querySelectorAll('.monthly-service-price strong')[index];if(element&&pricing[key])element.textContent=pricing[key];});
+  const liveAudioPrice=document.querySelector('[data-price-key="liveAudio"]');if(liveAudioPrice&&pricing.liveAudio)liveAudioPrice.textContent=pricing.liveAudio;
   ['beat','recording','mixMaster','fullProduction'].forEach((key,index)=>{const element=document.querySelectorAll('.music-price-card .music-price')[index];if(element&&pricing[key])element.textContent=pricing[key];});
   // Streaming individual: só cria links quando uma URL real for informada no JSON.
   const trackCards=[...document.querySelectorAll('.original-track-card')];

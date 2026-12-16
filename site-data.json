@@ -454,7 +454,7 @@
     "recording": "R$ 300",
     "mixMaster": "R$ 400",
     "fullProduction": "R$ 1.200",
-    "liveAudio": null
+    "liveAudio": "R$ 400 / show"
   },
   "todo": {
     "releaseDate": "Prince' confirmar data e horário oficial da PARTY.",
@@ -464,6 +464,6 @@
     "events": "Prince' enviar fotos, vídeos, datas e dados verificáveis dos eventos.",
     "pricing": "Preços permanecem no HTML até migração validada.",
     "streamingLinks": "Prince' enviar links individuais de Spotify/Apple Music/Deezer onde existirem; não foram presumidos.",
-    "liveAudioPrice": "Confirmar preço atual do serviço de áudio ao vivo antes de publicar valor. O formulário de orçamento já está disponível."
+    "liveAudioPrice": "Preço de operação de áudio ao vivo informado anteriormente pelo proprietário: R$ 400/show; confirmar se permanece vigente antes de republicar em main."
   }
 }
