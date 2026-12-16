@@ -419,3 +419,18 @@ MOBILE EXPERIENCE UPDATE:
 - Validações: HTML/links/imagens/IDs e balanço de chaves CSS aprovados por análise estática; jobs de build/deploy do HEAD aprovado. Sintaxe JS não executada em runtime local e QA visual não realizado.
 - Pendências humanas: revisar em navegador real a navegação/overflow em larguras móveis e desktop; avaliar a consolidação das media queries e melhorias adicionais de SEO sem alterar identidade/conteúdo.
 - SHA de referência auditado: `291cc2674e31327bb980962bab28ed8ccb4855e9`. Este registro é documental; nenhuma alteração de HTML/CSS/JS ou conteúdo comercial foi feita.
+
+
+## REVISÃO COMERCIAL + MOBILE-FIRST — 2026-12-16
+- Base: branch main, HEAD inicial 6e25664685d96c4e8584556604ed91d5f2fe52f8.
+- Preços alinhados: Operação de Áudio a partir de R$ 400; gravação R$ 300; beat R$ 400; mixagem/masterização R$ 500; site R$ 400; apps/dashboards R$ 400; manutenção R$ 150/mês; gestão de redes sociais R$ 200/mês; mentoria de direitos autorais/monetização R$ 200/mês; produção completa R$ 1.200; Videomaker Mobile R$ 299,98. Removido o plano anual.
+- PARTY destacado como próximo lançamento (Prince' Gutt feat. Jovem Ben & SKILO22), sem inventar data, link de áudio ou imagem dos artistas.
+- Sistema responsivo final com container, grade fluida, cabeçalho/menu, hero, cards, catálogo, briefing, safe-area e CTA móvel; breakpoints 1050, 800, 560 e 380 px (cobrindo 360, 390 e 430 px).
+- YouTube: removido autoplay por IntersectionObserver; 15 players autorais substituídos por previews com thumbnails lazy; iframe só é criado após clique/toque.
+- SEO: canonical Vercel, Open Graph completo, Twitter Card, robots e JSON-LD Person/WebSite com perfis públicos existentes.
+- Acessibilidade: skip link, foco visível, alvos de toque, labels e campos de briefing com estilo legível.
+- Performance: players não inicializados antes da interação; imagens com loading lazy/decoding async quando aplicável; sem bibliotecas externas novas.
+- Preservados catálogo, projetos, links, contatos, mídias e logo do cabeçalho.
+- Limitação: Chromium local sem resolução DNS externa; não foi possível abrir a produção nesta sessão. QA visual em 360/390/430, tablet e desktop permanece pendente.
+- Deploy esperado via integração Vercel-GitHub; verificar check Vercel no SHA novo.
+- Commit: pendente.
