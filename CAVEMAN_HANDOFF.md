@@ -421,4 +421,5 @@ MOBILE EXPERIENCE UPDATE:
 - Sem navegador real: não há alegação de inspeção visual, console, Lighthouse ou WebGL em runtime.
 - Validação estática: JSON válido; sintaxe JavaScript compilada sem execução; chaves CSS balanceadas; 23 IDs únicos; exatamente 1 logo no cabeçalho; 22 faixas no arquivo de dados; avisos antigos removidos.
 - Commit de implementação da etapa 1: 88c65cd3fd8bb5d11afff10b4cdd22a0fc503333 (branch `feature/experiencia-digital-2027`).
-- Commit documental/ajuste de preservação de URLs originais: pendente.
+- Commit documental/ajuste de preservação de URLs originais: 969b971c7fcdefac1df5ab55973f4a7eec95e958.
+- URLs de prévia normalizadas no JSON para manter os parâmetros de início originais dos vídeos.
