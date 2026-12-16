@@ -436,3 +436,5 @@ MOBILE EXPERIENCE UPDATE:
 - Correção de extração na Etapa 2: reprocessados os 15 cards com captura completa de metadados, títulos, descrições e tags; validação confirmou todos os registros completos antes de manter a renderização dinâmica.
 
 - Conversão de áudio: preço informado anteriormente pelo proprietário aplicado como `R$ 400 / show`, centralizado em `site-data.json`; briefing de data/local/tipo/estrutura agora aparece somente quando a frente “áudio ao vivo” está selecionada. Confirmar vigência comercial antes de merge em main.
+
+- Commit da Etapa 2 (cases e preços centralizados, preço de áudio e briefing condicional): 20ed0ba83814c3b9108b4c296d2d728936564d1c.
