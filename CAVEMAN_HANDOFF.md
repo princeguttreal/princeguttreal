@@ -443,4 +443,4 @@ MOBILE EXPERIENCE UPDATE:
 - Vercel check do commit f500bb7636b3bcaaf7b6a43dc8dc286abf885e07: success — Deployment has completed. Painel: https://vercel.com/prince-gutt/princeguttreal/vV8ny8mb9TCwMRQodqukmUZW6BSS.
 - O domínio de produção não pôde ser aberto pelo Chromium local desta sessão por falha de resolução DNS. Portanto, não há declaração de inspeção visual real nem aprovação dos viewports 360/390/430, tablet ou desktop. Essa é a pendência de QA que resta antes de considerar a revisão concluída.
 - Commit principal: f500bb7636b3bcaaf7b6a43dc8dc286abf885e07 — “Revisão mobile-first, preços e destaque PARTY”.
-- Commit desta anotação e correção do briefing: pendente.
+- Commit desta anotação e correção do briefing: 44b891e052de910eb468f12041c5be46d94ef452.
