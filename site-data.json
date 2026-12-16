@@ -1,0 +1,469 @@
+{
+  "release": {
+    "title": "PARTY",
+    "artists": [
+      "PRINCE' GUTT",
+      "JOVEM BEN",
+      "SKILO22"
+    ],
+    "status": "em breve",
+    "releaseDate": null,
+    "presaveUrl": null,
+    "spotifyArtistUrl": "https://open.spotify.com/intl-pt/artist/3VsM9W8LKpDflmMwSxv9Aa",
+    "cover": null
+  },
+  "tracks": [
+    {
+      "index": "AUTORAL 01",
+      "title": "FLOW DO DJONGA",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "oCE8nHImztE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oCE8nHImztE",
+      "embedUrl": "https://www.youtube.com/embed/oCE8nHImztE?si=jdo1R4SHjLvV-VFb&start=8&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 02",
+      "title": "UM MOMENTO",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "J3icybzNGes",
+      "youtubeUrl": "https://www.youtube.com/watch?v=J3icybzNGes",
+      "embedUrl": "https://www.youtube.com/embed/J3icybzNGes?si=y2LLAsxDaA-7eMIr&start=5&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 03",
+      "title": "SOL",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "RjjowI6gtg8",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RjjowI6gtg8",
+      "embedUrl": "https://www.youtube.com/embed/RjjowI6gtg8?si=HjGk197h7xcAV1gS&start=3&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 04",
+      "title": "SOL (REMIX)",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "5yNW_t0tTSU",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5yNW_t0tTSU",
+      "embedUrl": "https://www.youtube.com/embed/5yNW_t0tTSU?si=5ldSNzJiQDgQXshT&start=6&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 05",
+      "title": "GIGANTES (Ft. TALDOCRUZ)",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "qmtIU083Y9Y",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qmtIU083Y9Y",
+      "embedUrl": "https://www.youtube.com/embed/qmtIU083Y9Y?si=I0LAIfu0G6BWaLro&start=5&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 06",
+      "title": "VISIONÁRIO",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "INixErl1PIM",
+      "youtubeUrl": "https://www.youtube.com/watch?v=INixErl1PIM",
+      "embedUrl": "https://www.youtube.com/embed/INixErl1PIM?si=ZbcVVi8q_YSt2FhS&start=4&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 07",
+      "title": "BLESSED (Ft. TCHALLA & ELITO)",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "EDKUN8BSvaM",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EDKUN8BSvaM",
+      "embedUrl": "https://www.youtube.com/embed/EDKUN8BSvaM?si=WtNMG_fg6gwgp54q&start=6&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 08",
+      "title": "BLESSED (Ft. TCHALLA & ELITO - REMIX)",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "hfmijSdI2y4",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hfmijSdI2y4",
+      "embedUrl": "https://www.youtube.com/embed/hfmijSdI2y4?si=XCyRj1XkkCuPr46f&start=11&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 09",
+      "title": "ANA",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "51dq9rywbvQ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=51dq9rywbvQ",
+      "embedUrl": "https://www.youtube.com/embed/51dq9rywbvQ?si=163UGp7LcIiiu_gn&start=4&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 10",
+      "title": "PLANO",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "R4JKzddTv5w",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R4JKzddTv5w",
+      "embedUrl": "https://www.youtube.com/embed/R4JKzddTv5w?si=cY2V2jrqjI_W9_Ue&start=5&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 11",
+      "title": "PARABÉNS (Part. AZ1NN)",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "WNWlfyb5D3s",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WNWlfyb5D3s",
+      "embedUrl": "https://www.youtube.com/embed/WNWlfyb5D3s?si=JhCgX6pI6cKAF2GJ&start=4&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 12",
+      "title": "VERSACE (Ft. Fábio Sina)",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "h2hh2spPcB8",
+      "youtubeUrl": "https://www.youtube.com/watch?v=h2hh2spPcB8",
+      "embedUrl": "https://www.youtube.com/embed/h2hh2spPcB8?si=Rtxbir1UtzL_WlNj&start=7&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 13",
+      "title": "SHAWTY (Ft. SKILO22 & DJ SWAG DO CPX)",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "U-FfoVAPe0g",
+      "youtubeUrl": "https://www.youtube.com/watch?v=U-FfoVAPe0g",
+      "embedUrl": "https://www.youtube.com/embed/U-FfoVAPe0g?si=HFdYT9fqOByCE0MR&start=7&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 14",
+      "title": "DISPLAY (Part. Xande Maltez)",
+      "artists": "PRINCE' GUTT · MÚSICA AUTORAL",
+      "youtubeId": "6ZThBlURSOg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6ZThBlURSOg",
+      "embedUrl": "https://www.youtube.com/embed/6ZThBlURSOg?si=ri1Fi-0RYB1Lb_2-&start=7&enablejsapi=1&autoplay=1&mute=1&playsinline=1",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 15",
+      "title": "IMPERADOR",
+      "artists": "PRINCE' GUTT × SKILO22 × JOVEM BEN",
+      "youtubeId": "fTbDhFp0R8g",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fTbDhFp0R8g",
+      "embedUrl": "",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 16",
+      "title": "PRETO MILLIONÁRIO",
+      "artists": "PRINCE' GUTT × SKILO22",
+      "youtubeId": "D6FGWzkZOaY",
+      "youtubeUrl": "https://www.youtube.com/watch?v=D6FGWzkZOaY",
+      "embedUrl": "",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 17",
+      "title": "FAZ O PIX",
+      "artists": "PRINCE' GUTT × SKILO22",
+      "youtubeId": "7M0OFrBfXeM",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7M0OFrBfXeM",
+      "embedUrl": "",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 18",
+      "title": "FUCK!",
+      "artists": "PRINCE' GUTT × SKILO22",
+      "youtubeId": "XwhVGBiGlNY",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XwhVGBiGlNY",
+      "embedUrl": "",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 19",
+      "title": "HOT WHEELS",
+      "artists": "PRINCE' GUTT × SKILO22",
+      "youtubeId": "ZG_9L9OusHg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZG_9L9OusHg",
+      "embedUrl": "",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 20",
+      "title": "REALEZA",
+      "artists": "PRINCE' GUTT × SKILO22 × ELITO",
+      "youtubeId": "qlmX_PbqzBQ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qlmX_PbqzBQ",
+      "embedUrl": "",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 21",
+      "title": "ELIXIR",
+      "artists": "PRINCE' GUTT × SKILO22 × ELITO",
+      "youtubeId": "zm-XGJDckBQ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zm-XGJDckBQ",
+      "embedUrl": "",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    },
+    {
+      "index": "AUTORAL 22",
+      "title": "DIA DE BAILE",
+      "artists": "PRINCE' GUTT × SKILO22 × JOVEM BEN × VITIN, THE CREATOR",
+      "youtubeId": "GRBVdBPl2GQ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GRBVdBPl2GQ",
+      "embedUrl": "",
+      "spotifyUrl": null,
+      "otherStreamingUrls": []
+    }
+  ],
+  "events": [
+    {
+      "number": "01",
+      "role": "ROADIE / TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-mamute",
+      "date": "AGO. 2026 — ATUAL · RIACHUELO, RJ",
+      "title": "AM Sonorização — Resenha do Mamute",
+      "description": "Atuação como roadie e técnico de áudio: transporte, montagem e desmontagem de equipamentos, mixagem e monitoramento de PA e monitores, acompanhamento de níveis sonoros e microfonação de DJ e banda.",
+      "tags": [
+        "Soundcraft Ui24",
+        "dbx P2",
+        "Powerplay Lexsen",
+        "Ableton Live"
+      ],
+      "featured": true
+    },
+    {
+      "number": "02",
+      "role": "OPERADOR DE ÁUDIO",
+      "visualClass": "visual-vidadura",
+      "date": "20 NOV. 2026 · VIDADURA, RJ",
+      "title": "Chapa Máxima — Vidadura",
+      "description": "Atuação como operador de áudio no evento, responsável pela operação sonora durante a programação.",
+      "tags": [
+        "Operação de áudio",
+        "Evento ao vivo"
+      ],
+      "featured": false
+    },
+    {
+      "number": "03",
+      "role": "PA / MONITOR",
+      "visualClass": "visual-corcovado",
+      "date": "24 OUT. 2026 · ESPAÇO CORCOVADO",
+      "title": "Casa de Marimbondo Canta Djavan",
+      "description": "Operação de PA e monitoração de palco no espetáculo em homenagem a Djavan. Mixagem da banda, ajustes de níveis e equalização e acompanhamento dos retornos durante a apresentação.",
+      "tags": [
+        "Midas M32",
+        "dbx",
+        "Powerplay"
+      ],
+      "featured": false
+    },
+    {
+      "number": "04",
+      "role": "OPERADOR DE ÁUDIO",
+      "visualClass": "visual-vidadura",
+      "date": "27 JUN. 2026 · VIDADURA, RJ",
+      "title": "Chapa Máxima — Vidadura",
+      "description": "Atuação como operador de áudio no evento, responsável pela operação sonora durante a programação.",
+      "tags": [
+        "Operação de áudio",
+        "Evento ao vivo"
+      ],
+      "featured": false
+    },
+    {
+      "number": "05",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-vidadura",
+      "date": "JUN. 2026 · CASA VIDADURA, CENTRO",
+      "title": "Audição musical — DJ Swag do CPX",
+      "description": "Operação de mesa Soundcraft de 16 canais e Pioneer XDJ-R3, acompanhamento dos níveis de sinal e suporte técnico à reprodução musical durante a audição.",
+      "tags": [
+        "Soundcraft 16 canais",
+        "Pioneer XDJ-R3",
+        "PA JBL"
+      ],
+      "featured": false
+    },
+    {
+      "number": "06",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-arena",
+      "date": "21 FEV. 2026 · SANTO CRISTO, RJ",
+      "title": "Arena Samol — DJ Swag do CPX",
+      "description": "Operação da Behringer X32, controle e mixagem dos canais, ajustes de níveis e equalização e acompanhamento da qualidade sonora durante a apresentação.",
+      "tags": [
+        "Behringer X32",
+        "Mixagem ao vivo"
+      ],
+      "featured": false
+    },
+    {
+      "number": "07",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-bosque",
+      "date": "20 FEV. 2026 · BOSQUE BAR, RJ",
+      "title": "Bosque Bar — DJ Swag do CPX & DJ Marcelin, o Brabo",
+      "description": "Operação da mesa digital Behringer X32, controle da mixagem, ajustes de níveis e equalização e acompanhamento da qualidade sonora durante as apresentações.",
+      "tags": [
+        "Behringer X32",
+        "Mixagem ao vivo"
+      ],
+      "featured": false
+    },
+    {
+      "number": "08",
+      "role": "ROADIE / PA / MONITOR",
+      "visualClass": "visual-casabloco",
+      "date": "02 FEV. 2026 · JOCKEY CLUB BRASILEIRO",
+      "title": "CasaBloco — Samuel Rosa & Fernanda Abreu",
+      "description": "Suporte técnico às apresentações, com preparação e organização de palco, cabeamento e equipamentos, apoio à passagem de som e suporte às equipes de PA e monitor.",
+      "tags": [
+        "Roadie",
+        "PA",
+        "Monitores",
+        "Festival"
+      ],
+      "featured": false
+    },
+    {
+      "number": "09",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-bosque",
+      "date": "26 SET. 2025 · BOSQUE BAR, RJ",
+      "title": "Bosque Bar — DJ Swag do CPX",
+      "description": "Operação técnica com Behringer X32, processamento de sinal por crossover dbx e sistema Powerplay, com foco na mixagem, monitoração e estabilidade sonora do evento.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay"
+      ],
+      "featured": false
+    },
+    {
+      "number": "10",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-blackrio",
+      "date": "24 SET. 2025 · MADUREIRA, RJ",
+      "title": "Casa Black Rio — DJ Swag do CPX",
+      "description": "Operação da mesa digital Soundcraft Si Expression e processamento de sinal com crossover dbx, com foco na mixagem e no acompanhamento da qualidade sonora durante o evento.",
+      "tags": [
+        "Soundcraft Si Expression",
+        "dbx"
+      ],
+      "featured": false
+    },
+    {
+      "number": "11",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-casabloco",
+      "date": "28 JUL. 2025 · GÁVEA, RJ",
+      "title": "Jockey Club Brasileiro — DJ Swag do CPX",
+      "description": "Operação de áudio, mixagem e monitoramento de PA e monitores, com Behringer X32, crossover dbx e sistema Powerplay.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay"
+      ],
+      "featured": false
+    },
+    {
+      "number": "12",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-bosque",
+      "date": "14 JUN. 2025 · BOSQUE BAR, RJ",
+      "title": "Bosque Bar — DJ Swag do CPX",
+      "description": "Operação da Behringer X32, acompanhamento do processamento de sinal por crossover dbx e operação do sistema Powerplay para monitoração durante evento de música urbana.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay"
+      ],
+      "featured": false
+    },
+    {
+      "number": "13",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-arena",
+      "date": "04 ABR. 2025 · GLÓRIA, RJ",
+      "title": "Clementaum — DJ Swag do CPX + Oly",
+      "description": "Operação no Clube de Regatas Boqueirão do Passeio: mixagem e monitoramento de PA e monitores, microfonação de DJ e cantor com Autotune e direção de palco/camarim.",
+      "tags": [
+        "Yamaha TF1",
+        "Soundcraft Ui24",
+        "Ableton Live",
+        "Focusrite Scarlett 2i2"
+      ],
+      "featured": false
+    },
+    {
+      "number": "14",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-bosque",
+      "date": "ABR. 2025 · SACADURA CABRAL, RJ",
+      "title": "FUNK ROOM — House Mix",
+      "description": "Operação técnica de áudio com mixagem e monitoramento de PA e monitores, operação de mesa digital, processamento de sinal e distribuição de monitoração de fones.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay Lexsen LHA8000"
+      ],
+      "featured": false
+    },
+    {
+      "number": "15",
+      "role": "TÉCNICO DE ÁUDIO",
+      "visualClass": "visual-bosque",
+      "date": "05 FEV. 2025 · BOSQUE BAR, RJ",
+      "title": "Funk Room — DJ Swag do CPX",
+      "description": "Operação da House Mix do Bosque Bar, com mixagem e monitoramento de PA e monitores, operação da mesa digital e suporte técnico durante a apresentação.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay"
+      ],
+      "featured": false
+    }
+  ],
+  "pricing": {
+    "siteCreation": "R$ 400",
+    "maintenanceMonthly": "R$ 150 / mês",
+    "annualPlan": "R$ 2.000",
+    "rightsMentoringMonthly": "R$ 150 / mês",
+    "marketingMonthly": "R$ 200 / mês",
+    "beat": "R$ 400",
+    "recording": "R$ 300",
+    "mixMaster": "R$ 400",
+    "fullProduction": "R$ 1.200",
+    "liveAudio": "R$ 400 / show"
+  },
+  "todo": {
+    "releaseDate": "Prince' confirmar data e horário oficial da PARTY.",
+    "presaveUrl": "Prince' enviar link oficial de pré-save.",
+    "cover": "Prince' enviar capa oficial da PARTY.",
+    "heroPortrait": "Prince' enviar fotografia vertical em alta resolução.",
+    "events": "Prince' enviar fotos, vídeos, datas e dados verificáveis dos eventos.",
+    "pricing": "Preços permanecem no HTML até migração validada.",
+    "streamingLinks": "Prince' enviar links individuais de Spotify/Apple Music/Deezer onde existirem; não foram presumidos.",
+    "liveAudioPrice": "Preço de operação de áudio ao vivo informado anteriormente pelo proprietário: R$ 400/show; confirmar se permanece vigente antes de republicar em main."
+  }
+}

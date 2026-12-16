@@ -403,3 +403,38 @@ MOBILE EXPERIENCE UPDATE:
 - Atualizado cache-buster para styles.css?v=20261215-mobile-refinement.
 - Validação: alterações limitadas a CSS responsivo, cache-buster e documentação. Não foi possível executar browser/Playwright nesta sessão; a publicação será confirmada pelo GitHub Actions, mas inspeção visual real em dispositivos continua pendente.
 - Commit: será registrado após a gravação do commit.
+
+
+## EXPERIÊNCIA DIGITAL 2027 — ETAPA 1 — 2026-12-15
+- Base: branch main, HEAD 291cc2674e31327bb980962bab28ed8ccb4855e9; Actions run 49685275583 com build, report-build-status e deploy concluídos com sucesso.
+- Criada branch isolada `feature/experiencia-digital-2027`; nenhuma alteração aplicada diretamente em main.
+- Hero: atalhos “Sou artista”, “Tenho um evento” e “Tenho um negócio”; credenciais de consoles e espaço TODO para retrato real. Logo única permanece no cabeçalho.
+- Cena 3D Three.js sob demanda: onda sonora e partículas, resposta a ponteiro/scroll, fallback CSS, restrição para dispositivos modestos e reduced-motion. Requer navegador real para validar.
+- PARTY substitui DISPLAY como destaque; DISPLAY e todas as faixas existentes permanecem no catálogo. Data, pré-save e capa oficial não foram inventados.
+- Catálogo atual de 22 faixas extraído para site-data.json com títulos e links existentes. Preservada a quantidade encontrada no HTML, sem exclusões.
+- YouTube: autoplay por scroll removido; facade com miniatura sob demanda e iframe criado somente após clique/toque.
+- Briefing de áudio: data, local, tipo e estrutura incluídos na mensagem pré-preenchida do WhatsApp.
+- SEO: canonical, Open Graph, Twitter Card e JSON-LD Person/ProfessionalService. OG utiliza asset de identidade já existente; arte social dedicada fica pendente.
+- Avisos de portfólio removidos; áreas TODO para mídia e depoimentos. Case Botica mantido sem métricas inventadas.
+- Não foram alterados preços, serviços, redes, contatos ou itens de portfólio. 
+- Pendências: retrato; capa/data/link pré-save PARTY; fotos/vídeos de eventos; depoimentos autorizados; dados completos do case Botica; links de streaming por faixa; migrar eventos/preços para configuração após conferência; OG image dedicada.
+- Sem navegador real: não há alegação de inspeção visual, console, Lighthouse ou WebGL em runtime.
+- Validação estática: JSON válido; sintaxe JavaScript compilada sem execução; chaves CSS balanceadas; 23 IDs únicos; exatamente 1 logo no cabeçalho; 22 faixas no arquivo de dados; avisos antigos removidos.
+- Commit de implementação da etapa 1: 88c65cd3fd8bb5d11afff10b4cdd22a0fc503333 (branch `feature/experiencia-digital-2027`).
+- Commit documental/ajuste de preservação de URLs originais: 969b971c7fcdefac1df5ab55973f4a7eec95e958.
+- URLs de prévia normalizadas no JSON para manter os parâmetros de início originais dos vídeos.
+
+
+## EXPERIÊNCIA DIGITAL 2027 — ETAPA 2 — 2026-12-15
+- `site-data.json` passou a concentrar os 15 registros de eventos/cases existentes, os 22 itens musicais e os preços atuais já publicados no HTML.
+- O carregador renderiza os cards de eventos a partir dos dados e aplica os preços configurados aos nove pontos de preço existentes, sem alterar seus valores.
+- Cada faixa tem campos `spotifyUrl` e `otherStreamingUrls` preparados; URLs individuais permanecem vazias até envio dos links oficiais.
+- O preço de áudio ao vivo não foi preenchido: não há valor explícito no HTML atual. Solicitar confirmação antes de publicar qualquer valor.
+- A configuração tem campos de TODO para capa, data, pré-save, links de streaming e material de portfólio.
+- Validação estática: 15 cases extraídos; 22 faixas; nove preços existentes preservados; JSON válido; sintaxe JS validada. Sem QA visual/browser nesta etapa.
+
+- Correção de extração na Etapa 2: reprocessados os 15 cards com captura completa de metadados, títulos, descrições e tags; validação confirmou todos os registros completos antes de manter a renderização dinâmica.
+
+- Conversão de áudio: preço informado anteriormente pelo proprietário aplicado como `R$ 400 / show`, centralizado em `site-data.json`; briefing de data/local/tipo/estrutura agora aparece somente quando a frente “áudio ao vivo” está selecionada. Confirmar vigência comercial antes de merge em main.
+
+- Commit da Etapa 2 (cases e preços centralizados, preço de áudio e briefing condicional): 20ed0ba83814c3b9108b4c296d2d728936564d1c.
