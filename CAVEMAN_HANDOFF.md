@@ -403,3 +403,20 @@ MOBILE EXPERIENCE UPDATE:
 - Atualizado cache-buster para styles.css?v=20261215-mobile-refinement.
 - Validação: alterações limitadas a CSS responsivo, cache-buster e documentação. Não foi possível executar browser/Playwright nesta sessão; a publicação será confirmada pelo GitHub Actions, mas inspeção visual real em dispositivos continua pendente.
 - Commit: será registrado após a gravação do commit.
+
+
+## EXPERIÊNCIA DIGITAL 2027 — ETAPA 1 — 2026-12-15
+- Base: branch main, HEAD 291cc2674e31327bb980962bab28ed8ccb4855e9; Actions run 49685275583 com build, report-build-status e deploy concluídos com sucesso.
+- Criada branch isolada `feature/experiencia-digital-2027`; nenhuma alteração aplicada diretamente em main.
+- Hero: atalhos “Sou artista”, “Tenho um evento” e “Tenho um negócio”; credenciais de consoles e espaço TODO para retrato real. Logo única permanece no cabeçalho.
+- Cena 3D Three.js sob demanda: onda sonora e partículas, resposta a ponteiro/scroll, fallback CSS, restrição para dispositivos modestos e reduced-motion. Requer navegador real para validar.
+- PARTY substitui DISPLAY como destaque; DISPLAY e todas as faixas existentes permanecem no catálogo. Data, pré-save e capa oficial não foram inventados.
+- Catálogo atual de 22 faixas extraído para site-data.json com títulos e links existentes. Preservada a quantidade encontrada no HTML, sem exclusões.
+- YouTube: autoplay por scroll removido; facade com miniatura sob demanda e iframe criado somente após clique/toque.
+- Briefing de áudio: data, local, tipo e estrutura incluídos na mensagem pré-preenchida do WhatsApp.
+- SEO: canonical, Open Graph, Twitter Card e JSON-LD Person/ProfessionalService. OG utiliza asset de identidade já existente; arte social dedicada fica pendente.
+- Avisos de portfólio removidos; áreas TODO para mídia e depoimentos. Case Botica mantido sem métricas inventadas.
+- Não foram alterados preços, serviços, redes, contatos ou itens de portfólio. 
+- Pendências: retrato; capa/data/link pré-save PARTY; fotos/vídeos de eventos; depoimentos autorizados; dados completos do case Botica; links de streaming por faixa; migrar eventos/preços para configuração após conferência; OG image dedicada.
+- Sem navegador real: não há alegação de inspeção visual, console, Lighthouse ou WebGL em runtime.
+- Commit/SHA: será registrado após validação.
