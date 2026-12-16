@@ -423,3 +423,12 @@ MOBILE EXPERIENCE UPDATE:
 - Commit de implementação da etapa 1: 88c65cd3fd8bb5d11afff10b4cdd22a0fc503333 (branch `feature/experiencia-digital-2027`).
 - Commit documental/ajuste de preservação de URLs originais: 969b971c7fcdefac1df5ab55973f4a7eec95e958.
 - URLs de prévia normalizadas no JSON para manter os parâmetros de início originais dos vídeos.
+
+
+## EXPERIÊNCIA DIGITAL 2027 — ETAPA 2 — 2026-12-15
+- `site-data.json` passou a concentrar os 15 registros de eventos/cases existentes, os 22 itens musicais e os preços atuais já publicados no HTML.
+- O carregador renderiza os cards de eventos a partir dos dados e aplica os preços configurados aos nove pontos de preço existentes, sem alterar seus valores.
+- Cada faixa tem campos `spotifyUrl` e `otherStreamingUrls` preparados; URLs individuais permanecem vazias até envio dos links oficiais.
+- O preço de áudio ao vivo não foi preenchido: não há valor explícito no HTML atual. Solicitar confirmação antes de publicar qualquer valor.
+- A configuração tem campos de TODO para capa, data, pré-save, links de streaming e material de portfólio.
+- Validação estática: 15 cases extraídos; 22 faixas; nove preços existentes preservados; JSON válido; sintaxe JS validada. Sem QA visual/browser nesta etapa.

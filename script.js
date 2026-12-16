@@ -190,6 +190,21 @@ if(!reduceMotion&&'IntersectionObserver' in window){
   const data=await response.json(),release=data.release||{},countdown=document.querySelector('[data-release-countdown]'),pending=document.querySelector('.party-presave-pending');
   if(release.presaveUrl&&pending){const link=document.createElement('a');link.className='music-release-cta';link.href=release.presaveUrl;link.target='_blank';link.rel='noopener noreferrer';link.textContent='FAZER PRÉ-SAVE ↗';pending.replaceWith(link);}
   if(countdown&&release.releaseDate){const target=new Date(release.releaseDate).getTime();if(Number.isFinite(target)){const render=()=>{const left=target-Date.now();if(left<=0){countdown.innerHTML='<span class="party-countdown-label">LANÇAMENTO</span><strong>JÁ DISPONÍVEL</strong>';return;}const units=[['DIAS',Math.floor(left/86400000)],['HORAS',Math.floor(left/3600000)%24],['MIN',Math.floor(left/60000)%60],['SEG',Math.floor(left/1000)%60]];countdown.innerHTML='<span class="party-countdown-label">CONTAGEM PARA O LANÇAMENTO</span><div class="party-countdown-units">'+units.map(([label,value])=>'<span><b>'+String(value).padStart(2,'0')+'</b><small>'+label+'</small></span>').join('')+'</div>';};render();window.setInterval(render,1000);}}
+  // Eventos e cases: renderizados a partir do mesmo JSON, mantendo os 15 registros atuais.
+  const eventGrid=document.querySelector('.case-grid');
+  if(eventGrid&&Array.isArray(data.events)&&data.events.length){
+   const esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+   eventGrid.innerHTML=data.events.map((event,index)=>'<article class="case-card '+(event.featured?'case-featured':'')+'"><div class="case-visual '+esc(event.visualClass)+'"><span>'+esc(event.role)+'</span><b>'+esc(event.number)+'</b></div><div class="case-info"><div class="case-meta">'+esc(event.date)+'</div><h3>'+esc(event.title)+'</h3><p>'+esc(event.description)+'</p><div class="case-tags">'+(event.tags||[]).map(tag=>'<span>'+esc(tag)+'</span>').join('')+'</div></div></article>').join('');
+  }
+  // Preços: alterar os valores neste arquivo atualiza os cartões sem editar o HTML.
+  const pricing=data.pricing||{};
+  const assignPrice=(selector,key)=>{const element=document.querySelector(selector);if(element&&pricing[key])element.textContent=pricing[key];};
+  ['siteCreation','maintenanceMonthly','annualPlan'].forEach((key,index)=>{const element=document.querySelectorAll('.dev-offer strong')[index];if(element&&pricing[key])element.textContent=pricing[key];});
+  ['rightsMentoringMonthly','marketingMonthly'].forEach((key,index)=>{const element=document.querySelectorAll('.monthly-service-price strong')[index];if(element&&pricing[key])element.textContent=pricing[key];});
+  ['beat','recording','mixMaster','fullProduction'].forEach((key,index)=>{const element=document.querySelectorAll('.music-price-card .music-price')[index];if(element&&pricing[key])element.textContent=pricing[key];});
+  // Streaming individual: só cria links quando uma URL real for informada no JSON.
+  const trackCards=[...document.querySelectorAll('.original-track-card')];
+  (data.tracks||[]).forEach((track,index)=>{const url=track.spotifyUrl;if(!url||!trackCards[index])return;const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='SPOTIFY ↗';trackCards[index].querySelector('.music-track-copy')?.append(link);});
   const grid=document.querySelector('.original-track-grid');
   if(grid&&Array.isArray(data.tracks)&&data.tracks.length){
    const esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
