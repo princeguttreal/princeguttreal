@@ -432,3 +432,5 @@ MOBILE EXPERIENCE UPDATE:
 - O preço de áudio ao vivo não foi preenchido: não há valor explícito no HTML atual. Solicitar confirmação antes de publicar qualquer valor.
 - A configuração tem campos de TODO para capa, data, pré-save, links de streaming e material de portfólio.
 - Validação estática: 15 cases extraídos; 22 faixas; nove preços existentes preservados; JSON válido; sintaxe JS validada. Sem QA visual/browser nesta etapa.
+
+- Correção de extração na Etapa 2: reprocessados os 15 cards com captura completa de metadados, títulos, descrições e tags; validação confirmou todos os registros completos antes de manter a renderização dinâmica.

@@ -239,150 +239,208 @@
       "number": "01",
       "role": "ROADIE / TÉCNICO DE ÁUDIO",
       "visualClass": "visual-mamute",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "AGO. 2026 — ATUAL · RIACHUELO, RJ",
+      "title": "AM Sonorização — Resenha do Mamute",
+      "description": "Atuação como roadie e técnico de áudio: transporte, montagem e desmontagem de equipamentos, mixagem e monitoramento de PA e monitores, acompanhamento de níveis sonoros e microfonação de DJ e banda.",
+      "tags": [
+        "Soundcraft Ui24",
+        "dbx P2",
+        "Powerplay Lexsen",
+        "Ableton Live"
+      ],
       "featured": true
     },
     {
       "number": "02",
       "role": "OPERADOR DE ÁUDIO",
       "visualClass": "visual-vidadura",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "20 NOV. 2026 · VIDADURA, RJ",
+      "title": "Chapa Máxima — Vidadura",
+      "description": "Atuação como operador de áudio no evento, responsável pela operação sonora durante a programação.",
+      "tags": [
+        "Operação de áudio",
+        "Evento ao vivo"
+      ],
       "featured": false
     },
     {
       "number": "03",
       "role": "PA / MONITOR",
       "visualClass": "visual-corcovado",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "24 OUT. 2026 · ESPAÇO CORCOVADO",
+      "title": "Casa de Marimbondo Canta Djavan",
+      "description": "Operação de PA e monitoração de palco no espetáculo em homenagem a Djavan. Mixagem da banda, ajustes de níveis e equalização e acompanhamento dos retornos durante a apresentação.",
+      "tags": [
+        "Midas M32",
+        "dbx",
+        "Powerplay"
+      ],
       "featured": false
     },
     {
       "number": "04",
       "role": "OPERADOR DE ÁUDIO",
       "visualClass": "visual-vidadura",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "27 JUN. 2026 · VIDADURA, RJ",
+      "title": "Chapa Máxima — Vidadura",
+      "description": "Atuação como operador de áudio no evento, responsável pela operação sonora durante a programação.",
+      "tags": [
+        "Operação de áudio",
+        "Evento ao vivo"
+      ],
       "featured": false
     },
     {
       "number": "05",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-vidadura",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "JUN. 2026 · CASA VIDADURA, CENTRO",
+      "title": "Audição musical — DJ Swag do CPX",
+      "description": "Operação de mesa Soundcraft de 16 canais e Pioneer XDJ-R3, acompanhamento dos níveis de sinal e suporte técnico à reprodução musical durante a audição.",
+      "tags": [
+        "Soundcraft 16 canais",
+        "Pioneer XDJ-R3",
+        "PA JBL"
+      ],
       "featured": false
     },
     {
       "number": "06",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-arena",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "21 FEV. 2026 · SANTO CRISTO, RJ",
+      "title": "Arena Samol — DJ Swag do CPX",
+      "description": "Operação da Behringer X32, controle e mixagem dos canais, ajustes de níveis e equalização e acompanhamento da qualidade sonora durante a apresentação.",
+      "tags": [
+        "Behringer X32",
+        "Mixagem ao vivo"
+      ],
       "featured": false
     },
     {
       "number": "07",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-bosque",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "20 FEV. 2026 · BOSQUE BAR, RJ",
+      "title": "Bosque Bar — DJ Swag do CPX & DJ Marcelin, o Brabo",
+      "description": "Operação da mesa digital Behringer X32, controle da mixagem, ajustes de níveis e equalização e acompanhamento da qualidade sonora durante as apresentações.",
+      "tags": [
+        "Behringer X32",
+        "Mixagem ao vivo"
+      ],
       "featured": false
     },
     {
       "number": "08",
       "role": "ROADIE / PA / MONITOR",
       "visualClass": "visual-casabloco",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "02 FEV. 2026 · JOCKEY CLUB BRASILEIRO",
+      "title": "CasaBloco — Samuel Rosa & Fernanda Abreu",
+      "description": "Suporte técnico às apresentações, com preparação e organização de palco, cabeamento e equipamentos, apoio à passagem de som e suporte às equipes de PA e monitor.",
+      "tags": [
+        "Roadie",
+        "PA",
+        "Monitores",
+        "Festival"
+      ],
       "featured": false
     },
     {
       "number": "09",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-bosque",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "26 SET. 2025 · BOSQUE BAR, RJ",
+      "title": "Bosque Bar — DJ Swag do CPX",
+      "description": "Operação técnica com Behringer X32, processamento de sinal por crossover dbx e sistema Powerplay, com foco na mixagem, monitoração e estabilidade sonora do evento.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay"
+      ],
       "featured": false
     },
     {
       "number": "10",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-blackrio",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "24 SET. 2025 · MADUREIRA, RJ",
+      "title": "Casa Black Rio — DJ Swag do CPX",
+      "description": "Operação da mesa digital Soundcraft Si Expression e processamento de sinal com crossover dbx, com foco na mixagem e no acompanhamento da qualidade sonora durante o evento.",
+      "tags": [
+        "Soundcraft Si Expression",
+        "dbx"
+      ],
       "featured": false
     },
     {
       "number": "11",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-casabloco",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "28 JUL. 2025 · GÁVEA, RJ",
+      "title": "Jockey Club Brasileiro — DJ Swag do CPX",
+      "description": "Operação de áudio, mixagem e monitoramento de PA e monitores, com Behringer X32, crossover dbx e sistema Powerplay.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay"
+      ],
       "featured": false
     },
     {
       "number": "12",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-bosque",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "14 JUN. 2025 · BOSQUE BAR, RJ",
+      "title": "Bosque Bar — DJ Swag do CPX",
+      "description": "Operação da Behringer X32, acompanhamento do processamento de sinal por crossover dbx e operação do sistema Powerplay para monitoração durante evento de música urbana.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay"
+      ],
       "featured": false
     },
     {
       "number": "13",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-arena",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "04 ABR. 2025 · GLÓRIA, RJ",
+      "title": "Clementaum — DJ Swag do CPX + Oly",
+      "description": "Operação no Clube de Regatas Boqueirão do Passeio: mixagem e monitoramento de PA e monitores, microfonação de DJ e cantor com Autotune e direção de palco/camarim.",
+      "tags": [
+        "Yamaha TF1",
+        "Soundcraft Ui24",
+        "Ableton Live",
+        "Focusrite Scarlett 2i2"
+      ],
       "featured": false
     },
     {
       "number": "14",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-bosque",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "ABR. 2025 · SACADURA CABRAL, RJ",
+      "title": "FUNK ROOM — House Mix",
+      "description": "Operação técnica de áudio com mixagem e monitoramento de PA e monitores, operação de mesa digital, processamento de sinal e distribuição de monitoração de fones.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay Lexsen LHA8000"
+      ],
       "featured": false
     },
     {
       "number": "15",
       "role": "TÉCNICO DE ÁUDIO",
       "visualClass": "visual-bosque",
-      "date": "",
-      "title": "",
-      "description": "",
-      "tags": [],
+      "date": "05 FEV. 2025 · BOSQUE BAR, RJ",
+      "title": "Funk Room — DJ Swag do CPX",
+      "description": "Operação da House Mix do Bosque Bar, com mixagem e monitoramento de PA e monitores, operação da mesa digital e suporte técnico durante a apresentação.",
+      "tags": [
+        "Behringer X32",
+        "dbx",
+        "Powerplay"
+      ],
       "featured": false
     }
   ],
