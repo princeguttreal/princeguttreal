@@ -2695,3 +2695,6 @@ html{scroll-padding-top:92px;overflow-x:clip}body{overflow-x:clip}img,video,ifra
 }
 @keyframes party-float{0%,100%{transform:translate3d(0,0,55px) scale(1)}50%{transform:translate3d(0,-10px,55px) scale(1.035)}}
 @media(prefers-reduced-motion:reduce){.party-art-core{animation:none}.yt-preview-button img,.yt-preview-play,.skip-link{transition:none}}
+
+
+@media(max-width:800px){body{padding-bottom:calc(82px + env(safe-area-inset-bottom))}.footer{padding-bottom:24px}}

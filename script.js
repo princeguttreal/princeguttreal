@@ -8,7 +8,7 @@ if(toggle&&nav){
     toggle.setAttribute('aria-expanded',String(open));
     toggle.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');
     document.body.classList.toggle('menu-open',open);
-    if(window.innerWidth<=1050){
+    if(window.innerWidth<=800){
       if(open) requestAnimationFrame(()=>menuLinks[0]?.focus({preventScroll:true}));
       else if(nav.contains(document.activeElement)) toggle.focus({preventScroll:true});
     }
@@ -18,7 +18,7 @@ if(toggle&&nav){
   document.addEventListener('keydown',event=>{
     if(event.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true')setMenu(false);
   });
-  window.addEventListener('resize',()=>{if(window.innerWidth>1050&&toggle.getAttribute('aria-expanded')==='true')setMenu(false);});
+  window.addEventListener('resize',()=>{if(window.innerWidth>800&&toggle.getAttribute('aria-expanded')==='true')setMenu(false);});
 }const year=document.querySelector('#year');if(year)year.textContent=new Date().getFullYear();
 // Hide missing portfolio assets gracefully; cards retain their designed visual fallback.
 document.querySelectorAll('.case-visual img').forEach((img)=>{img.addEventListener('error',()=>{img.hidden=true;},{once:true});});
@@ -162,24 +162,55 @@ if(!reduceMotion&&'IntersectionObserver' in window){
 })();
 
 
-// YouTube click-to-load: o player só é criado após ação explícita do visitante.
+// Autoplay muted original music previews only while their cards are on screen.
 (()=>{
- const frames=[...document.querySelectorAll('#autoral .original-video-frame iframe[data-src]')];
- frames.forEach(frame=>{
-  const source=frame.dataset.src,match=source.match(/youtube\.com\/embed\/([\w-]+)/);
-  if(!match)return;
-  const id=match[1],preview=document.createElement('button');
-  preview.type='button';preview.className='yt-preview-button';preview.setAttribute('aria-label','Reproduzir '+(frame.title||'vídeo'));
-  preview.innerHTML='<img alt="" loading="lazy" decoding="async"><span class="yt-preview-play" aria-hidden="true">▶</span><span class="yt-preview-label">TOQUE PARA REPRODUZIR</span>';
-  const image=preview.querySelector('img');image.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
-  image.addEventListener('error',()=>{image.src='https://img.youtube.com/vi/'+id+'/mqdefault.jpg';},{once:true});
-  preview.addEventListener('click',()=>{
-   const url=new URL(source);url.searchParams.set('autoplay','1');url.searchParams.set('playsinline','1');url.searchParams.set('rel','0');url.searchParams.delete('mute');
-   frame.src=url.toString();frame.loading='eager';frame.removeAttribute('data-src');frame.classList.add('is-loaded');preview.replaceWith(frame);
-  },{once:true});
-  frame.replaceWith(preview);
- });
+  const frames=[...document.querySelectorAll('#autoral .original-video-frame iframe[data-src]')];
+  if(!frames.length)return;
+  const command=(frame,func)=>{
+    try{frame.contentWindow?.postMessage(JSON.stringify({event:'command',func,args:[]}), '*');}catch(_error){}
+  };
+  let active=null;
+  const start=frame=>{
+    if(active&&active!==frame)command(active,'pauseVideo');
+    active=frame;
+    if(!frame.dataset.loaded){
+      frame.dataset.loaded='true';
+      frame.addEventListener('load',()=>{
+        // The iframe may finish loading after the visitor has already scrolled away.
+        // Only start it if it is still the currently selected visible player.
+        if(active===frame){
+          command(frame,'mute');
+          command(frame,'playVideo');
+        }
+      },{once:true});
+      frame.src=frame.dataset.src;
+    }else{
+      command(frame,'mute');
+      command(frame,'playVideo');
+    }
+  };
+  const stop=frame=>{
+    command(frame,'pauseVideo');
+    if(active===frame)active=null;
+  };
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting&&entry.intersectionRatio>=.45)start(entry.target);
+        else stop(entry.target);
+      });
+    },{threshold:[0,.45,.7],rootMargin:'0px 0px -4% 0px'});
+    frames.forEach(frame=>observer.observe(frame));
+  }else{
+    // Older browsers keep the normal YouTube click-to-play experience.
+    frames.forEach(frame=>{frame.src=frame.dataset.src.replace('&autoplay=1','');});
+  }
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden&&active)stop(active);
+  });
 })();
+
+
 // 2027 INTERACTION — restrained pointer-driven 3D tilt for desktop cards.
 // Disabled for touch-first devices and users who request reduced motion.
 (()=>{

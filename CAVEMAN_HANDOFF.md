@@ -434,3 +434,13 @@ MOBILE EXPERIENCE UPDATE:
 - Limitação: Chromium local sem resolução DNS externa; não foi possível abrir a produção nesta sessão. QA visual em 360/390/430, tablet e desktop permanece pendente.
 - Deploy esperado via integração Vercel-GitHub; verificar check Vercel no SHA novo.
 - Commit: pendente.
+
+
+## AJUSTE FINAL DO BRIEFING + REGISTRO DE PUBLICAÇÃO — 2026-12-16
+- Removida opção duplicada de Gestão de redes sociais no seletor de briefing.
+- Reservado espaço inferior no mobile para a CTA flutuante, evitando que o rodapé fique sob o botão.
+- Validação estática do commit principal f500bb7636b3bcaaf7b6a43dc8dc286abf885e07: 20 IDs únicos; 16 âncoras internas sem destino ausente; 41 imagens com alt (40 lazy); 116 links externos com target blank, todos com noopener/noreferrer; 15 iframes autorais mantidos em data-src sem src inicial; nenhum autoplay antigo; preços oficiais conferidos; plano anual ausente; JSON-LD parseado como JSON válido; CSS com chaves balanceadas.
+- Vercel check do commit f500bb7636b3bcaaf7b6a43dc8dc286abf885e07: success — Deployment has completed. Painel: https://vercel.com/prince-gutt/princeguttreal/vV8ny8mb9TCwMRQodqukmUZW6BSS.
+- O domínio de produção não pôde ser aberto pelo Chromium local desta sessão por falha de resolução DNS. Portanto, não há declaração de inspeção visual real nem aprovação dos viewports 360/390/430, tablet ou desktop. Essa é a pendência de QA que resta antes de considerar a revisão concluída.
+- Commit principal: f500bb7636b3bcaaf7b6a43dc8dc286abf885e07 — “Revisão mobile-first, preços e destaque PARTY”.
+- Commit desta anotação e correção do briefing: pendente.
