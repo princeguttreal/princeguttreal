@@ -461,3 +461,18 @@ MOBILE EXPERIENCE UPDATE:
 - Validação estática pós-commit pendente: conferir todas as ocorrências de preços, ausência de plano anual, JSON-LD válido, IDs/links e sintaxe JavaScript/CSS.
 - QA visual real e inspeção da produção em navegador ainda dependem de ambiente com acesso externo; não declarar inspeção visual sem evidência.
 - Commit: pendente.
+
+
+## VALIDAÇÃO DO ALINHAMENTO DO CATÁLOGO — 2026-12-16
+- HEAD de código validado antes deste registro: a8be2dc743ff1eacddbc668f3d969fd9335077d8.
+- Validação estática do HTML: 11 cartões de serviço (8 itens nas cinco coleções, 1 item sem coleção e 2 exceções pendentes); cinco grupos com contagem 3/1/2/1/1; nomes e preços conferidos nos cartões e opções do briefing.
+- Descrições: oito descrições oficiais comparadas literalmente nos cartões e no JSON-LD após normalização de entidades HTML; oito descrições idênticas também conferidas no schema.org.
+- Metadados: JSON-LD parseado com sucesso; cinco OfferCatalogs e oito itens catalogados; Videomaker Mobile e as duas exceções listados separadamente em makesOffer.
+- Valores encontrados: R$ 500,00; R$ 400,00; R$ 300,00; R$ 200,00/mês; R$ 299,98; R$ 150,00/mês; R$ 1.200,00. Nenhuma ocorrência de plano anual ou R$ 2.000 no HTML publicado.
+- Removidos textos antigos de PA/FOH, monitores, roadie, marketing genérico e mentoria com preço antigo; removida a antiga seção de preços duplicados de produção musical.
+- Integridade estática: 23 IDs sem duplicidade; 14 links internos sem destino ausente; 41 imagens, todas com alt; nenhum link target=_blank sem noopener/noreferrer; CSS com chaves balanceadas; regras responsivas da nova grade presentes.
+- GitHub Actions run 49797022784 concluiu com success no HEAD a8be2dc743ff1eacddbc668f3d969fd9335077d8.
+- Check Vercel no mesmo HEAD: success — Deployment has completed. URL do deployment: https://vercel.com/prince-gutt/princeguttreal/2W7REa7wxiiZ9LojTN9yV9PEgfhR.
+- Limitação de validação: produção e painel Vercel retornaram indisponíveis ao navegador/fetch desta sessão. O deploy está confirmado pelo check do Vercel e o código passou nas verificações estáticas, mas não foi possível fazer inspeção visual real, testar console ou medir Lighthouse/Core Web Vitals.
+- Divergência comercial restante: Manutenção mensal de site — R$ 150,00/mês e Produção completa — R$ 1.200,00 seguem oficiais no site e precisam ser adicionados manualmente ao catálogo WhatsApp Business para espelhamento integral.
+- Commit do registro de validação: pendente.
