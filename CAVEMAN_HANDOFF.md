@@ -444,3 +444,20 @@ MOBILE EXPERIENCE UPDATE:
 - O domínio de produção não pôde ser aberto pelo Chromium local desta sessão por falha de resolução DNS. Portanto, não há declaração de inspeção visual real nem aprovação dos viewports 360/390/430, tablet ou desktop. Essa é a pendência de QA que resta antes de considerar a revisão concluída.
 - Commit principal: f500bb7636b3bcaaf7b6a43dc8dc286abf885e07 — “Revisão mobile-first, preços e destaque PARTY”.
 - Commit desta anotação e correção do briefing: 44b891e052de910eb468f12041c5be46d94ef452.
+
+
+## ALINHAMENTO DO CATÁLOGO WHATSAPP BUSINESS — 2026-12-16
+- Fonte oficial: catálogo WhatsApp Business informado pelo proprietário, com 5 coleções e 9 itens.
+- Reorganizada a seção Serviços para espelhar as coleções PROD MUSICAL (3 itens), PROD FONOGRÁFICA (1), SOLUÇÕES DE T.I. (2), SONORIZAÇÃO (1) e SOCIAL MEDIA (1); Videomaker Mobile fica separado, sem coleção.
+- Reproduzidos literalmente os nomes, preços e descrições dos 9 itens do catálogo, inclusive pontuação, emojis e textos extensos.
+- Briefing de WhatsApp atualizado com os itens e preços exatos, agrupados pelas mesmas coleções; incluídos também Videomaker Mobile e os dois serviços oficiais ainda fora do catálogo.
+- Removidos os serviços antigos que não constam na lista oficial, incluindo subdivisões operacionais de PA/FOH, monitores, montagem, microfonação, roadie e textos genéricos de desenvolvimento/marketing.
+- Removida a seção duplicada de preços de produção musical para evitar valores e descrições concorrentes; os itens oficiais passam a existir em uma única área de catálogo.
+- Removido qualquer plano anual e o preço de R$ 2.000 associado a ele.
+- Mantidos como exceções oficiais do site: Manutenção mensal de site — R$ 150,00/mês; Produção completa — R$ 1.200,00. Ambos aparecem marcados como pendentes de inclusão no WhatsApp Business e não recebem descrição inventada.
+- Videomaker Mobile — R$ 299,98 mantido sem coleção, com descrição exatamente igual à fornecida.
+- Adicionado schema.org ProfessionalService/OfferCatalog com os mesmos cinco grupos, nomes, valores e descrições; itens fora de coleção e exceções discriminados separadamente.
+- Mantidos o layout escuro premium/cobre, links de WhatsApp, estrutura de navegação e demais conteúdos do site. Nova camada CSS responsiva para cartões e coleções, com breakpoint mobile em 620 px.
+- Validação estática pós-commit pendente: conferir todas as ocorrências de preços, ausência de plano anual, JSON-LD válido, IDs/links e sintaxe JavaScript/CSS.
+- QA visual real e inspeção da produção em navegador ainda dependem de ambiente com acesso externo; não declarar inspeção visual sem evidência.
+- Commit: pendente.
