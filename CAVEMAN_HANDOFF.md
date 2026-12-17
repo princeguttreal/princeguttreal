@@ -476,3 +476,19 @@ MOBILE EXPERIENCE UPDATE:
 - Limitação de validação: produção e painel Vercel retornaram indisponíveis ao navegador/fetch desta sessão. O deploy está confirmado pelo check do Vercel e o código passou nas verificações estáticas, mas não foi possível fazer inspeção visual real, testar console ou medir Lighthouse/Core Web Vitals.
 - Divergência comercial restante: Manutenção mensal de site — R$ 150,00/mês e Produção completa — R$ 1.200,00 seguem oficiais no site e precisam ser adicionados manualmente ao catálogo WhatsApp Business para espelhamento integral.
 - Commit do registro de validação: pendente.
+
+
+## AUDITORIA AUTOMATIZADA — 2026-12-17
+- Branch auditada: main. HEAD de partida: 173a83e904af18757deb08b4e833ac1886a02fc6 (commit de 2026-12-16 12:31:41Z).
+- GitHub Actions mais recente no início desta auditoria: run 49797242937, workflow "pages build and deployment", conclusão success, associado exatamente ao HEAD 173a83e904af18757deb08b4e833ac1886a02fc6. Run anterior 49797022784 também success.
+- Arquivos auditados: index.html (blob 69a209a1cfcb981994efdf081f8918c0cd5e9642), styles.css (blob c9a3153e9169a51b3f8ca4942935bc8754874dfb) e script.js (blob 89579efa592799890eac7ae25bba861ba0947837).
+- HTML: 23 IDs únicos; 14 âncoras internas sem destino ausente; 41 imagens, todas com alt; uma única imagem de logo no cabeçalho (.brand-logo); nenhum nó de logo no hero; nenhum destino interno quebrado identificado.
+- Links externos: 117 âncoras com target=_blank; zero sem rel contendo noopener e noreferrer.
+- JavaScript: parse sintático via new Function passou; verificações estáticas confirmam suporte a Escape no menu e estado aria-expanded. Não foi possível executar no browser nem observar console.
+- CSS: 1560 chaves de abertura e 1560 de fechamento. Há 115 blocos @media; repetição significativa de breakpoints e regras de movimento reduzido (28 blocos max-width 800px; 25 blocos prefers-reduced-motion; 11 blocos max-width 520px). Mantido sem consolidação por risco de alterar a cascata e o layout sem regressão visual.
+- SEO: JSON-LD parseado com sucesso. Não encontrados rel=canonical, og:image nem twitter:card no HTML atual; registrar como melhoria pendente, sem inventar imagem/canonical ou alterar domínio.
+- Assets: referências locais relativas no HTML não apresentaram caminhos adicionais além dos arquivos locais principais; recursos externos e imagens CSS não foram validados por requisição HTTP nesta execução.
+- Identidade e conteúdo: nenhuma alteração em HTML/CSS/JS; nenhum preço, descrição, serviço, portfólio, faixa ou mídia alterado. Regra de logo conferida: somente a marca no cabeçalho.
+- Navegador real indisponível: sem QA visual desktop/mobile, medição de overflow, console, Lighthouse/Core Web Vitals ou teste de links externos em rede. Esses itens permanecem pendentes.
+- Correções de código: nenhuma necessária de baixo risco demonstrável nesta execução. Nenhuma refatoração de CSS aplicada.
+- Commit desta anotação: pendente de criação; executar workflow pós-commit antes de qualquer declaração de nova publicação.
