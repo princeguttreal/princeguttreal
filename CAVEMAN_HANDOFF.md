@@ -492,3 +492,18 @@ MOBILE EXPERIENCE UPDATE:
 - Navegador real indisponível: sem QA visual desktop/mobile, medição de overflow, console, Lighthouse/Core Web Vitals ou teste de links externos em rede. Esses itens permanecem pendentes.
 - Correções de código: nenhuma necessária de baixo risco demonstrável nesta execução. Nenhuma refatoração de CSS aplicada.
 - Commit desta anotação: pendente de criação; executar workflow pós-commit antes de qualquer declaração de nova publicação.
+
+
+## AUDITORIA AUTOMATIZADA — 2026-12-18
+- Branch auditada: main. HEAD de partida: a280a2a25ff848f698b379d2053f2a1cbfcc6e4d.
+- Último GitHub Actions no início da execução: run 49966332873 (pages build and deployment), conclusão success, associado exatamente ao HEAD a280a2a25ff848f698b379d2053f2a1cbfcc6e4d.
+- Arquivos auditados: index.html (blob 69a209a1cfcb981994efdf081f8918c0cd5e9642), styles.css (blob c9a3153e9169a51b3f8ca4942935bc8754874dfb) e script.js (blob 89579efa592799890eac7ae25bba861ba0947837).
+- HTML: 23 IDs; duplicados: 0; âncoras internas únicas: 7; destinos ausentes: 0; imagens: 41; imagens sem alt: 0.
+- Logomarca: verificação das tags img e classes de logo; a logo do cabeçalho é a única marca visual confirmada pelo HTML. O favicon usa o mesmo arquivo de imagem, mas não é uma segunda logo no layout. Regras CSS .hero-logo permanecem históricas; sem elemento de imagem correspondente no HTML. Não inserir logo no hero/rodapé.
+- Links target=_blank: 117; sem rel seguro (noopener/noreferrer): 0.
+- JavaScript: validação sintática V8 via new Function: passed.
+- CSS: 1560 chaves de abertura / 1560 de fechamento; 115 blocos @media, incluindo 36 para max-width 800px e 30 para prefers-reduced-motion. Repetição de media queries permanece como dívida técnica; sem browser visual não consolidar a cascata.
+- SEO: canonical=false; og:image=false; twitter:card=false; blocos JSON-LD=1. Ausência de metadados permanece pendente; não inventar domínio ou imagem.
+- Sem navegador real nesta execução: console, overflow, navegação mobile em dispositivo, Lighthouse/Core Web Vitals, acessibilidade interativa e disponibilidade HTTP dos assets externos não foram verificados.
+- Nenhuma correção de código aplicada: nenhuma falha isolada e segura foi demonstrada. Nenhum conteúdo, preço, mídia, faixa ou asset foi alterado.
+- Commit desta atualização documental: registrado nesta execução; confirmar Actions do novo SHA antes de qualquer alegação de nova publicação.
