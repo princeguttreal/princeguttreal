@@ -554,3 +554,15 @@ MOBILE EXPERIENCE UPDATE:
 - Limitação importante: ambiente de execução sem acesso DNS à produção; não foi possível renderizar princeguttreal.vercel.app nem capturar 360/390/430px e desktop. QA visual real continua pendente e não deve ser declarado aprovado sem navegador com acesso ao site.
 - Commits de código: `e971ed7ca724501de7bad122b5d7f27652aad1f6` (HTML), `ed100835afaa6baefa6496d0080390b4b3a567b8` (CSS), `ddaf99465d2c8b3cdc8b2fea5de1059ea6598325` (cache-bust HTML).
 - Commit deste registro: pendente.
+
+
+## REVISÃO PÓS-DEPLOY — HERO E ÂNCORAS DE TÍTULOS — 2026-12-19
+- Solicitação: segunda linha do H1 cortada no desktop e navegação pousando abaixo dos títulos.
+- Hero: corrigida a causa estrutural provável no desktop: título em nowrap dentro da coluna limitada do grid e seção com overflow hidden. H1 agora quebra de forma controlada, usa tamanho fluido compatível com a largura da coluna e mantém overflow visível; segunda linha em bloco. Regras específicas de 1050px, 430px e 360px reduzem tipografia e espaçamento, removem elementos decorativos do fluxo móvel e preservam subtexto e CTAs.
+- Âncoras: adicionado tratamento de clique para links internos com mapeamento explícito ao título real de cada seção: Serviços, Música, Digital, Portfólio, Sobre, Contato e início. O cálculo desconta a altura real do cabeçalho fixo e posiciona o título abaixo dele. CSS scroll-padding/scroll-margin também atualizado para carregamento direto por hash.
+- Preservados os preços, PARTY, 15 facades sem src inicial/autoplay, e ausência de plano anual ou textos internos.
+- Arquivos alterados: `styles.css`, `script.js`, `index.html` (cache-bust dos assets).
+- QA estático a executar no HEAD final: IDs/destinos, 15 facades, preços, PARTY, termos proibidos, sintaxe JS/CSS/JSON-LD.
+- QA visual real desktop 1920x842 e mobile 360/390/430 continua dependente de navegador com acesso à produção. Acesso de rede/DNS da ferramenta não permite renderizar o domínio; não declarar aprovação visual sem captura real.
+- Commits de código: `4b406cb33e7454bdd4305c40397e520482b738c6` (CSS), `4f933a2b1f3b5ce57e3856e733e48fed4c8f6e3b` (JS), `a5fb4473274f1a31ecff8b1fa11d665912f3ea9a` (HTML/cache-bust), `fa9fdfcfdc97f5a3a335c170691f36f6b88253d3` (ordem vh/svh).
+- Commit deste registro: pendente.
