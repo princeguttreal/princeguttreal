@@ -162,51 +162,29 @@ if(!reduceMotion&&'IntersectionObserver' in window){
 })();
 
 
-// Autoplay muted original music previews only while their cards are on screen.
+// YouTube facade: no player request and no playback until an explicit click/tap.
 (()=>{
-  const frames=[...document.querySelectorAll('#autoral .original-video-frame iframe[data-src]')];
-  if(!frames.length)return;
-  const command=(frame,func)=>{
-    try{frame.contentWindow?.postMessage(JSON.stringify({event:'command',func,args:[]}), '*');}catch(_error){}
-  };
-  let active=null;
-  const start=frame=>{
-    if(active&&active!==frame)command(active,'pauseVideo');
-    active=frame;
-    if(!frame.dataset.loaded){
-      frame.dataset.loaded='true';
-      frame.addEventListener('load',()=>{
-        // The iframe may finish loading after the visitor has already scrolled away.
-        // Only start it if it is still the currently selected visible player.
-        if(active===frame){
-          command(frame,'mute');
-          command(frame,'playVideo');
-        }
-      },{once:true});
-      frame.src=frame.dataset.src;
-    }else{
-      command(frame,'mute');
-      command(frame,'playVideo');
-    }
-  };
-  const stop=frame=>{
-    command(frame,'pauseVideo');
-    if(active===frame)active=null;
-  };
-  if('IntersectionObserver' in window){
-    const observer=new IntersectionObserver(entries=>{
-      entries.forEach(entry=>{
-        if(entry.isIntersecting&&entry.intersectionRatio>=.45)start(entry.target);
-        else stop(entry.target);
-      });
-    },{threshold:[0,.45,.7],rootMargin:'0px 0px -4% 0px'});
-    frames.forEach(frame=>observer.observe(frame));
-  }else{
-    // Older browsers keep the normal YouTube click-to-play experience.
-    frames.forEach(frame=>{frame.src=frame.dataset.src.replace('&autoplay=1','');});
-  }
-  document.addEventListener('visibilitychange',()=>{
-    if(document.hidden&&active)stop(active);
+  const frames=[...document.querySelectorAll('iframe[data-src]')];
+  const extractId=src=>{try{return new URL(src,window.location.href).pathname.split('/').filter(Boolean).pop()||'';}catch(_error){return '';}};
+  frames.forEach(frame=>{
+    const source=frame.dataset.src||'', videoId=extractId(source);
+    if(!videoId)return;
+    const button=document.createElement('button');
+    button.type='button';button.className='video-facade';
+    button.setAttribute('aria-label','Reproduzir vídeo: '+(frame.title||'vídeo'));
+    button.style.setProperty('--video-thumb','url("https://i.ytimg.com/vi/'+videoId+'/hqdefault.jpg")');
+    const play=document.createElement('span');play.className='video-facade-play';play.setAttribute('aria-hidden','true');play.textContent='▶';
+    const hint=document.createElement('span');hint.className='video-facade-hint';hint.textContent='REPRODUZIR VÍDEO';
+    button.append(play,hint);
+    button.addEventListener('click',()=>{
+      const player=document.createElement('iframe'), url=new URL(source,window.location.href);
+      url.searchParams.delete('autoplay');url.searchParams.delete('mute');url.searchParams.set('playsinline','1');
+      player.src=url.toString();player.title=frame.title||'Vídeo';player.loading='lazy';
+      player.referrerPolicy='strict-origin-when-cross-origin';
+      player.allow='accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      player.allowFullscreen=true;player.className=frame.className;button.replaceWith(player);
+    },{once:true});
+    frame.replaceWith(button);
   });
 })();
 
