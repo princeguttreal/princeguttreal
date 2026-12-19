@@ -523,3 +523,19 @@ MOBILE EXPERIENCE UPDATE:
 - Limitações: ambiente da sessão sem resolução DNS externa; urllib/curl não conseguem acessar princeguttreal.vercel.app e a ferramenta web também retornou URL inacessível. Não foi possível executar Chromium no domínio publicado, inspecionar console/rede, verificar HTTP real dos assets/links, Lighthouse/Core Web Vitals ou fazer capturas visuais nos viewports 360, 390, 430 e desktop. Não declarar QA visual publicado aprovado até essa etapa ser realizada em ambiente com acesso ao site.
 - Último check Vercel observado durante a execução: pending no commit 1a2a9940e17eef26508f82a0a4a658c927a7ef3e; aguardar sucesso no HEAD final antes de declarar deploy concluído.
 - Commit desta correção documental: será registrado após o último commit de código.
+
+
+## AUDITORIA AUTOMATIZADA — 2026-12-19 (00:40 BRT)
+- Branch: `main`. HEAD inicial: `84cd07aa376c38856326ea4bffe50067c4b94cfd` (commit de 2026-12-19 03:39:15Z).
+- Último GitHub Actions no início: run [50438818978](https://github.com/princeguttreal/princeguttreal/actions/runs/50438818978), workflow "pages build and deployment", status inicialmente in_progress; consulta posterior confirmou conclusão `success` no mesmo HEAD.
+- Check de deploy Vercel no HEAD `84cd07aa376c38856326ea4bffe50067c4b94cfd`: `success`, descrição "Deployment has completed". Painel: https://vercel.com/prince-gutt/princeguttreal/7HWR5peD4vraWNQvk6LsxELHFCVm.
+- Árvore do repositório: seis arquivos rastreados: CAVEMAN_HANDOFF.md, README.md, index.html, logo-site.webp.webp, script.js e styles.css. Nenhum arquivo de mídia foi removido ou alterado nesta auditoria.
+- HTML (blob `d41a0535043c010efe73abdc54f14992c6ce5efa`): 25 IDs, sem duplicatas; sete destinos internos únicos, todos presentes; 41 imagens, todas com alt; 117 links target=_blank, zero sem noopener/noreferrer; 15 iframes YouTube com data-src e sem atributo src inicial; PARTY presente; 14 rótulos AUTORAL 01–14 presentes.
+- Marca: uma única tag de imagem da logo no cabeçalho (`.brand-logo`); nenhuma outra tag de imagem com identificação de logo. Favicon referencia o mesmo arquivo, não é uma segunda marca no layout.
+- SEO: canonical, og:image, twitter:card e um bloco JSON-LD presentes; JSON-LD parseado como JSON válido.
+- CSS (blob `45ee67a59df409cdc2029979edda4258207ee14e`): 151.699 caracteres; chaves balanceadas (profundidade final 0, sem fechamento excedente); 120 blocos @media, incluindo 37 max-width:800px, 13 max-width:520px e 31 prefers-reduced-motion. A repetição de breakpoints é dívida técnica; sem browser real, não consolidar regras nem inferir conflito efetivo de cascata.
+- JavaScript (blob `e831ed5e94e97513b1cb3ec2fb364d8a33e847fb`): 10.683 caracteres; parse sintático V8 via new Function aprovado. A ocorrência textual de "autoplay" é a remoção defensiva do parâmetro via URLSearchParams.delete, não autoplay ativo.
+- Conteúdo/preços: valores de serviço encontrados no HTML: R$ 400,00; R$ 500,00; R$ 300,00; R$ 200,00/mês; R$ 299,98; R$ 150,00/mês; R$ 1.200,00. Nenhum valor foi alterado. Nenhum conteúdo, portfólio ou mídia foi modificado.
+- Correções de código: nenhuma. Não foi demonstrado defeito isolado e reversível que justificasse alteração de HTML/CSS/JS nesta execução. Somente este registro documental é acrescentado.
+- Limitações: sem navegador real nesta execução; não foram observados erros de console, overflow em viewport, navegação mobile em runtime, animações em dispositivo, Lighthouse/Core Web Vitals, contraste calculado ou disponibilidade HTTP de todos os assets externos. Revisão visual humana permanece pendente. A identidade premium grafite/preto com cobre/dourado e a regra de logo única no cabeçalho foram preservadas.
+- SHA auditado: `84cd07aa376c38856326ea4bffe50067c4b94cfd`. SHA do commit deste registro: será preenchido após a gravação; verificar Actions no SHA documental antes de declarar publicação.
