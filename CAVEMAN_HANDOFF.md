@@ -552,5 +552,5 @@ MOBILE EXPERIENCE UPDATE:
 - Arquivos alterados: `index.html`, `styles.css`. Cache-bust do CSS atualizado.
 - QA estático pós-alteração: validar textos proibidos/placeholder, IDs e destinos, numeração, preços, PARTY, facades e sintaxe de CSS/JS/JSON-LD no HEAD final.
 - Limitação importante: ambiente de execução sem acesso DNS à produção; não foi possível renderizar princeguttreal.vercel.app nem capturar 360/390/430px e desktop. QA visual real continua pendente e não deve ser declarado aprovado sem navegador com acesso ao site.
-- Commits de código: `e971ed7ca724501de7bad122b5d7f27652aad1f6` (HTML), `ed100835afaa6baefa6496d0080390b4b3a567b8` (CSS), `ddaf99465d2c8b3cdc88b2fea5de1059ea6598325` (cache-bust HTML).
+- Commits de código: `e971ed7ca724501de7bad122b5d7f27652aad1f6` (HTML), `ed100835afaa6baefa6496d0080390b4b3a567b8` (CSS), `ddaf99465d2c8b3cdc8b2fea5de1059ea6598325` (cache-bust HTML).
 - Commit deste registro: pendente.
