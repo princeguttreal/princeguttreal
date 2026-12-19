@@ -507,3 +507,19 @@ MOBILE EXPERIENCE UPDATE:
 - Sem navegador real nesta execução: console, overflow, navegação mobile em dispositivo, Lighthouse/Core Web Vitals, acessibilidade interativa e disponibilidade HTTP dos assets externos não foram verificados.
 - Nenhuma correção de código aplicada: nenhuma falha isolada e segura foi demonstrada. Nenhum conteúdo, preço, mídia, faixa ou asset foi alterado.
 - Commit desta atualização documental: registrado nesta execução; confirmar Actions do novo SHA antes de qualquer alegação de nova publicação.
+
+
+## CORREÇÃO DE PRODUÇÃO — PARTY, FACADE YOUTUBE E RESPONSIVIDADE — 2026-12-19
+- Branch: main. HEAD inicial: db41badd7b8ed33abbb213c387c0c56f04098d26.
+- PARTY: inserida seção de próximo lançamento após o hero, com PRINCE' GUTT feat. JOVEM BEN & SKILO22; sem data nem link externo de lançamento inventados; CTA aponta para contato interno.
+- DISPLAY: removida a afirmação "lançamento mais recente"; reclassificado como registro audiovisual da faixa autoral 14. Removido o selo superior redundante do player.
+- YouTube: os 15 iframes (destaque + autorais 01–14) permanecem sem src inicial e com data-src. Script cria miniatura/facade e só substitui por iframe depois de clique/tap; removidos autoplay e mute dos parâmetros e da permissão allow; eliminado o IntersectionObserver que chamava playVideo.
+- Serviços: mantidos os nomes, valores e coleções do catálogo oficial, além de Manutenção mensal de site (R$ 150,00/mês) e Produção completa (R$ 1.200,00). Retiradas as frases internas de pendência e o optgroup de bastidor; serviços complementares agora aparecem com apresentação comercial e CTA.
+- Portfólio musical: removidos 17 títulos-placeholder "Trabalho 01–18"; sem inventar nomes das obras ainda não identificadas. Miniaturas ajustadas para preencher o quadro sem letterboxing.
+- Layout: menu consolidado em um grupo de navegação com gaps uniformes; scroll-padding e scroll-margin nas âncoras; reforço mobile para 360–430px no hero, PARTY, catálogo, miniaturas, grade digital, formulário e CTA flutuante; espaços entre seções reduzidos.
+- SEO/compartilhamento: canonical, Open Graph (type/site_name/url/image/alt), Twitter Card e favicon; imagem usa o arquivo de marca já existente no projeto.
+- QA estático no HEAD de código 1a2a9940e17eef26508f82a0a4a658c927a7ef3e: 25 IDs sem duplicidade; 15 âncoras internas sem destino ausente; 41 imagens com alt; 15 iframes, zero src inicial e 15 data-src; nenhum autoplay no HTML/JS; zero texto de bastidor nos serviços; nenhum plano anual/R$ 2.000; sete valores de serviço conferidos; número WhatsApp único/correto; 117 links target=_blank sem rel inseguro: zero; 17 placeholders removidos; JavaScript parseado com new Function; CSS com 1664 chaves balanceadas; JSON-LD válido.
+- Script.js: um único carregamento defer após correção de duplicidade.
+- Limitações: ambiente da sessão sem resolução DNS externa; urllib/curl não conseguem acessar princeguttreal.vercel.app e a ferramenta web também retornou URL inacessível. Não foi possível executar Chromium no domínio publicado, inspecionar console/rede, verificar HTTP real dos assets/links, Lighthouse/Core Web Vitals ou fazer capturas visuais nos viewports 360, 390, 430 e desktop. Não declarar QA visual publicado aprovado até essa etapa ser realizada em ambiente com acesso ao site.
+- Último check Vercel observado durante a execução: pending no commit 1a2a9940e17eef26508f82a0a4a658c927a7ef3e; aguardar sucesso no HEAD final antes de declarar deploy concluído.
+- Commit desta correção documental: será registrado após o último commit de código.
