@@ -217,3 +217,33 @@ if(!reduceMotion&&'IntersectionObserver' in window){
     },{passive:true});
   });
 })();
+
+
+// Navigation anchors: align the actual section heading below the fixed header.
+(()=>{
+  const headingTargets={
+    inicio:"#inicio .hero h1",
+    servicos:"#servicos .services-head h2",
+    autoral:"#autoral .music-portfolio-head h2",
+    "portfolio-dev":"#portfolio-dev .dev-portfolio-head h2",
+    portfolio:"#portfolio .portfolio-head h2",
+    atuacao:"#atuacao .intro-grid h2",
+    contato:"#contato .contact-layout h2"
+  };
+  const header=document.querySelector(".site-header");
+  const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.addEventListener("click",event=>{
+    const link=event.target.closest('a[href^="#"]');
+    if(!link)return;
+    const id=decodeURIComponent(link.getAttribute("href").slice(1));
+    const section=document.getElementById(id);
+    if(!section)return;
+    const selector=headingTargets[id];
+    const heading=selector?document.querySelector(selector):section.querySelector(".section-kicker,h2,h1")||section;
+    event.preventDefault();
+    if(location.hash!=="#"+id)history.pushState(null,"","#"+id);
+    const headerHeight=header?header.getBoundingClientRect().height:0;
+    const top=heading.getBoundingClientRect().top+window.scrollY-headerHeight-22;
+    window.scrollTo({top:Math.max(0,top),behavior:reduced?"auto":"smooth"});
+  },{capture:true});
+})();
