@@ -539,3 +539,18 @@ MOBILE EXPERIENCE UPDATE:
 - Correções de código: nenhuma. Não foi demonstrado defeito isolado e reversível que justificasse alteração de HTML/CSS/JS nesta execução. Somente este registro documental é acrescentado.
 - Limitações: sem navegador real nesta execução; não foram observados erros de console, overflow em viewport, navegação mobile em runtime, animações em dispositivo, Lighthouse/Core Web Vitals, contraste calculado ou disponibilidade HTTP de todos os assets externos. Revisão visual humana permanece pendente. A identidade premium grafite/preto com cobre/dourado e a regra de logo única no cabeçalho foram preservadas.
 - SHA auditado: `84cd07aa376c38856326ea4bffe50067c4b94cfd`. SHA do commit deste registro: será preenchido após a gravação; verificar Actions no SHA documental antes de declarar publicação.
+
+
+## CORREÇÕES DE REVISÃO PUBLICADA — HERO, ÂNCORAS E CONTEÚDO — 2026-12-19
+- Base: branch `main`, revisão do HEAD após o deploy `84cd07aa376c38856326ea4bffe50067c4b94cfd`.
+- Hero: altura passou a considerar o viewport disponível descontando o cabeçalho fixo; tipografia, margens, texto e CTAs foram compactados em desktop e nos breakpoints móveis, incluindo regras dedicadas para 390px e 360px. A segunda linha do título fica sem quebra interna.
+- Âncoras: removida a margem de rolagem excessiva das seções-alvo e unificado o offset do cabeçalho; padding superior dos destinos de navegação ajustado para que os títulos apareçam logo abaixo da navegação fixa.
+- Conteúdo comercial: “SEM COLEÇÃO NO CATÁLOGO” e “ITEM FORA DAS COLEÇÕES” substituídos por “SERVIÇO INDEPENDENTE” / “PRODUÇÃO DE CONTEÚDO”; o Videomaker Mobile agora é apresentado pelo nome do serviço. Seletor de contato atualizado sem rótulo interno.
+- Portfólio: removidos os textos de bastidor sobre inclusão futura e atualização pendente. Substituídos por descrições comerciais factuais. Os 17 títulos “Registro audiovisual” e os títulos “Trabalho 19” a “Trabalho 32” foram substituídos por “Produção musical”, sem inventar nomes de faixas; textos alternativos das miniaturas também foram normalizados.
+- Numeração: sequência alinhada em 01 Atuação Técnica, 02 Para quem é, 03 Serviços, 04 Desenvolvimento Digital, 05 Portfólio de Produção Musical, 06 Tecnologia e Operação, 07 Portfólio de Eventos, 08 Contratação e Contato.
+- Preservados PARTY, os 15 players YouTube em facade sem src inicial/autoplay, nomes/valores oficiais do catálogo e ausência de plano anual.
+- Arquivos alterados: `index.html`, `styles.css`. Cache-bust do CSS atualizado.
+- QA estático pós-alteração: validar textos proibidos/placeholder, IDs e destinos, numeração, preços, PARTY, facades e sintaxe de CSS/JS/JSON-LD no HEAD final.
+- Limitação importante: ambiente de execução sem acesso DNS à produção; não foi possível renderizar princeguttreal.vercel.app nem capturar 360/390/430px e desktop. QA visual real continua pendente e não deve ser declarado aprovado sem navegador com acesso ao site.
+- Commits de código: `e971ed7ca724501de7bad122b5d7f27652aad1f6` (HTML), `ed100835afaa6baefa6496d0080390b4b3a567b8` (CSS), `ddaf99465d2c8b3cdc88b2fea5de1059ea6598325` (cache-bust HTML).
+- Commit deste registro: pendente.
