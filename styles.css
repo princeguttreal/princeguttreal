@@ -2780,8 +2780,8 @@ main>section[id]{scroll-margin-top:0}
 /* HERO FINAL — duas linhas sempre legíveis, sem corte por overflow */
 #inicio.hero{
   box-sizing:border-box!important;
-  min-height:calc(100svh - 78px)!important;
   min-height:calc(100vh - 78px)!important;
+  min-height:calc(100svh - 78px)!important;
   height:auto!important;
   padding:112px 6.5% 42px!important;
   overflow:visible!important;
