@@ -566,3 +566,37 @@ MOBILE EXPERIENCE UPDATE:
 - QA visual real desktop 1920x842 e mobile 360/390/430 continua dependente de navegador com acesso à produção. Acesso de rede/DNS da ferramenta não permite renderizar o domínio; não declarar aprovação visual sem captura real.
 - Commits de código: `4b406cb33e7454bdd4305c40397e520482b738c6` (CSS), `4f933a2b1f3b5ce57e3856e733e48fed4c8f6e3b` (JS), `a5fb4473274f1a31ecff8b1fa11d665912f3ea9a` (HTML/cache-bust), `fa9fdfcfdc97f5a3a335c170691f36f6b88253d3` (ordem vh/svh).
 - Commit deste registro: pendente.
+
+
+## Auditoria diária — 2026-12-20
+
+HEAD inspecionado: `83140cbcf9f9eea05b192b943a23f7b359cb2662` (branch `main`).
+
+### Estado do repositório e Actions
+- Repositório público; branch padrão `main`; homepage declarada: `https://princeguttreal.vercel.app`.
+- Último workflow consultado: GitHub Pages `pages build and deployment`, run [50439738372](https://github.com/princeguttreal/princeguttreal/actions/runs/50439738372), associado ao HEAD `83140cb`, concluído em 2026-12-19 03:49:52Z com `success`.
+- O histórico do handoff contém instrução anterior para não usar Vercel e aguardar publicação via Pages; há divergência entre essa anotação e a homepage atual do repositório. Não foi possível comprovar qual domínio é o destino operacional vigente. Não alterar domínio nem declarar destino visualmente verificado.
+
+### Verificações estáticas executadas
+- HTML: 25 IDs, nenhum duplicado; 15 referências a âncoras internas, nenhum destino ausente.
+- Imagens: 41 elementos `img`, todos com atributo `alt`.
+- Logo: 1 referência de imagem identificada no HTML; não foi encontrada segunda imagem de logo. Posição visual não confirmada sem navegador.
+- Links externos com `target="_blank"`: 117; nenhum sem proteção `noopener` ou `noreferrer`.
+- JavaScript: compilação sintática via `new Function` aprovada.
+- CSS: 156.112 caracteres; 1.718 chaves de abertura e 1.718 de fechamento; 126 blocos `@media` (há concentração/repetição de breakpoints a revisar; não consolidar sem regressão visual).
+- JSON-LD: 1 bloco, JSON válido.
+- SEO: canonical, og:image e twitter:card presentes.
+- Movimento reduzido: media query e tratamento correspondente presentes no CSS/JS.
+- Vídeo: 15 iframes declarados no HTML e 15 fachadas de carregamento sob demanda identificadas; sem browser, não validar efetiva criação de iframe, playback, console ou layout.
+
+### Correções e decisão
+- Nenhuma alteração de HTML/CSS/JS: verificações estáticas não apontaram falha isolada que justificasse patch de baixo risco.
+- Conteúdo comercial, preços, portfólio, catálogo autoral, mídias e identidade não foram modificados.
+- Não foi criado commit de código nem feito deploy. Este registro será salvo em commit documental após a validação da atualização do arquivo.
+
+### Pendências para revisão humana
+1. Resolver a divergência entre homepage Vercel declarada no repositório e instrução anterior no handoff para não usar Vercel; manter ambos os estados documentados até confirmação.
+2. Inspecionar em navegador real: overflow horizontal, menu mobile, foco/teclado, scroll/âncoras, console, animações e posição da única logo.
+3. Executar Lighthouse/Core Web Vitals e testar carregamento real dos 15 vídeos e disponibilidade de assets externos.
+4. Revisar 126 media queries e regras repetidas sem consolidação automática.
+
